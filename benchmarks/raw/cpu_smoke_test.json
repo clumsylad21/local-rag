@@ -1,0 +1,36 @@
+﻿{
+    "choices":  [
+                    {
+                        "finish_reason":  "stop",
+                        "index":  0,
+                        "message":  {
+                                        "role":  "assistant",
+                                        "content":  "RAM (Random Access Memory) is the temporary, volatile memory used by the CPU to store active data and instructions for quick access. In contrast, VRAM (Video RAM) is dedicated, non-volatile memory specifically designed to hold large amounts of graphical data and textures for the graphics processing unit. While RAM is essential for general system performance, VRAM is critical for rendering high-resolution images and complex 3D models efficiently."
+                                    }
+                    }
+                ],
+    "created":  1796321232,
+    "model":  ".\\models\\Qwen3.5-2B-Q4_K_M.gguf",
+    "system_fingerprint":  "b12957-c1d374661",
+    "object":  "chat.completion",
+    "usage":  {
+                  "completion_tokens":  86,
+                  "prompt_tokens":  37,
+                  "total_tokens":  123,
+                  "prompt_tokens_details":  {
+                                                "cached_tokens":  0
+                                            }
+              },
+    "id":  "chatcmpl-nkGNBUoxVEGZtoPS9X2MeGTFxzWsP815",
+    "timings":  {
+                    "cache_n":  0,
+                    "prompt_n":  37,
+                    "prompt_ms":  394.885,
+                    "prompt_per_token_ms":  10.672567567567567,
+                    "prompt_per_second":  93.69816528862833,
+                    "predicted_n":  86,
+                    "predicted_ms":  4003.598,
+                    "predicted_per_token_ms":  47.10115294117647,
+                    "predicted_per_second":  21.230902802928767
+                }
+}

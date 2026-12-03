@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Local inference artifacts
+runtime/
+models/
+downloads/
+*.gguf
+
+# Generated retrieval index
+data/index/
+
+# Local configuration
+.env
+
+# Temporary files
+*.log
