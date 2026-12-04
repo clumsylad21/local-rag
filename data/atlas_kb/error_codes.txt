@@ -1,0 +1,33 @@
+ATLAS RUNTIME 1.8 DIAGNOSTIC CODE REFERENCE
+
+Synthetic documentation for the local-rag evaluation project. All Atlas products, versions, identifiers and policies are fictional; this is not HP documentation.
+
+Reading a code
+
+A diagnostic code describes the failure detected by the runtime, rather than a complete diagnosis of the physical device. Record the entire identifier, provider, platform, request ID and installed component versions. Codes beginning with AX concern accelerator setup or execution; MX codes concern memory or model preparation; IX codes concern document indexing; PX codes concern runtime policy. A similar numeric suffix does not imply the same corrective action.
+
+AX-204 — NPU initialization failure. The runtime found an NPU interface but could not initialize it. Verify the platform-specific firmware prerequisite and installed NPU driver. If the device disappeared after sleep on older AA14 firmware, consult the resume issue in the firmware notes. Do not use a graphics driver reinstall as the primary correction.
+
+AX-205 — NPU execution timeout. Initialization succeeded, but a submitted graph did not finish within the configured execution deadline. Check the graph package and collect the request log. Repeated timeouts on the blocked NPU driver require replacement with the recommended driver. A timeout does not establish that the NPU is physically absent.
+
+AX-240 — NPU driver version rejected. The discovered interface reports a driver outside the validated compatibility policy. Install an allowed version and restart the runtime after the operating system reboot. This can occur with a numerically newer but explicitly blocked driver.
+
+AX-214 — Graphics provider initialization failure. The graphics interface was discovered but failed to initialize. Verify the graphics driver family, version and selected device. On AP16, use the discrete graphics provider report rather than the integrated display controller details.
+
+AX-404 — Requested accelerator not present. The runtime device inventory does not contain the selected accelerator. This is expected if NPU execution is selected on AS01, but can also occur when a present device temporarily disappears after resume. Check the platform and recent power-state transitions. Reinstalling software cannot add physically absent hardware.
+
+MX-310 — Model allocation failed. The selected provider could not allocate enough working memory. Reduce model size, context capacity or competing memory use. On a discrete GPU check dedicated device memory, not only free system RAM.
+
+MX-311 — Model package format mismatch. The selected provider cannot open this model format. Use a GGUF language model with CPU or GPU; use an approved compiled graph package for NPU workloads. A successful file copy does not establish format compatibility.
+
+MX-312 — Context capacity exceeded. The formatted request plus generation reservation exceeds the active model context limit. Reduce retrieved evidence or retained conversation history. This code is not equivalent to MX-310, which indicates an allocation failure.
+
+IX-101 — Source directory not readable. Verify that the selected directory exists and the current user can read it. Administrative installation does not grant every user access to all local files.
+
+IX-110 — No supported source documents. The chosen directory contains no readable .txt or .md documents after filtering. PDF and word-processing files are not supported by this runtime release.
+
+IX-112 — Index stale. The recorded source manifest differs from the current source files. Rebuild the index before relying on newly edited material.
+
+PX-403 — Nonlocal inference endpoint blocked. Local-only policy rejected a remote endpoint. Select the loopback runtime endpoint; do not disable the policy to repair an offline installation.
+
+PX-410 — Document instruction rejected. A document contains a reserved control marker or a directive that violates the evidence policy. Treat document content as data and inspect its origin before reintroducing the file.

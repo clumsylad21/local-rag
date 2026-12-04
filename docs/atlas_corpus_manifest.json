@@ -1,0 +1,99 @@
+{
+  "corpus_version": "atlas-v1-draft",
+  "synthetic": true,
+  "status": "draft; evaluation questions not yet constructed",
+  "document_count": 15,
+  "total_words_whitespace": 8080,
+  "documents": [
+    {
+      "path": "data/atlas_kb/atlas_air_14.md",
+      "sha256": "87a99d6d75866097b64daff9edd50842677fc1dd654122a00e3ebfe905d73c56",
+      "bytes": 3441,
+      "words_whitespace": 528
+    },
+    {
+      "path": "data/atlas_kb/atlas_pro_16.md",
+      "sha256": "d17b908a64dc4a20fd656cbc47b315fd68a209754d26b49c3a237b614fc213b8",
+      "bytes": 3493,
+      "words_whitespace": 558
+    },
+    {
+      "path": "data/atlas_kb/atlas_studio.md",
+      "sha256": "ba0562ffe2197951ad2de0743e1895e7a67058d9c8c57d63b498f5b74ba35115",
+      "bytes": 3604,
+      "words_whitespace": 534
+    },
+    {
+      "path": "data/atlas_kb/driver_compatibility.md",
+      "sha256": "05e73920c2339f638c74942ccf9640b180481f33593ab7b734d9bb1b14f27f29",
+      "bytes": 3572,
+      "words_whitespace": 533
+    },
+    {
+      "path": "data/atlas_kb/error_codes.txt",
+      "sha256": "39c54c485976fc4be0887a823ac6c813854209cce75dbe0ee7cd88a696a46b82",
+      "bytes": 4067,
+      "words_whitespace": 592
+    },
+    {
+      "path": "data/atlas_kb/faq.txt",
+      "sha256": "697961ffeb0b90582dd9bd813368d2ac90b8ee295d27201cc3450744774678d3",
+      "bytes": 3711,
+      "words_whitespace": 558
+    },
+    {
+      "path": "data/atlas_kb/firmware_release_notes.md",
+      "sha256": "62492d50acf923101ab638cdeb9817c8a10895639270e2300813869edbf2de9d",
+      "bytes": 3453,
+      "words_whitespace": 511
+    },
+    {
+      "path": "data/atlas_kb/hardware_architecture.md",
+      "sha256": "bcd719b963f8f5dc85630e7a87a9b42c7422c1a7f5df04c4600d110bc46d40db",
+      "bytes": 3728,
+      "words_whitespace": 529
+    },
+    {
+      "path": "data/atlas_kb/installation_guide.md",
+      "sha256": "3dcf8c2f636a1b4fde10da422f88f35643f08b4c46d03c4e0c8c2e887a97df4d",
+      "bytes": 3645,
+      "words_whitespace": 524
+    },
+    {
+      "path": "data/atlas_kb/known_issues.md",
+      "sha256": "44eaca2f26917b48e489b7a75df493f7a840de3b567215e718040e23dede569a",
+      "bytes": 3436,
+      "words_whitespace": 505
+    },
+    {
+      "path": "data/atlas_kb/local_ai_configuration.md",
+      "sha256": "d2f9632a938586c5b6d435fa3a45743127cac3d3e6b3ca480bc049304a1e4b7d",
+      "bytes": 3766,
+      "words_whitespace": 529
+    },
+    {
+      "path": "data/atlas_kb/power_thermal_management.md",
+      "sha256": "a250ff74efbce260a517989c8bf2de72148aac9458ef558ef89861b04d633f2c",
+      "bytes": 3396,
+      "words_whitespace": 539
+    },
+    {
+      "path": "data/atlas_kb/product_overview.md",
+      "sha256": "66f2b3b184af304ec1f074aaf673062da0cf451f8956a43093e00886e4f805dd",
+      "bytes": 3583,
+      "words_whitespace": 560
+    },
+    {
+      "path": "data/atlas_kb/security_privacy.md",
+      "sha256": "8c207d3f7fdb6c9046da5866963cf2e1711879369e3e1851243ae7ca01a51906",
+      "bytes": 3704,
+      "words_whitespace": 530
+    },
+    {
+      "path": "data/atlas_kb/troubleshooting.md",
+      "sha256": "628d0e7447f6221cc065512be6cef2aca8d0ff7a40d54ebb33a0f58e53c2c90b",
+      "bytes": 3702,
+      "words_whitespace": 550
+    }
+  ]
+}

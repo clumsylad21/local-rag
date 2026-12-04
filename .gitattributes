@@ -1,0 +1,5 @@
+
+# Preserve benchmark source bytes across platforms
+data/atlas_kb/** text eol=lf
+evaluation/** text eol=lf
+docs/atlas_corpus_manifest.json text eol=lf

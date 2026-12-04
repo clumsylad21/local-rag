@@ -1,0 +1,39 @@
+ATLAS AI PC — FIELD SUPPORT FAQ
+
+Synthetic documentation for the local-rag evaluation project. All Atlas products, versions, identifiers and policies are fictional; this is not HP documentation.
+
+Scope
+
+This note addresses recurring deployment misunderstandings for Atlas Runtime 1.8. For exact driver minimums consult the compatibility matrix; for historical behavior use the platform release notes. Reports should always identify the particular model and installed versions rather than describing every Atlas PC as interchangeable.
+
+Why does the graphics memory figure change on my Air?
+
+The integrated graphics device draws from the same physical memory pool as the CPU. The available amount can change as the operating system and applications allocate memory. This does not mean a discrete graphics card was installed or removed. The standard Air system memory is soldered, so adding a memory module is not a supported remedy.
+
+Can I increase graphics capacity by upgrading workstation RAM?
+
+Adding system RAM can help host workloads and document processing. It does not increase the dedicated memory fitted to a discrete graphics card. Check the selected device's allocation report before buying an upgrade. The Studio and Pro have different factory graphics capacities even though their runtime graphics provider has the same name.
+
+The NPU option is visible but fails on my desktop. Is the driver missing?
+
+A common software configuration screen is shared across the family. Studio has no NPU. On a notebook, investigate compatibility and device discovery; on Studio, switch to CPU or GPU. Do not attempt to solve a hardware absence by installing the notebook driver.
+
+Why is the assistant slow even though an accelerator is selected?
+
+Compare the active provider to the selected provider. An explicitly enabled CPU fallback can conceal an initialization failure from the user's perspective because the answer still arrives. Long input prompts can also increase preparation and prefill time. On notebooks, battery or reduced-power charging limits may reduce performance. The active provider and supply state help distinguish these explanations.
+
+Will changing my document immediately change search results?
+
+Not until the local index is refreshed. Runtime 1.8 does not automatically rebuild an index after editing a file. Use the rebuild action and confirm that the source manifest is current. Moving a document outside the selected directory may remove it from search results after rebuilding, even when the file remains elsewhere on disk.
+
+Does offline operation mean data is automatically deleted or encrypted?
+
+No. Offline inference describes network independence. Saved conversations remain on the device until cleared, and encryption at rest depends on the operating system and deployment policy. Request metadata logs have a separate retention rule. Uninstalling the program preserves user data by default.
+
+Can I select a PDF as a local knowledge source?
+
+The document assistant accepts text and Markdown. For a PDF, an administrator may separately extract text into a supported file and inspect it for completeness before adding it to the selected source directory. The runtime itself does not parse the PDF format. An empty or unreadable text conversion is not usable evidence.
+
+Why did a successful answer contain an incorrect specification?
+
+Execution success and factual accuracy are separate. Check whether the cited material actually refers to the requested model, revision and operating condition. If the citation supports a different product, collect the retrieved passage and question for retrieval diagnosis. If the correct evidence was present, inspect the generation step instead.

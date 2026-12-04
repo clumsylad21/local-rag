@@ -1,0 +1,36 @@
+{
+  "dataset_version": "atlas-eval-v1",
+  "synthetic": true,
+  "corpus_manifest_sha256": "e677d1d3e1677cf607e9635f3f5a061d3aa3cee33718b8583312be688e185756",
+  "split_counts": {
+    "dev": 24,
+    "heldout": 36
+  },
+  "category_counts": {
+    "dev": {
+      "direct_factual": 4,
+      "semantic_paraphrase": 4,
+      "exact_identifier": 3,
+      "multi_document": 3,
+      "distractor_heavy": 3,
+      "numerical_configuration": 3,
+      "unanswerable": 2,
+      "multi_turn": 2
+    },
+    "heldout": {
+      "direct_factual": 4,
+      "semantic_paraphrase": 6,
+      "exact_identifier": 5,
+      "multi_document": 5,
+      "distractor_heavy": 5,
+      "numerical_configuration": 3,
+      "unanswerable": 4,
+      "multi_turn": 4
+    }
+  },
+  "files": {
+    "dev.jsonl": "a4752c6ae008e70f2c9cf9aae079fba6f0b70bbbe5765f82e8fdb47dbbe1ec93",
+    "heldout.jsonl": "75507c093030298c5d3fa8c88810fd884502635d4c34d26e487164f39d132c8e",
+    "README.md": "66b03d93523fe427363d99e28253a6635610e9d93784b738cfd2c61397577bb5"
+  }
+}
