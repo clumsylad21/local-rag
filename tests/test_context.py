@@ -7,13 +7,17 @@ from src.inference import validate_budget, ContextBudgetError
 class TestContextBudget(unittest.TestCase):
 
     def test_normal_request(self):
-        self.assertEqual(validate_budget(37, 128), 5723)
+        self.assertEqual(validate_budget(37, 128), 5722)
 
     def test_near_boundary(self):
-        self.assertEqual(validate_budget(5759, 128), 1)
+        self.assertEqual(validate_budget(5758, 128), 1)
 
     def test_exact_boundary(self):
-        self.assertEqual(validate_budget(5760, 128), 0)
+        self.assertEqual(validate_budget(5759, 128), 0)
+
+    def test_physical_context_boundary_rejected(self):
+        with self.assertRaises(ContextBudgetError):
+            validate_budget(5760, 128)
 
     def test_single_token_overflow(self):
         with self.assertRaises(ContextBudgetError):
@@ -46,6 +50,18 @@ class TestContextBudget(unittest.TestCase):
     def test_non_integer_token_count(self):
         with self.assertRaises(ValueError):
             validate_budget(100.5, 128)
+
+    def test_fractional_context_size(self):
+        with self.assertRaises(ValueError):
+            validate_budget(100, 128, context_size=5888.5)
+
+    def test_boolean_context_size(self):
+        with self.assertRaises(ValueError):
+            validate_budget(100, 128, context_size=True)
+
+    def test_fractional_generation_limit(self):
+        with self.assertRaises(ValueError):
+            validate_budget(100, 128.5)
 
 
 if __name__ == "__main__":

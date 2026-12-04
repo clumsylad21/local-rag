@@ -1,24 +1,25 @@
 {
-  "answer": "RAM (Random Access Memory) is the temporary, volatile memory used by the CPU to store active data and instructions for quick access. In contrast, VRAM (Video RAM) is dedicated, non-volatile memory specifically designed to hold large amounts of graphical data and textures for the graphics processing unit. While RAM is essential for general system performance, VRAM is critical for rendering high-resolution images and complex 3D models efficiently.",
+  "answer": "RAM (Random Access Memory) is the temporary, volatile memory used by the CPU to store active data and instructions, allowing for fast access. In contrast, VRAM (Video RAM) is dedicated, non-volatile memory specifically designed to hold large amounts of graphical data and textures for the GPU. While RAM is essential for general system performance, VRAM is critical for rendering high-resolution graphics and complex visual effects.",
   "prompt_tokens": 37,
-  "generated_tokens": 86,
+  "generated_tokens": 83,
   "reserved_output_tokens": 128,
   "context_size": 5888,
-  "remaining_budget": 5723,
+  "remaining_budget": 5722,
+  "context_headroom": 1,
   "stop_type": "eos",
   "truncated": false,
-  "preparation_ms": 4.683199999817589,
-  "inference_request_ms": 5164.980300000025,
-  "total_latency_ms": 5169.672999999875,
+  "preparation_ms": 14.850499999738531,
+  "inference_request_ms": 5705.435200001375,
+  "total_latency_ms": 5720.30249999807,
   "runtime_timings": {
     "cache_n": 0,
     "prompt_n": 37,
-    "prompt_ms": 524.348,
-    "prompt_per_token_ms": 14.171567567567566,
-    "prompt_per_second": 70.56382402526567,
-    "predicted_n": 86,
-    "predicted_ms": 4617.531,
-    "predicted_per_token_ms": 54.32389411764706,
-    "predicted_per_second": 18.40810597698207
+    "prompt_ms": 328.151,
+    "prompt_per_token_ms": 8.868945945945946,
+    "prompt_per_second": 112.75297043129534,
+    "predicted_n": 83,
+    "predicted_ms": 5373.596,
+    "predicted_per_token_ms": 65.53165853658535,
+    "predicted_per_second": 15.259799955188297
   }
 }
