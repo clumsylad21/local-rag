@@ -38,11 +38,12 @@ class RelevanceGateIndex:
         return fused if accepted else ()
 
 
-def answer_gated(engine, question, history=(), *, threshold=None, policy=None):
+def answer_gated(engine, question, history=(), *, threshold=None, policy=None,
+                 short_circuit_empty=False):
     """Opt-in adapter for Prompt5, retaining its query construction and packing.
 
-    A rejected query still uses the existing server verification/template path,
-    but never calls model completion. No threshold is enabled by default.
+    Legacy behavior is preserved unless short_circuit_empty is enabled.
+    Rejected queries never call model completion.
     """
     from src.engine import POLICIES
     from src.embeddings import MAX_TOKENS
@@ -54,7 +55,7 @@ def answer_gated(engine, question, history=(), *, threshold=None, policy=None):
         top_k=policy.top_k, max_tokens=policy.max_tokens,
         evidence_budget=policy.evidence_budget, system_prompt=policy.system_prompt,
         history_budget=policy.history_budget, query_token_count=engine.count_query,
-        query_token_limit=MAX_TOKENS)
+        query_token_limit=MAX_TOKENS, short_circuit_empty=short_circuit_empty)
     report['relevance_gate'] = index.diagnostics
     report['citation_diagnostics'] = citation_diagnostics(report['generation']['answer'], report['sources'])
     return report, packed

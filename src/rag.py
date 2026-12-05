@@ -23,15 +23,17 @@ def bounded_retrieval_query(question, history, token_count, limit=256):
 
 def answer_question(client, index, question, history=(), *, top_k=5,
                     max_tokens=256, evidence_budget=1600, system_prompt=SYSTEM,
-                    history_budget=None, query_token_count=None, query_token_limit=256):
+                    history_budget=None, query_token_count=None, query_token_limit=256,
+                    short_circuit_empty=False):
     start = perf_counter()
     check_text(question)
     history = checked_history(history)
     original_turns = len(history)//2
     history_start = perf_counter()
+    deferred_verify = short_circuit_empty and not history
     if history_budget is None:
         history = history[-4:]
-    else:
+    elif not deferred_verify:
         client.verify_server()
         history = select_history(client, question, history, system_prompt=system_prompt,
                                  history_budget=history_budget, evidence_budget=evidence_budget,
@@ -45,7 +47,19 @@ def answer_question(client, index, question, history=(), *, top_k=5,
     hits = index.search(query, top_k=top_k)
     retrieval_ms = (perf_counter()-t)*1000
     t = perf_counter()
-    if history_budget is None:
+    if short_circuit_empty and not hits:
+        # No evidence: no template/tokenization or completion is needed.
+        result = {'answer':'The available source passages are insufficient to answer this question.',
+                  'prompt_tokens':0, 'generated_tokens':0, 'stop_type':'no_evidence'}
+        return {'generation':result, 'sources':[], 'retrieved_count':0, 'skipped':(),
+                'planned_prompt_tokens':0, 'base_tokens':0, 'evidence_delta_tokens':0,
+                'history_turns':len(history)//2, 'original_history_turns':original_turns,
+                'retrieval_history_turns':query_turns, 'history_selection_ms':history_ms,
+                'retrieval_query_tokens':query_token_count(query) if query_token_count else None,
+                'retrieval_ms':retrieval_ms, 'assembly_ms':0.0,
+                'total_ms':(perf_counter()-start)*1000,
+                'unknown_citations':[], 'cited_ids':[]}, None
+    if history_budget is None or deferred_verify:
         client.verify_server()
     packed = pack_context(client, question, history, hits, max_tokens=max_tokens,
                           evidence_budget=evidence_budget, max_passages=top_k, system_prompt=system_prompt)
