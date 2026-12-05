@@ -1,0 +1,101 @@
+{
+  "generation": {
+    "answer": "Yes, you can expand the system memory, but there are specific constraints regarding the graphics card capacity and the maximum total capacity.\n\n*   **Expansion Capability:** The chassis supports two 16 GB replaceable memory modules, allowing for a combined maximum of **64 GB** of DDR system memory [S4].\n*   **Graphics Memory Limitation:** Upgrading the system memory does not increase the dedicated 8 GB GPU capacity. If a model cannot fit on the discrete device, reducing model or context size is preferable [S1].\n*   **Maximum Total Capacity:** While the system memory can reach 64 GB, the factory configuration includes a 1 TB NVMe SSD, and the chassis provides a second storage connector for expansion drives [S4]. However, the specific memory expansion limit is capped at 64 GB for the RAM slots [S4].\n\n**Note on Graphics Card Replacement:** If you replace the graphics card, the recorded factory specification may no longer describe that particular unit, and the dedicated memory capacity will revert to the standard 8 GB [S3].",
+    "prompt_tokens": 774,
+    "generated_tokens": 223,
+    "reserved_output_tokens": 256,
+    "context_size": 5888,
+    "remaining_budget": 4857,
+    "context_headroom": 1,
+    "stop_type": "eos",
+    "truncated": false,
+    "preparation_ms": 41.72429999744054,
+    "inference_request_ms": 21187.185300004785,
+    "total_latency_ms": 21228.927299991483,
+    "runtime_timings": {
+      "cache_n": 0,
+      "prompt_n": 774,
+      "prompt_ms": 5186.438,
+      "prompt_per_token_ms": 6.700824289405685,
+      "prompt_per_second": 149.2353711738191,
+      "predicted_n": 223,
+      "predicted_ms": 15995.068,
+      "predicted_per_token_ms": 72.04985585585585,
+      "predicted_per_second": 13.879278287532133
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "chunk_id": "676d96f9beca7c1726702dc94af157d89e30afcb897615fd066f4304db4c8b59",
+      "source_path": "atlas_pro_16.md",
+      "char_start": 2880,
+      "char_end": 3258,
+      "line_start": 23,
+      "line_end": 24,
+      "score": 0.032266458495966696
+    },
+    {
+      "id": "S2",
+      "chunk_id": "a32a978ed4380711be3603450a977da397ab9a1721949c179dbba925409dfa79",
+      "source_path": "atlas_pro_16.md",
+      "char_start": 2422,
+      "char_end": 2880,
+      "line_start": 19,
+      "line_end": 22,
+      "score": 0.03131881575727918
+    },
+    {
+      "id": "S3",
+      "chunk_id": "db8bef76309184f1f144d89ee53b79951b14cffc30faef2ed5052888d80d8d34",
+      "source_path": "atlas_studio.md",
+      "char_start": 2506,
+      "char_end": 2922,
+      "line_start": 21,
+      "line_end": 22,
+      "score": 0.03128054740957967
+    },
+    {
+      "id": "S4",
+      "chunk_id": "8bbc81bc85c2783cedc4b82a59f62efa6b94b287584aa6ddb9f1dc9684690aca",
+      "source_path": "atlas_pro_16.md",
+      "char_start": 202,
+      "char_end": 634,
+      "line_start": 5,
+      "line_end": 8,
+      "score": 0.03057889822595705
+    },
+    {
+      "id": "S5",
+      "chunk_id": "5f9a44be7fce4bb5844bff51d5a979dd7545a40999d2103a1ecd5cafdcfd7ddd",
+      "source_path": "hardware_architecture.md",
+      "char_start": 1380,
+      "char_end": 1910,
+      "line_start": 11,
+      "line_end": 14,
+      "score": 0.030117753623188408
+    }
+  ],
+  "retrieved_count": 5,
+  "skipped": [],
+  "planned_prompt_tokens": 774,
+  "base_tokens": 172,
+  "evidence_delta_tokens": 602,
+  "history_turns": 1,
+  "retrieval_ms": 15.42729999346193,
+  "assembly_ms": 261.8043999973452,
+  "total_ms": 21506.886999995913,
+  "unknown_citations": [],
+  "cited_ids": [
+    "[S1]",
+    "[S3]",
+    "[S4]"
+  ],
+  "question": "Can I expand it, and to what capacity?",
+  "method": "hybrid",
+  "top_k": 5,
+  "startup_ms": 4096.36949999549,
+  "max_tokens": 256,
+  "evidence_budget": 1600,
+  "included_evidence_recall": 1.0
+}

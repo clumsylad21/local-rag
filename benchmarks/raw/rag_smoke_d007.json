@@ -1,0 +1,99 @@
+{
+  "generation": {
+    "answer": "To resolve this issue, you need to rebuild the local index to reflect the updated content of your manual. According to **S4**, editing a source document does not automatically trigger rebuilding in this release, so you must explicitly rebuild the index.\n\nOnce the index is rebuilt, verify that the assistant is now citing the corrected wording. If the assistant still quotes the old wording, you should capture both the retrieved passages and the generated output to analyze why the model is still retrieving outdated information [S1]. Additionally, ensure that the source directory and index status are checked to confirm the updated fingerprints are being recognized [S1].",
+    "prompt_tokens": 709,
+    "generated_tokens": 125,
+    "reserved_output_tokens": 256,
+    "context_size": 5888,
+    "remaining_budget": 4922,
+    "context_headroom": 1,
+    "stop_type": "eos",
+    "truncated": false,
+    "preparation_ms": 30.04910000890959,
+    "inference_request_ms": 15873.376400006237,
+    "total_latency_ms": 15903.445000003558,
+    "runtime_timings": {
+      "cache_n": 0,
+      "prompt_n": 709,
+      "prompt_ms": 4130.276,
+      "prompt_per_token_ms": 5.825495063469675,
+      "prompt_per_second": 171.65923052115645,
+      "predicted_n": 125,
+      "predicted_ms": 11721.823,
+      "predicted_per_token_ms": 94.53083064516129,
+      "predicted_per_second": 10.57855932477397
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "chunk_id": "70cc0c187ed4bd14529fafaaf7436a76b21099af21c5e4890f0df487e103d58f",
+      "source_path": "troubleshooting.md",
+      "char_start": 3139,
+      "char_end": 3702,
+      "line_start": 23,
+      "line_end": 25,
+      "score": 0.03131881575727918
+    },
+    {
+      "id": "S2",
+      "chunk_id": "0429cdef939de1c569f31e90c910525a5539b0db1b6e0884e0aa109e5c9d8ac2",
+      "source_path": "local_ai_configuration.md",
+      "char_start": 3336,
+      "char_end": 3766,
+      "line_start": 25,
+      "line_end": 27,
+      "score": 0.030536130536130537
+    },
+    {
+      "id": "S3",
+      "chunk_id": "378f66f7277accc632796d757b9935c3479289ccc48c3c702d155decfc3d7f50",
+      "source_path": "error_codes.txt",
+      "char_start": 689,
+      "char_end": 1044,
+      "line_start": 9,
+      "line_end": 10,
+      "score": 0.01639344262295082
+    },
+    {
+      "id": "S4",
+      "chunk_id": "7be47917cd81a25ae25d17672a67de36cffcd980e54fd6c4e161d7166572c38d",
+      "source_path": "local_ai_configuration.md",
+      "char_start": 1373,
+      "char_end": 1852,
+      "line_start": 11,
+      "line_end": 14,
+      "score": 0.016129032258064516
+    },
+    {
+      "id": "S5",
+      "chunk_id": "d306c460ae172beb42877bae3ddeb44f6e4459364058628cb6f4ece8f29c04ca",
+      "source_path": "security_privacy.md",
+      "char_start": 2710,
+      "char_end": 3134,
+      "line_start": 21,
+      "line_end": 22,
+      "score": 0.016129032258064516
+    }
+  ],
+  "retrieved_count": 5,
+  "skipped": [],
+  "planned_prompt_tokens": 709,
+  "base_tokens": 151,
+  "evidence_delta_tokens": 558,
+  "history_turns": 0,
+  "retrieval_ms": 12.928800002555363,
+  "assembly_ms": 229.8097000020789,
+  "total_ms": 16146.533599996474,
+  "unknown_citations": [],
+  "cited_ids": [
+    "[S1]"
+  ],
+  "question": "I fixed a typo in a manual, but the assistant keeps quoting the old wording. What should I do?",
+  "method": "hybrid",
+  "top_k": 5,
+  "startup_ms": 3479.761700000381,
+  "max_tokens": 256,
+  "evidence_budget": 1600,
+  "included_evidence_recall": 1.0
+}

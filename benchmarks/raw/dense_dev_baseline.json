@@ -1,0 +1,2960 @@
+{
+  "method": "dense",
+  "split": "dev",
+  "dev_sha256": "a4752c6ae008e70f2c9cf9aae079fba6f0b70bbbe5765f82e8fdb47dbbe1ec93",
+  "corpus_manifest_sha256": "e677d1d3e1677cf607e9635f3f5a061d3aa3cee33718b8583312be688e185756",
+  "config": {
+    "max_chars": 700,
+    "overlap_chars": 120,
+    "include_headings": true,
+    "threads": 4,
+    "batch_size": 8,
+    "history": "prior_user_messages"
+  },
+  "chunks": 117,
+  "model": {
+    "repo": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "855bcf54d21334332f75db10bdd48970ff0ef547",
+    "files": {
+      "model.onnx": "6fd5d72fe4589f189f8ebc006442dbb529bb7ce38f8082112682524616046452",
+      "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+      "README.md": "7dfc82496ec33f906b5b0d6750c1e2397da6530c74d1ae3568c55bc2739125e7"
+    }
+  },
+  "packages": {
+    "numpy": "2.2.6",
+    "onnxruntime": "1.22.1",
+    "tokenizers": "0.21.2"
+  },
+  "matrix_bytes": 179712,
+  "load_ms": 1065.3922999917995,
+  "embedding_build_stats": {
+    "token_lengths": [
+      43,
+      118,
+      115,
+      117,
+      71,
+      104,
+      93,
+      70,
+      43,
+      102,
+      120,
+      155,
+      126,
+      97,
+      80,
+      61,
+      41,
+      112,
+      88,
+      97,
+      87,
+      98,
+      82,
+      127,
+      43,
+      108,
+      174,
+      129,
+      103,
+      105,
+      96,
+      62,
+      131,
+      80,
+      121,
+      119,
+      105,
+      126,
+      118,
+      106,
+      77,
+      131,
+      96,
+      81,
+      128,
+      68,
+      45,
+      117,
+      134,
+      122,
+      159,
+      115,
+      98,
+      45,
+      113,
+      120,
+      101,
+      105,
+      94,
+      75,
+      90,
+      53,
+      123,
+      95,
+      119,
+      89,
+      106,
+      88,
+      125,
+      53,
+      133,
+      135,
+      110,
+      129,
+      109,
+      113,
+      89,
+      43,
+      118,
+      117,
+      101,
+      90,
+      134,
+      114,
+      84,
+      45,
+      160,
+      74,
+      122,
+      98,
+      90,
+      88,
+      94,
+      43,
+      122,
+      143,
+      166,
+      38,
+      106,
+      95,
+      85,
+      47,
+      114,
+      103,
+      102,
+      92,
+      102,
+      88,
+      113,
+      47,
+      113,
+      93,
+      140,
+      105,
+      99,
+      84,
+      111
+    ],
+    "tokenization_ms": 7.4690000037662685,
+    "onnx_ms": 2062.0308999932604,
+    "pooling_ms": 19.254499988164753
+  },
+  "ingestion_ms": 12.05889999982901,
+  "chunking_ms": 1.244400002178736,
+  "build_ms": 2093.3838000055403,
+  "summary": {
+    "1": {
+      "recall": 0.6287878787878788,
+      "complete": 0.5909090909090909,
+      "rr": 0.6818181818181818
+    },
+    "3": {
+      "recall": 0.8106060606060606,
+      "complete": 0.7727272727272727,
+      "rr": 0.7651515151515151
+    },
+    "5": {
+      "recall": 0.8560606060606061,
+      "complete": 0.8181818181818182,
+      "rr": 0.7742424242424243
+    },
+    "10": {
+      "recall": 0.9242424242424242,
+      "complete": 0.9090909090909091,
+      "rr": 0.7787878787878788
+    }
+  },
+  "categories": {
+    "direct_factual": {
+      "1": {
+        "recall": 0.75,
+        "complete": 0.75,
+        "rr": 0.75
+      },
+      "3": {
+        "recall": 0.75,
+        "complete": 0.75,
+        "rr": 0.75
+      },
+      "5": {
+        "recall": 0.75,
+        "complete": 0.75,
+        "rr": 0.75
+      },
+      "10": {
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 0.775
+      }
+    },
+    "distractor_heavy": {
+      "1": {
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    },
+    "exact_identifier": {
+      "1": {
+        "recall": 0.6666666666666666,
+        "complete": 0.6666666666666666,
+        "rr": 0.6666666666666666
+      },
+      "3": {
+        "recall": 0.6666666666666666,
+        "complete": 0.6666666666666666,
+        "rr": 0.6666666666666666
+      },
+      "5": {
+        "recall": 0.6666666666666666,
+        "complete": 0.6666666666666666,
+        "rr": 0.6666666666666666
+      },
+      "10": {
+        "recall": 0.6666666666666666,
+        "complete": 0.6666666666666666,
+        "rr": 0.6666666666666666
+      }
+    },
+    "multi_document": {
+      "1": {
+        "recall": 0.6111111111111112,
+        "complete": 0.3333333333333333,
+        "rr": 1.0
+      },
+      "3": {
+        "recall": 0.6111111111111112,
+        "complete": 0.3333333333333333,
+        "rr": 1.0
+      },
+      "5": {
+        "recall": 0.6111111111111112,
+        "complete": 0.3333333333333333,
+        "rr": 1.0
+      },
+      "10": {
+        "recall": 0.7777777777777778,
+        "complete": 0.6666666666666666,
+        "rr": 1.0
+      }
+    },
+    "multi_turn": {
+      "1": {
+        "recall": 0.0,
+        "complete": 0,
+        "rr": 0.0
+      },
+      "3": {
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 0.41666666666666663
+      },
+      "5": {
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 0.41666666666666663
+      },
+      "10": {
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 0.41666666666666663
+      }
+    },
+    "numerical_configuration": {
+      "1": {
+        "recall": 0.6666666666666666,
+        "complete": 0.6666666666666666,
+        "rr": 0.6666666666666666
+      },
+      "3": {
+        "recall": 0.6666666666666666,
+        "complete": 0.6666666666666666,
+        "rr": 0.6666666666666666
+      },
+      "5": {
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 0.7333333333333334
+      },
+      "10": {
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 0.7333333333333334
+      }
+    },
+    "semantic_paraphrase": {
+      "1": {
+        "recall": 0.5,
+        "complete": 0.5,
+        "rr": 0.5
+      },
+      "3": {
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 0.75
+      },
+      "5": {
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 0.75
+      },
+      "10": {
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 0.75
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "D001",
+      "category": "direct_factual",
+      "answerable": true,
+      "question": "What is the native resolution and refresh rate of the Air 14 display?",
+      "metrics": {
+        "1": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "3": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "5": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "10": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        }
+      },
+      "search_ms": 4.552200000034645,
+      "dense_timings": {
+        "query_embedding_ms": 4.469499996048398,
+        "vector_search_ms": 0.0678999931551516,
+        "token_lengths": [
+          17
+        ],
+        "tokenization_ms": 0.11539999104570597,
+        "onnx_ms": 4.117899996344931,
+        "pooling_ms": 0.17610000213608146
+      },
+      "hits": [
+        {
+          "chunk_id": "306c5f709defe9449504907b2c9ff4da00d3cae84062f8bcdc437011225aeb70",
+          "source_path": "atlas_air_14.md",
+          "char_start": 202,
+          "char_end": 711,
+          "score": 0.5343374013900757
+        },
+        {
+          "chunk_id": "87d3cfe559c633ccd36129e10bcc949ab4523f8a1b11364a8b2308e070e0957f",
+          "source_path": "atlas_air_14.md",
+          "char_start": 711,
+          "char_end": 1273,
+          "score": 0.4176267087459564
+        },
+        {
+          "chunk_id": "252cf5de8e768cc62852235706ee7c2b276004157b87c1c42164da845e6d1f9c",
+          "source_path": "atlas_air_14.md",
+          "char_start": 1273,
+          "char_end": 1805,
+          "score": 0.3903074860572815
+        },
+        {
+          "chunk_id": "e4ed5544fb0dbc405d78b3e9614aadd78db7397cefe1d2e8dde32f41a590b5d4",
+          "source_path": "atlas_air_14.md",
+          "char_start": 1805,
+          "char_end": 2172,
+          "score": 0.3585221767425537
+        },
+        {
+          "chunk_id": "aa58369bcc4dd4c10c625251d0d685296914ec9cd96306e30eb9c8b09289f8ec",
+          "source_path": "atlas_air_14.md",
+          "char_start": 3109,
+          "char_end": 3441,
+          "score": 0.3536331057548523
+        },
+        {
+          "chunk_id": "f2ff977090c39e0c4cbe9d68e5d0072f77cceeff48a1be0febcf2e9b434cceda",
+          "source_path": "firmware_release_notes.md",
+          "char_start": 1783,
+          "char_end": 2464,
+          "score": 0.3473963141441345
+        },
+        {
+          "chunk_id": "7fd5d470b9228096a0cbde5e63a750477c036aef9acb89a0bb668a0cdba0b71f",
+          "source_path": "product_overview.md",
+          "char_start": 813,
+          "char_end": 1458,
+          "score": 0.3317274749279022
+        },
+        {
+          "chunk_id": "dedeff688990da86e996538deabccb9d4b4130495d97138794c9a369bd0e32e2",
+          "source_path": "atlas_air_14.md",
+          "char_start": 2172,
+          "char_end": 2659,
+          "score": 0.3316659927368164
+        },
+        {
+          "chunk_id": "9dc80881f6501ae2a573c65c004a3ff576e44fc5ee9e0f34ac687ad405f42367",
+          "source_path": "atlas_air_14.md",
+          "char_start": 0,
+          "char_end": 202,
+          "score": 0.31787797808647156
+        },
+        {
+          "chunk_id": "5f9a44be7fce4bb5844bff51d5a979dd7545a40999d2103a1ecd5cafdcfd7ddd",
+          "source_path": "hardware_architecture.md",
+          "char_start": 1380,
+          "char_end": 1910,
+          "score": 0.30897435545921326
+        }
+      ]
+    },
+    {
+      "id": "D002",
+      "category": "direct_factual",
+      "answerable": true,
+      "question": "How many RAM slots are occupied in a factory Atlas Studio?",
+      "metrics": {
+        "1": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "3": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "5": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "10": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        }
+      },
+      "search_ms": 3.890399995725602,
+      "dense_timings": {
+        "query_embedding_ms": 3.7844999897060916,
+        "vector_search_ms": 0.09050000517163426,
+        "token_lengths": [
+          14
+        ],
+        "tokenization_ms": 0.11629999789875001,
+        "onnx_ms": 3.300399999716319,
+        "pooling_ms": 0.30139999580569565
+      },
+      "hits": [
+        {
+          "chunk_id": "753639f86a259a3bc615a128a473306d44f0af428867d8b41aca7ebedf47d7bb",
+          "source_path": "atlas_studio.md",
+          "char_start": 202,
+          "char_end": 712,
+          "score": 0.7112529277801514
+        },
+        {
+          "chunk_id": "db8bef76309184f1f144d89ee53b79951b14cffc30faef2ed5052888d80d8d34",
+          "source_path": "atlas_studio.md",
+          "char_start": 2506,
+          "char_end": 2922,
+          "score": 0.6708980202674866
+        },
+        {
+          "chunk_id": "d796235d69048eba0b2d175f06f33c8deca270ff91ae5322501efec31e4daa17",
+          "source_path": "product_overview.md",
+          "char_start": 1458,
+          "char_end": 2153,
+          "score": 0.6622561812400818
+        },
+        {
+          "chunk_id": "7fd5d470b9228096a0cbde5e63a750477c036aef9acb89a0bb668a0cdba0b71f",
+          "source_path": "product_overview.md",
+          "char_start": 813,
+          "char_end": 1458,
+          "score": 0.6272348165512085
+        },
+        {
+          "chunk_id": "8bbc81bc85c2783cedc4b82a59f62efa6b94b287584aa6ddb9f1dc9684690aca",
+          "source_path": "atlas_pro_16.md",
+          "char_start": 202,
+          "char_end": 634,
+          "score": 0.6033008098602295
+        },
+        {
+          "chunk_id": "375fd6696e0673760e2a507dd6bc6b73e63925f5869f744df10482e3056c1ebc",
+          "source_path": "atlas_studio.md",
+          "char_start": 2051,
+          "char_end": 2506,
+          "score": 0.6018311381340027
+        },
+        {
+          "chunk_id": "5f9a44be7fce4bb5844bff51d5a979dd7545a40999d2103a1ecd5cafdcfd7ddd",
+          "source_path": "hardware_architecture.md",
+          "char_start": 1380,
+          "char_end": 1910,
+          "score": 0.5903938412666321
+        },
+        {
+          "chunk_id": "306c5f709defe9449504907b2c9ff4da00d3cae84062f8bcdc437011225aeb70",
+          "source_path": "atlas_air_14.md",
+          "char_start": 202,
+          "char_end": 711,
+          "score": 0.5763952732086182
+        },
+        {
+          "chunk_id": "676d96f9beca7c1726702dc94af157d89e30afcb897615fd066f4304db4c8b59",
+          "source_path": "atlas_pro_16.md",
+          "char_start": 2880,
+          "char_end": 3258,
+          "score": 0.5735805630683899
+        },
+        {
+          "chunk_id": "23d717efaa4393b20a8b60e674f93b7278496127d169e5de025b906c8766b4b6",
+          "source_path": "atlas_air_14.md",
+          "char_start": 2659,
+          "char_end": 3109,
+          "score": 0.5686054825782776
+        }
+      ]
+    },
+    {
+      "id": "D003",
+      "category": "direct_factual",
+      "answerable": true,
+      "question": "Does normal use of the assistant require administrator privileges?",
+      "metrics": {
+        "1": {
+          "recall": 0.0,
+          "complete": false,
+          "rr": 0.0
+        },
+        "3": {
+          "recall": 0.0,
+          "complete": false,
+          "rr": 0.0
+        },
+        "5": {
+          "recall": 0.0,
+          "complete": false,
+          "rr": 0.0
+        },
+        "10": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 0.1
+        }
+      },
+      "search_ms": 4.037799997604452,
+      "dense_timings": {
+        "query_embedding_ms": 3.9281000063056126,
+        "vector_search_ms": 0.09169999975711107,
+        "token_lengths": [
+          12
+        ],
+        "tokenization_ms": 0.15180000627879053,
+        "onnx_ms": 3.5115000064251944,
+        "pooling_ms": 0.18409999029245228
+      },
+      "hits": [
+        {
+          "chunk_id": "ce77a9f850395defe78b3cae733af340a1dacd5b5b8fc2fc01a616dd2cb1cc79",
+          "source_path": "security_privacy.md",
+          "char_start": 765,
+          "char_end": 1295,
+          "score": 0.4383547902107239
+        },
+        {
+          "chunk_id": "df4dbeab0fe7eb4e7290f5627e49552b89b4d23b405180948daaa4d28df8f4bf",
+          "source_path": "security_privacy.md",
+          "char_start": 2192,
+          "char_end": 2710,
+          "score": 0.35796254873275757
+        },
+        {
+          "chunk_id": "4c4e0763dff039e46f185cf99668f853fd630e99300a5bff417f770ef2cc7663",
+          "source_path": "security_privacy.md",
+          "char_start": 1762,
+          "char_end": 2192,
+          "score": 0.33284902572631836
+        },
+        {
+          "chunk_id": "aa58369bcc4dd4c10c625251d0d685296914ec9cd96306e30eb9c8b09289f8ec",
+          "source_path": "atlas_air_14.md",
+          "char_start": 3109,
+          "char_end": 3441,
+          "score": 0.30696409940719604
+        },
+        {
+          "chunk_id": "13cf46ed3794ea7487446cbadea3a6e61a927fb741330b1edb9ec6d5acd604a5",
+          "source_path": "faq.txt",
+          "char_start": 1676,
+          "char_end": 2215,
+          "score": 0.30069923400878906
+        },
+        {
+          "chunk_id": "f760b9927115b010fef74aa476ae53df1a81af01acf0d91971dde6158b7b75a1",
+          "source_path": "security_privacy.md",
+          "char_start": 216,
+          "char_end": 765,
+          "score": 0.29748088121414185
+        },
+        {
+          "chunk_id": "0dcc08c0733b4db4755b775782441cbedcdc9f0bf13db6769380b885959cefea",
+          "source_path": "security_privacy.md",
+          "char_start": 1295,
+          "char_end": 1762,
+          "score": 0.29542213678359985
+        },
+        {
+          "chunk_id": "91581908a717005848968898335def04fd961f72e911139570e20862b109dd3d",
+          "source_path": "local_ai_configuration.md",
+          "char_start": 207,
+          "char_end": 777,
+          "score": 0.2696762681007385
+        },
+        {
+          "chunk_id": "c41d73c18ca444528d86bee458dbc2ba5f28634a6219982198c33baeb4b1f476",
+          "source_path": "product_overview.md",
+          "char_start": 2035,
+          "char_end": 2228,
+          "score": 0.2508056163787842
+        },
+        {
+          "chunk_id": "9048d55506a1cf08931240c997d48575e506e0efbeaded77b034af6ad8dd3f52",
+          "source_path": "installation_guide.md",
+          "char_start": 1229,
+          "char_end": 1750,
+          "score": 0.2473600208759308
+        }
+      ]
+    },
+    {
+      "id": "D004",
+      "category": "direct_factual",
+      "answerable": true,
+      "question": "Does the Air have a built-in wired Ethernet connector?",
+      "metrics": {
+        "1": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "3": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "5": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "10": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        }
+      },
+      "search_ms": 3.719699991052039,
+      "dense_timings": {
+        "query_embedding_ms": 3.639699993073009,
+        "vector_search_ms": 0.06500000017695129,
+        "token_lengths": [
+          14
+        ],
+        "tokenization_ms": 0.1480999926570803,
+        "onnx_ms": 3.250800000387244,
+        "pooling_ms": 0.16190001042559743
+      },
+      "hits": [
+        {
+          "chunk_id": "dedeff688990da86e996538deabccb9d4b4130495d97138794c9a369bd0e32e2",
+          "source_path": "atlas_air_14.md",
+          "char_start": 2172,
+          "char_end": 2659,
+          "score": 0.40044745802879333
+        },
+        {
+          "chunk_id": "375fd6696e0673760e2a507dd6bc6b73e63925f5869f744df10482e3056c1ebc",
+          "source_path": "atlas_studio.md",
+          "char_start": 2051,
+          "char_end": 2506,
+          "score": 0.25205153226852417
+        },
+        {
+          "chunk_id": "306c5f709defe9449504907b2c9ff4da00d3cae84062f8bcdc437011225aeb70",
+          "source_path": "atlas_air_14.md",
+          "char_start": 202,
+          "char_end": 711,
+          "score": 0.21093961596488953
+        },
+        {
+          "chunk_id": "a32a978ed4380711be3603450a977da397ab9a1721949c179dbba925409dfa79",
+          "source_path": "atlas_pro_16.md",
+          "char_start": 2422,
+          "char_end": 2880,
+          "score": 0.1821032464504242
+        },
+        {
+          "chunk_id": "f95ac3699d183cf038ef22ef60375167a57f91bf6740b0a9f15f0ac0700bc7eb",
+          "source_path": "atlas_pro_16.md",
+          "char_start": 3258,
+          "char_end": 3493,
+          "score": 0.17718340456485748
+        },
+        {
+          "chunk_id": "87d3cfe559c633ccd36129e10bcc949ab4523f8a1b11364a8b2308e070e0957f",
+          "source_path": "atlas_air_14.md",
+          "char_start": 711,
+          "char_end": 1273,
+          "score": 0.17156580090522766
+        },
+        {
+          "chunk_id": "252cf5de8e768cc62852235706ee7c2b276004157b87c1c42164da845e6d1f9c",
+          "source_path": "atlas_air_14.md",
+          "char_start": 1273,
+          "char_end": 1805,
+          "score": 0.16827309131622314
+        },
+        {
+          "chunk_id": "aa58369bcc4dd4c10c625251d0d685296914ec9cd96306e30eb9c8b09289f8ec",
+          "source_path": "atlas_air_14.md",
+          "char_start": 3109,
+          "char_end": 3441,
+          "score": 0.16104379296302795
+        },
+        {
+          "chunk_id": "4648de5f5d8023351d4311aacce159bb468edcc6d93c7500df0c85a74aaf3701",
+          "source_path": "power_thermal_management.md",
+          "char_start": 1128,
+          "char_end": 1647,
+          "score": 0.14902344346046448
+        },
+        {
+          "chunk_id": "9dc80881f6501ae2a573c65c004a3ff576e44fc5ee9e0f34ac687ad405f42367",
+          "source_path": "atlas_air_14.md",
+          "char_start": 0,
+          "char_end": 202,
+          "score": 0.14472967386245728
+        }
+      ]
+    },
+    {
+      "id": "D005",
+      "category": "semantic_paraphrase",
+      "answerable": true,
+      "question": "Why does the amount of memory available to the graphics processor fluctuate on the lightweight notebook?",
+      "metrics": {
+        "1": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "3": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "5": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "10": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        }
+      },
+      "search_ms": 4.287299991119653,
+      "dense_timings": {
+        "query_embedding_ms": 4.207600009976886,
+        "vector_search_ms": 0.06609999400097877,
+        "token_lengths": [
+          21
+        ],
+        "tokenization_ms": 0.14620000729337335,
+        "onnx_ms": 3.8481999945361167,
+        "pooling_ms": 0.15979999443516135
+      },
+      "hits": [
+        {
+          "chunk_id": "648b22c1c57891af82d95ef02eb597713469783a2b38b7a54ae7fa5dfe36f72e",
+          "source_path": "faq.txt",
+          "char_start": 590,
+          "char_end": 996,
+          "score": 0.5811712741851807
+        },
+        {
+          "chunk_id": "08f7d7bcd765396f380f7c959a767697b9049e037cb3f8955df2c089926dc8aa",
+          "source_path": "faq.txt",
+          "char_start": 996,
+          "char_end": 1676,
+          "score": 0.5465087294578552
+        },
+        {
+          "chunk_id": "5f9a44be7fce4bb5844bff51d5a979dd7545a40999d2103a1ecd5cafdcfd7ddd",
+          "source_path": "hardware_architecture.md",
+          "char_start": 1380,
+          "char_end": 1910,
+          "score": 0.5452958345413208
+        },
+        {
+          "chunk_id": "5f92887a617bb6be98402e29d0743c420957bacd3b3fb405fcba91261834eeae",
+          "source_path": "hardware_architecture.md",
+          "char_start": 1910,
+          "char_end": 2463,
+          "score": 0.4971422553062439
+        },
+        {
+          "chunk_id": "db8bef76309184f1f144d89ee53b79951b14cffc30faef2ed5052888d80d8d34",
+          "source_path": "atlas_studio.md",
+          "char_start": 2506,
+          "char_end": 2922,
+          "score": 0.49507781863212585
+        },
+        {
+          "chunk_id": "c8ec4ed1282e315906ab41c8fdc11ced219ad9507ba952074333f8dc6ce83f2d",
+          "source_path": "known_issues.md",
+          "char_start": 2978,
+          "char_end": 3426,
+          "score": 0.4601917862892151
+        },
+        {
+          "chunk_id": "f1608e3256a4efe309f9f2763e1ca35c682148e6aa22a6d44a9981c1644fa94f",
+          "source_path": "atlas_pro_16.md",
+          "char_start": 634,
+          "char_end": 1207,
+          "score": 0.4522306025028229
+        },
+        {
+          "chunk_id": "676d96f9beca7c1726702dc94af157d89e30afcb897615fd066f4304db4c8b59",
+          "source_path": "atlas_pro_16.md",
+          "char_start": 2880,
+          "char_end": 3258,
+          "score": 0.4513986110687256
+        },
+        {
+          "chunk_id": "2a711076811b3b7a04a08e0181f1095e835caac82424598e9e40337ae9cf1d0a",
+          "source_path": "faq.txt",
+          "char_start": 0,
+          "char_end": 590,
+          "score": 0.44286757707595825
+        },
+        {
+          "chunk_id": "87d3cfe559c633ccd36129e10bcc949ab4523f8a1b11364a8b2308e070e0957f",
+          "source_path": "atlas_air_14.md",
+          "char_start": 711,
+          "char_end": 1273,
+          "score": 0.4366241693496704
+        }
+      ]
+    },
+    {
+      "id": "D006",
+      "category": "semantic_paraphrase",
+      "answerable": true,
+      "question": "I picked graphics acceleration but the answer still arrives through the processor. How can that happen?",
+      "metrics": {
+        "1": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "3": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "5": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "10": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        }
+      },
+      "search_ms": 4.491500003496185,
+      "dense_timings": {
+        "query_embedding_ms": 4.410099994856864,
+        "vector_search_ms": 0.07009999535512179,
+        "token_lengths": [
+          20
+        ],
+        "tokenization_ms": 0.13770000077784061,
+        "onnx_ms": 4.066800000146031,
+        "pooling_ms": 0.15230001008603722
+      },
+      "hits": [
+        {
+          "chunk_id": "13cf46ed3794ea7487446cbadea3a6e61a927fb741330b1edb9ec6d5acd604a5",
+          "source_path": "faq.txt",
+          "char_start": 1676,
+          "char_end": 2215,
+          "score": 0.4179303050041199
+        },
+        {
+          "chunk_id": "c41d73c18ca444528d86bee458dbc2ba5f28634a6219982198c33baeb4b1f476",
+          "source_path": "product_overview.md",
+          "char_start": 2035,
+          "char_end": 2228,
+          "score": 0.41350752115249634
+        },
+        {
+          "chunk_id": "87d3cfe559c633ccd36129e10bcc949ab4523f8a1b11364a8b2308e070e0957f",
+          "source_path": "atlas_air_14.md",
+          "char_start": 711,
+          "char_end": 1273,
+          "score": 0.40048304200172424
+        },
+        {
+          "chunk_id": "67533bf6ef994b7be6670a57419244d2e6ee2a22bfbd4cd6f3d6df06da052a80",
+          "source_path": "hardware_architecture.md",
+          "char_start": 218,
+          "char_end": 790,
+          "score": 0.39939185976982117
+        },
+        {
+          "chunk_id": "239358070903245e657bb53c71ad122ef750809a510cd244140cb2c00f01b232",
+          "source_path": "hardware_architecture.md",
+          "char_start": 2463,
+          "char_end": 2930,
+          "score": 0.36816322803497314
+        },
+        {
+          "chunk_id": "6a71956b7c01f76555bfd69f3f70ed50a4b9c3dc939a2d769015dfa65328ef36",
+          "source_path": "atlas_studio.md",
+          "char_start": 1588,
+          "char_end": 2051,
+          "score": 0.3588196039199829
+        },
+        {
+          "chunk_id": "71ec9a686811d16e57ae5d8cfac6a6b7f535f2d243b764568e04d0ab86666d04",
+          "source_path": "product_overview.md",
+          "char_start": 2733,
+          "char_end": 3215,
+          "score": 0.3505887985229492
+        },
+        {
+          "chunk_id": "d5a19e752a3446abc6a2133385ecd833c7aa40c707fb5affc063f33176ccd313",
+          "source_path": "troubleshooting.md",
+          "char_start": 745,
+          "char_end": 1191,
+          "score": 0.34115633368492126
+        },
+        {
+          "chunk_id": "f1608e3256a4efe309f9f2763e1ca35c682148e6aa22a6d44a9981c1644fa94f",
+          "source_path": "atlas_pro_16.md",
+          "char_start": 634,
+          "char_end": 1207,
+          "score": 0.32754671573638916
+        },
+        {
+          "chunk_id": "d1b1e88515832b56ad02f8b1f561303c746430f545db1235178a3040f44c7223",
+          "source_path": "driver_compatibility.md",
+          "char_start": 201,
+          "char_end": 714,
+          "score": 0.3253418207168579
+        }
+      ]
+    },
+    {
+      "id": "D007",
+      "category": "semantic_paraphrase",
+      "answerable": true,
+      "question": "I fixed a typo in a manual, but the assistant keeps quoting the old wording. What should I do?",
+      "metrics": {
+        "1": {
+          "recall": 0.0,
+          "complete": false,
+          "rr": 0.0
+        },
+        "3": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 0.5
+        },
+        "5": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 0.5
+        },
+        "10": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 0.5
+        }
+      },
+      "search_ms": 4.795400003786199,
+      "dense_timings": {
+        "query_embedding_ms": 4.71369999286253,
+        "vector_search_ms": 0.07059999916236848,
+        "token_lengths": [
+          26
+        ],
+        "tokenization_ms": 0.14540000120177865,
+        "onnx_ms": 4.345100009231828,
+        "pooling_ms": 0.15829999756533653
+      },
+      "hits": [
+        {
+          "chunk_id": "70cc0c187ed4bd14529fafaaf7436a76b21099af21c5e4890f0df487e103d58f",
+          "source_path": "troubleshooting.md",
+          "char_start": 3139,
+          "char_end": 3702,
+          "score": 0.35109639167785645
+        },
+        {
+          "chunk_id": "7be47917cd81a25ae25d17672a67de36cffcd980e54fd6c4e161d7166572c38d",
+          "source_path": "local_ai_configuration.md",
+          "char_start": 1373,
+          "char_end": 1852,
+          "score": 0.34470701217651367
+        },
+        {
+          "chunk_id": "14fc5b725bacf6235a74ef27111be9563383de94c3074781c2a220344af5f025",
+          "source_path": "error_codes.txt",
+          "char_start": 2820,
+          "char_end": 3478,
+          "score": 0.2581774592399597
+        },
+        {
+          "chunk_id": "13cf46ed3794ea7487446cbadea3a6e61a927fb741330b1edb9ec6d5acd604a5",
+          "source_path": "faq.txt",
+          "char_start": 1676,
+          "char_end": 2215,
+          "score": 0.254157155752182
+        },
+        {
+          "chunk_id": "df22e8047bf07417ffb7c1fc089d5e943a5a584fd81b785a141a47334c793379",
+          "source_path": "error_codes.txt",
+          "char_start": 3478,
+          "char_end": 4041,
+          "score": 0.24472565948963165
+        },
+        {
+          "chunk_id": "0429cdef939de1c569f31e90c910525a5539b0db1b6e0884e0aa109e5c9d8ac2",
+          "source_path": "local_ai_configuration.md",
+          "char_start": 3336,
+          "char_end": 3766,
+          "score": 0.2364196628332138
+        },
+        {
+          "chunk_id": "60f9a40abab2d70f21efa8d97bf79533aa7e759c8a511efb67e5a13eafcb7196",
+          "source_path": "local_ai_configuration.md",
+          "char_start": 0,
+          "char_end": 207,
+          "score": 0.23307496309280396
+        },
+        {
+          "chunk_id": "abd59f940a3286d0c3e65f2867158429392d953180f28eae36ee8aee4e09157a",
+          "source_path": "troubleshooting.md",
+          "char_start": 2749,
+          "char_end": 3139,
+          "score": 0.2328486442565918
+        },
+        {
+          "chunk_id": "f97349e8cfef099c01d0d279608e07bcf66746cb6b4a1768509a103d1078d611",
+          "source_path": "known_issues.md",
+          "char_start": 2025,
+          "char_end": 2510,
+          "score": 0.2323026955127716
+        },
+        {
+          "chunk_id": "a172c20b5514887823f417364498f7bd54c230bf4db7509f73d09d94955fe595",
+          "source_path": "troubleshooting.md",
+          "char_start": 0,
+          "char_end": 202,
+          "score": 0.23219716548919678
+        }
+      ]
+    },
+    {
+      "id": "D008",
+      "category": "semantic_paraphrase",
+      "answerable": true,
+      "question": "If the assistant never sends documents over the internet, are my saved files automatically protected from someone reading the disk?",
+      "metrics": {
+        "1": {
+          "recall": 0.0,
+          "complete": false,
+          "rr": 0.0
+        },
+        "3": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 0.5
+        },
+        "5": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 0.5
+        },
+        "10": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 0.5
+        }
+      },
+      "search_ms": 4.813999999896623,
+      "dense_timings": {
+        "query_embedding_ms": 4.734999994980171,
+        "vector_search_ms": 0.06800000846851617,
+        "token_lengths": [
+          24
+        ],
+        "tokenization_ms": 0.17250000382773578,
+        "onnx_ms": 4.3532000127015635,
+        "pooling_ms": 0.15600000915583223
+      },
+      "hits": [
+        {
+          "chunk_id": "b360f2999762c323150e144454291227fa0351ad4dd7e06f0e38485ac33be0a2",
+          "source_path": "faq.txt",
+          "char_start": 2622,
+          "char_end": 3296,
+          "score": 0.5196598172187805
+        },
+        {
+          "chunk_id": "ce77a9f850395defe78b3cae733af340a1dacd5b5b8fc2fc01a616dd2cb1cc79",
+          "source_path": "security_privacy.md",
+          "char_start": 765,
+          "char_end": 1295,
+          "score": 0.5096128582954407
+        },
+        {
+          "chunk_id": "130ba9169d8f8b8c6570b4a9d3d2431a34ffeb6076042fb041e88bde2fbaa2d1",
+          "source_path": "faq.txt",
+          "char_start": 2215,
+          "char_end": 2622,
+          "score": 0.4225982427597046
+        },
+        {
+          "chunk_id": "df4dbeab0fe7eb4e7290f5627e49552b89b4d23b405180948daaa4d28df8f4bf",
+          "source_path": "security_privacy.md",
+          "char_start": 2192,
+          "char_end": 2710,
+          "score": 0.3902372717857361
+        },
+        {
+          "chunk_id": "4c4e0763dff039e46f185cf99668f853fd630e99300a5bff417f770ef2cc7663",
+          "source_path": "security_privacy.md",
+          "char_start": 1762,
+          "char_end": 2192,
+          "score": 0.35867416858673096
+        },
+        {
+          "chunk_id": "e115888556bde9539aa91b6d1aa8e9e9c426da45317544b3cf134f43988e3a76",
+          "source_path": "security_privacy.md",
+          "char_start": 3134,
+          "char_end": 3704,
+          "score": 0.3476317822933197
+        },
+        {
+          "chunk_id": "0dcc08c0733b4db4755b775782441cbedcdc9f0bf13db6769380b885959cefea",
+          "source_path": "security_privacy.md",
+          "char_start": 1295,
+          "char_end": 1762,
+          "score": 0.30203777551651
+        },
+        {
+          "chunk_id": "d306c460ae172beb42877bae3ddeb44f6e4459364058628cb6f4ece8f29c04ca",
+          "source_path": "security_privacy.md",
+          "char_start": 2710,
+          "char_end": 3134,
+          "score": 0.2789662480354309
+        },
+        {
+          "chunk_id": "f760b9927115b010fef74aa476ae53df1a81af01acf0d91971dde6158b7b75a1",
+          "source_path": "security_privacy.md",
+          "char_start": 216,
+          "char_end": 765,
+          "score": 0.25756505131721497
+        },
+        {
+          "chunk_id": "14fc5b725bacf6235a74ef27111be9563383de94c3074781c2a220344af5f025",
+          "source_path": "error_codes.txt",
+          "char_start": 2820,
+          "char_end": 3478,
+          "score": 0.25041842460632324
+        }
+      ]
+    },
+    {
+      "id": "D009",
+      "category": "exact_identifier",
+      "answerable": true,
+      "question": "What does AX-204 mean, and which components should be checked first?",
+      "metrics": {
+        "1": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "3": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "5": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "10": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        }
+      },
+      "search_ms": 3.817499993601814,
+      "dense_timings": {
+        "query_embedding_ms": 3.7423000030685216,
+        "vector_search_ms": 0.06410000787582248,
+        "token_lengths": [
+          17
+        ],
+        "tokenization_ms": 0.12820000119972974,
+        "onnx_ms": 3.39880000683479,
+        "pooling_ms": 0.1596000074641779
+      },
+      "hits": [
+        {
+          "chunk_id": "378f66f7277accc632796d757b9935c3479289ccc48c3c702d155decfc3d7f50",
+          "source_path": "error_codes.txt",
+          "char_start": 689,
+          "char_end": 1044,
+          "score": 0.5430432558059692
+        },
+        {
+          "chunk_id": "42e370c5dfb91395d5f6d2d893da2b203831ab06c8c601c9f5b4fa71e0741cd9",
+          "source_path": "error_codes.txt",
+          "char_start": 1674,
+          "char_end": 2326,
+          "score": 0.464065283536911
+        },
+        {
+          "chunk_id": "6c29c868805c540ed827aed9b3937b3e153d170a709cd6231cc992e87583238e",
+          "source_path": "error_codes.txt",
+          "char_start": 1044,
+          "char_end": 1674,
+          "score": 0.4226938486099243
+        },
+        {
+          "chunk_id": "e426ab9c651359890fafe577ff0ddefa5675b7a5b77651111bd1ae025b531974",
+          "source_path": "error_codes.txt",
+          "char_start": 0,
+          "char_end": 689,
+          "score": 0.39545053243637085
+        },
+        {
+          "chunk_id": "580a7ef730252a088af84eb4571d64efadc31539fd073e2da6e54e167f7776d8",
+          "source_path": "product_overview.md",
+          "char_start": 3215,
+          "char_end": 3583,
+          "score": 0.39451467990875244
+        },
+        {
+          "chunk_id": "2fc305a3e0abcd8a77903faad838ecff316a446aef472aa9b9f7e14fc35871e4",
+          "source_path": "hardware_architecture.md",
+          "char_start": 3282,
+          "char_end": 3728,
+          "score": 0.3538050651550293
+        },
+        {
+          "chunk_id": "f95ac3699d183cf038ef22ef60375167a57f91bf6740b0a9f15f0ac0700bc7eb",
+          "source_path": "atlas_pro_16.md",
+          "char_start": 3258,
+          "char_end": 3493,
+          "score": 0.33849459886550903
+        },
+        {
+          "chunk_id": "673cfcf50136fb2caa7d5b69284b21aa3ab3bef4492e99a5c0e105e3f79882b0",
+          "source_path": "known_issues.md",
+          "char_start": 725,
+          "char_end": 1195,
+          "score": 0.3340476453304291
+        },
+        {
+          "chunk_id": "930f0d0a7d6c17d57bb144715802e357913abac36e21beab06766264c2081c12",
+          "source_path": "firmware_release_notes.md",
+          "char_start": 204,
+          "char_end": 686,
+          "score": 0.33359140157699585
+        },
+        {
+          "chunk_id": "71ec9a686811d16e57ae5d8cfac6a6b7f535f2d243b764568e04d0ab86666d04",
+          "source_path": "product_overview.md",
+          "char_start": 2733,
+          "char_end": 3215,
+          "score": 0.3189659118652344
+        }
+      ]
+    },
+    {
+      "id": "D010",
+      "category": "exact_identifier",
+      "answerable": true,
+      "question": "What does MX-310 indicate?",
+      "metrics": {
+        "1": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "3": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "5": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "10": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        }
+      },
+      "search_ms": 2.9211999935796484,
+      "dense_timings": {
+        "query_embedding_ms": 2.8514000005088747,
+        "vector_search_ms": 0.05889999738428742,
+        "token_lengths": [
+          9
+        ],
+        "tokenization_ms": 0.10010000551119447,
+        "onnx_ms": 2.584500005468726,
+        "pooling_ms": 0.11819999781437218
+      },
+      "hits": [
+        {
+          "chunk_id": "c8e29d340cdad061e0b918c6816a0cab9ed88473932dec4a14f3f9fbcbd3dd7c",
+          "source_path": "error_codes.txt",
+          "char_start": 2326,
+          "char_end": 2820,
+          "score": 0.4434046745300293
+        },
+        {
+          "chunk_id": "14fc5b725bacf6235a74ef27111be9563383de94c3074781c2a220344af5f025",
+          "source_path": "error_codes.txt",
+          "char_start": 2820,
+          "char_end": 3478,
+          "score": 0.44053030014038086
+        },
+        {
+          "chunk_id": "b9764c0f41ec28c96059b40a6edf9d088a74fd63d991ec57c0a744f327bda223",
+          "source_path": "troubleshooting.md",
+          "char_start": 2297,
+          "char_end": 2749,
+          "score": 0.3673487901687622
+        },
+        {
+          "chunk_id": "2fc305a3e0abcd8a77903faad838ecff316a446aef472aa9b9f7e14fc35871e4",
+          "source_path": "hardware_architecture.md",
+          "char_start": 3282,
+          "char_end": 3728,
+          "score": 0.31762367486953735
+        },
+        {
+          "chunk_id": "580a7ef730252a088af84eb4571d64efadc31539fd073e2da6e54e167f7776d8",
+          "source_path": "product_overview.md",
+          "char_start": 3215,
+          "char_end": 3583,
+          "score": 0.28281310200691223
+        },
+        {
+          "chunk_id": "f97349e8cfef099c01d0d279608e07bcf66746cb6b4a1768509a103d1078d611",
+          "source_path": "known_issues.md",
+          "char_start": 2025,
+          "char_end": 2510,
+          "score": 0.2609332799911499
+        },
+        {
+          "chunk_id": "e426ab9c651359890fafe577ff0ddefa5675b7a5b77651111bd1ae025b531974",
+          "source_path": "error_codes.txt",
+          "char_start": 0,
+          "char_end": 689,
+          "score": 0.23738934099674225
+        },
+        {
+          "chunk_id": "e2b9a189d08099e43b422b4eb373d0607d57ddd84bffbf8ad78f0917573dd040",
+          "source_path": "local_ai_configuration.md",
+          "char_start": 2820,
+          "char_end": 3336,
+          "score": 0.2297399938106537
+        },
+        {
+          "chunk_id": "df22e8047bf07417ffb7c1fc089d5e943a5a584fd81b785a141a47334c793379",
+          "source_path": "error_codes.txt",
+          "char_start": 3478,
+          "char_end": 4041,
+          "score": 0.22836998105049133
+        },
+        {
+          "chunk_id": "62e9b29afed0e541364a1794fb05f0cf4bac7c3a93a109167bb15f4e6501d0d9",
+          "source_path": "local_ai_configuration.md",
+          "char_start": 777,
+          "char_end": 1373,
+          "score": 0.2199302315711975
+        }
+      ]
+    },
+    {
+      "id": "D011",
+      "category": "exact_identifier",
+      "answerable": true,
+      "question": "What should an operator verify when IX-101 appears?",
+      "metrics": {
+        "1": {
+          "recall": 0.0,
+          "complete": false,
+          "rr": 0.0
+        },
+        "3": {
+          "recall": 0.0,
+          "complete": false,
+          "rr": 0.0
+        },
+        "5": {
+          "recall": 0.0,
+          "complete": false,
+          "rr": 0.0
+        },
+        "10": {
+          "recall": 0.0,
+          "complete": false,
+          "rr": 0.0
+        }
+      },
+      "search_ms": 3.3466000022599474,
+      "dense_timings": {
+        "query_embedding_ms": 3.275099996244535,
+        "vector_search_ms": 0.06130000110715628,
+        "token_lengths": [
+          13
+        ],
+        "tokenization_ms": 0.10039999324362725,
+        "onnx_ms": 3.003799996804446,
+        "pooling_ms": 0.12360000982880592
+      },
+      "hits": [
+        {
+          "chunk_id": "df22e8047bf07417ffb7c1fc089d5e943a5a584fd81b785a141a47334c793379",
+          "source_path": "error_codes.txt",
+          "char_start": 3478,
+          "char_end": 4041,
+          "score": 0.3681448996067047
+        },
+        {
+          "chunk_id": "2fc305a3e0abcd8a77903faad838ecff316a446aef472aa9b9f7e14fc35871e4",
+          "source_path": "hardware_architecture.md",
+          "char_start": 3282,
+          "char_end": 3728,
+          "score": 0.28353264927864075
+        },
+        {
+          "chunk_id": "0c5d3eac7e3aaa1a3ec308b231c89992048b4cb56ed2b16af239f314c298f71c",
+          "source_path": "installation_guide.md",
+          "char_start": 2642,
+          "char_end": 3055,
+          "score": 0.27943968772888184
+        },
+        {
+          "chunk_id": "e426ab9c651359890fafe577ff0ddefa5675b7a5b77651111bd1ae025b531974",
+          "source_path": "error_codes.txt",
+          "char_start": 0,
+          "char_end": 689,
+          "score": 0.26793938875198364
+        },
+        {
+          "chunk_id": "e43871d6d9d0fd3a4c6d452da27ae161422b06dcd47bd3f6271056dcd682feed",
+          "source_path": "driver_compatibility.md",
+          "char_start": 2766,
+          "char_end": 3238,
+          "score": 0.25675198435783386
+        },
+        {
+          "chunk_id": "e2b9a189d08099e43b422b4eb373d0607d57ddd84bffbf8ad78f0917573dd040",
+          "source_path": "local_ai_configuration.md",
+          "char_start": 2820,
+          "char_end": 3336,
+          "score": 0.23434916138648987
+        },
+        {
+          "chunk_id": "0429cdef939de1c569f31e90c910525a5539b0db1b6e0884e0aa109e5c9d8ac2",
+          "source_path": "local_ai_configuration.md",
+          "char_start": 3336,
+          "char_end": 3766,
+          "score": 0.21921339631080627
+        },
+        {
+          "chunk_id": "e115888556bde9539aa91b6d1aa8e9e9c426da45317544b3cf134f43988e3a76",
+          "source_path": "security_privacy.md",
+          "char_start": 3134,
+          "char_end": 3704,
+          "score": 0.21822699904441833
+        },
+        {
+          "chunk_id": "b2518e8d23d9a999c8d1c533b8a375c4768f1824af183e94ba1f0279dccd261f",
+          "source_path": "hardware_architecture.md",
+          "char_start": 2930,
+          "char_end": 3282,
+          "score": 0.20916059613227844
+        },
+        {
+          "chunk_id": "f71a57d36fbb034bea1ae860f54c5a9c42fd57960b1e7c7496a96c28e079feb4",
+          "source_path": "installation_guide.md",
+          "char_start": 2166,
+          "char_end": 2642,
+          "score": 0.20897439122200012
+        }
+      ]
+    },
+    {
+      "id": "D012",
+      "category": "multi_document",
+      "answerable": true,
+      "question": "An AS01 has no usable NPU and reports AX-404. Is a notebook driver likely to fix this, and which providers can be used instead?",
+      "metrics": {
+        "1": {
+          "recall": 0.3333333333333333,
+          "complete": false,
+          "rr": 1.0
+        },
+        "3": {
+          "recall": 0.3333333333333333,
+          "complete": false,
+          "rr": 1.0
+        },
+        "5": {
+          "recall": 0.3333333333333333,
+          "complete": false,
+          "rr": 1.0
+        },
+        "10": {
+          "recall": 0.3333333333333333,
+          "complete": false,
+          "rr": 1.0
+        }
+      },
+      "search_ms": 5.7813000021269545,
+      "dense_timings": {
+        "query_embedding_ms": 5.708199998480268,
+        "vector_search_ms": 0.06130000110715628,
+        "token_lengths": [
+          33
+        ],
+        "tokenization_ms": 0.14819999341852963,
+        "onnx_ms": 5.363799995393492,
+        "pooling_ms": 0.13800000306218863
+      },
+      "hits": [
+        {
+          "chunk_id": "42e370c5dfb91395d5f6d2d893da2b203831ab06c8c601c9f5b4fa71e0741cd9",
+          "source_path": "error_codes.txt",
+          "char_start": 1674,
+          "char_end": 2326,
+          "score": 0.6408601403236389
+        },
+        {
+          "chunk_id": "378f66f7277accc632796d757b9935c3479289ccc48c3c702d155decfc3d7f50",
+          "source_path": "error_codes.txt",
+          "char_start": 689,
+          "char_end": 1044,
+          "score": 0.5969820618629456
+        },
+        {
+          "chunk_id": "6c29c868805c540ed827aed9b3937b3e153d170a709cd6231cc992e87583238e",
+          "source_path": "error_codes.txt",
+          "char_start": 1044,
+          "char_end": 1674,
+          "score": 0.5453249216079712
+        },
+        {
+          "chunk_id": "673cfcf50136fb2caa7d5b69284b21aa3ab3bef4492e99a5c0e105e3f79882b0",
+          "source_path": "known_issues.md",
+          "char_start": 725,
+          "char_end": 1195,
+          "score": 0.54414963722229
+        },
+        {
+          "chunk_id": "79c9c60afe6cd7eb77a750eacced26512543554e591c9ca15c74c7d8906166b4",
+          "source_path": "firmware_release_notes.md",
+          "char_start": 2464,
+          "char_end": 2960,
+          "score": 0.532484769821167
+        },
+        {
+          "chunk_id": "35132435c91b1572127163cf2c911dddb9352c3d45e4ee6ec9e5df80f8168c5e",
+          "source_path": "firmware_release_notes.md",
+          "char_start": 1269,
+          "char_end": 1783,
+          "score": 0.45842528343200684
+        },
+        {
+          "chunk_id": "d4183a9bf9413f607ee87c500fa9304fe2c92f9b2acb39022783a0da6f457a46",
+          "source_path": "driver_compatibility.md",
+          "char_start": 1377,
+          "char_end": 1865,
+          "score": 0.45576566457748413
+        },
+        {
+          "chunk_id": "8c2f24d45d1285d4df496af098f4def66e44c9a94b2bf645b3e49575f974538a",
+          "source_path": "firmware_release_notes.md",
+          "char_start": 686,
+          "char_end": 1269,
+          "score": 0.4502635896205902
+        },
+        {
+          "chunk_id": "362c50a5a265ff0dc89eecd6ab1cdab3843bdfa2e671dee65913c48993cf494a",
+          "source_path": "driver_compatibility.md",
+          "char_start": 1865,
+          "char_end": 2251,
+          "score": 0.44438350200653076
+        },
+        {
+          "chunk_id": "7b083cf4fcda6dc2f1a64fc09a479fdee6ea70fa2a3a54b444d7a975ef542764",
+          "source_path": "troubleshooting.md",
+          "char_start": 1191,
+          "char_end": 1818,
+          "score": 0.4314638376235962
+        }
+      ]
+    },
+    {
+      "id": "D013",
+      "category": "multi_document",
+      "answerable": true,
+      "question": "AP16 firmware 3.2 still reports a 30 W cap after switching to the supplied adapter. What is the normal Performance limit and which update fixes the mismatch?",
+      "metrics": {
+        "1": {
+          "recall": 0.5,
+          "complete": false,
+          "rr": 1.0
+        },
+        "3": {
+          "recall": 0.5,
+          "complete": false,
+          "rr": 1.0
+        },
+        "5": {
+          "recall": 0.5,
+          "complete": false,
+          "rr": 1.0
+        },
+        "10": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        }
+      },
+      "search_ms": 6.2135999905876815,
+      "dense_timings": {
+        "query_embedding_ms": 6.142300000647083,
+        "vector_search_ms": 0.05909999890718609,
+        "token_lengths": [
+          39
+        ],
+        "tokenization_ms": 0.1745999907143414,
+        "onnx_ms": 5.762199987657368,
+        "pooling_ms": 0.15219999477267265
+      },
+      "hits": [
+        {
+          "chunk_id": "e9bc6d14e4ae83433cd07f390b6feaaef6604bbf9696f534b2e07fd94f74c97b",
+          "source_path": "known_issues.md",
+          "char_start": 1602,
+          "char_end": 2025,
+          "score": 0.6892980337142944
+        },
+        {
+          "chunk_id": "f2ff977090c39e0c4cbe9d68e5d0072f77cceeff48a1be0febcf2e9b434cceda",
+          "source_path": "firmware_release_notes.md",
+          "char_start": 1783,
+          "char_end": 2464,
+          "score": 0.6632146835327148
+        },
+        {
+          "chunk_id": "bd100f4452bcd0dc14a47d60c1c12b2e67babc6492e9c02de8787948a3b7174c",
+          "source_path": "power_thermal_management.md",
+          "char_start": 1647,
+          "char_end": 2070,
+          "score": 0.5477999448776245
+        },
+        {
+          "chunk_id": "930f0d0a7d6c17d57bb144715802e357913abac36e21beab06766264c2081c12",
+          "source_path": "firmware_release_notes.md",
+          "char_start": 204,
+          "char_end": 686,
+          "score": 0.47515079379081726
+        },
+        {
+          "chunk_id": "2772144810d74c0e0679199a166c9dd700d019e94527bf5c1711c59cb6a1a15b",
+          "source_path": "atlas_pro_16.md",
+          "char_start": 1786,
+          "char_end": 2422,
+          "score": 0.4442479610443115
+        },
+        {
+          "chunk_id": "b5707ae53053ad8ce4cf3b635ada6fe1e63bf3c34f2ed5629baf7b1c90e331eb",
+          "source_path": "atlas_pro_16.md",
+          "char_start": 1207,
+          "char_end": 1903,
+          "score": 0.4429837763309479
+        },
+        {
+          "chunk_id": "8bbc81bc85c2783cedc4b82a59f62efa6b94b287584aa6ddb9f1dc9684690aca",
+          "source_path": "atlas_pro_16.md",
+          "char_start": 202,
+          "char_end": 634,
+          "score": 0.42348533868789673
+        },
+        {
+          "chunk_id": "252cf5de8e768cc62852235706ee7c2b276004157b87c1c42164da845e6d1f9c",
+          "source_path": "atlas_air_14.md",
+          "char_start": 1273,
+          "char_end": 1805,
+          "score": 0.4070237874984741
+        },
+        {
+          "chunk_id": "f95ac3699d183cf038ef22ef60375167a57f91bf6740b0a9f15f0ac0700bc7eb",
+          "source_path": "atlas_pro_16.md",
+          "char_start": 3258,
+          "char_end": 3493,
+          "score": 0.4068843126296997
+        },
+        {
+          "chunk_id": "23d717efaa4393b20a8b60e674f93b7278496127d169e5de025b906c8766b4b6",
+          "source_path": "atlas_air_14.md",
+          "char_start": 2659,
+          "char_end": 3109,
+          "score": 0.3996856212615967
+        }
+      ]
+    },
+    {
+      "id": "D014",
+      "category": "multi_document",
+      "answerable": true,
+      "question": "After removing the program, how can I delete retained application history and what happens to my original manuals?",
+      "metrics": {
+        "1": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "3": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "5": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "10": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        }
+      },
+      "search_ms": 4.304399990360253,
+      "dense_timings": {
+        "query_embedding_ms": 4.2314000020269305,
+        "vector_search_ms": 0.06260001100599766,
+        "token_lengths": [
+          24
+        ],
+        "tokenization_ms": 0.14010000450070947,
+        "onnx_ms": 3.9071999926818535,
+        "pooling_ms": 0.13509999553207308
+      },
+      "hits": [
+        {
+          "chunk_id": "b64ad623dbc721754ea84808a0efbe4d70ace6d66ac4506a212b2595f49e75a8",
+          "source_path": "installation_guide.md",
+          "char_start": 3055,
+          "char_end": 3645,
+          "score": 0.5058082342147827
+        },
+        {
+          "chunk_id": "4c4e0763dff039e46f185cf99668f853fd630e99300a5bff417f770ef2cc7663",
+          "source_path": "security_privacy.md",
+          "char_start": 1762,
+          "char_end": 2192,
+          "score": 0.46428102254867554
+        },
+        {
+          "chunk_id": "0dcc08c0733b4db4755b775782441cbedcdc9f0bf13db6769380b885959cefea",
+          "source_path": "security_privacy.md",
+          "char_start": 1295,
+          "char_end": 1762,
+          "score": 0.37836936116218567
+        },
+        {
+          "chunk_id": "130ba9169d8f8b8c6570b4a9d3d2431a34ffeb6076042fb041e88bde2fbaa2d1",
+          "source_path": "faq.txt",
+          "char_start": 2215,
+          "char_end": 2622,
+          "score": 0.273445725440979
+        },
+        {
+          "chunk_id": "b360f2999762c323150e144454291227fa0351ad4dd7e06f0e38485ac33be0a2",
+          "source_path": "faq.txt",
+          "char_start": 2622,
+          "char_end": 3296,
+          "score": 0.26774969696998596
+        },
+        {
+          "chunk_id": "7be47917cd81a25ae25d17672a67de36cffcd980e54fd6c4e161d7166572c38d",
+          "source_path": "local_ai_configuration.md",
+          "char_start": 1373,
+          "char_end": 1852,
+          "score": 0.2160046100616455
+        },
+        {
+          "chunk_id": "df22e8047bf07417ffb7c1fc089d5e943a5a584fd81b785a141a47334c793379",
+          "source_path": "error_codes.txt",
+          "char_start": 3478,
+          "char_end": 4041,
+          "score": 0.20627745985984802
+        },
+        {
+          "chunk_id": "db8bef76309184f1f144d89ee53b79951b14cffc30faef2ed5052888d80d8d34",
+          "source_path": "atlas_studio.md",
+          "char_start": 2506,
+          "char_end": 2922,
+          "score": 0.1993216574192047
+        },
+        {
+          "chunk_id": "9b40a7da212193110c2ce42581067666d3d465a6935ec6daea62b15e5548d45d",
+          "source_path": "local_ai_configuration.md",
+          "char_start": 1852,
+          "char_end": 2306,
+          "score": 0.18927091360092163
+        },
+        {
+          "chunk_id": "14fc5b725bacf6235a74ef27111be9563383de94c3074781c2a220344af5f025",
+          "source_path": "error_codes.txt",
+          "char_start": 2820,
+          "char_end": 3478,
+          "score": 0.18874526023864746
+        }
+      ]
+    },
+    {
+      "id": "D015",
+      "category": "distractor_heavy",
+      "answerable": true,
+      "question": "Which USB-C port accepts charging input on AA14, left or right?",
+      "metrics": {
+        "1": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "3": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "5": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "10": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        }
+      },
+      "search_ms": 3.8128000014694408,
+      "dense_timings": {
+        "query_embedding_ms": 3.7443999899551272,
+        "vector_search_ms": 0.05800000508315861,
+        "token_lengths": [
+          18
+        ],
+        "tokenization_ms": 0.11389999417588115,
+        "onnx_ms": 3.453800003626384,
+        "pooling_ms": 0.1294999965466559
+      },
+      "hits": [
+        {
+          "chunk_id": "dedeff688990da86e996538deabccb9d4b4130495d97138794c9a369bd0e32e2",
+          "source_path": "atlas_air_14.md",
+          "char_start": 2172,
+          "char_end": 2659,
+          "score": 0.5148500204086304
+        },
+        {
+          "chunk_id": "a32a978ed4380711be3603450a977da397ab9a1721949c179dbba925409dfa79",
+          "source_path": "atlas_pro_16.md",
+          "char_start": 2422,
+          "char_end": 2880,
+          "score": 0.3706502318382263
+        },
+        {
+          "chunk_id": "b5707ae53053ad8ce4cf3b635ada6fe1e63bf3c34f2ed5629baf7b1c90e331eb",
+          "source_path": "atlas_pro_16.md",
+          "char_start": 1207,
+          "char_end": 1903,
+          "score": 0.3136535882949829
+        },
+        {
+          "chunk_id": "bd100f4452bcd0dc14a47d60c1c12b2e67babc6492e9c02de8787948a3b7174c",
+          "source_path": "power_thermal_management.md",
+          "char_start": 1647,
+          "char_end": 2070,
+          "score": 0.2796107232570648
+        },
+        {
+          "chunk_id": "4648de5f5d8023351d4311aacce159bb468edcc6d93c7500df0c85a74aaf3701",
+          "source_path": "power_thermal_management.md",
+          "char_start": 1128,
+          "char_end": 1647,
+          "score": 0.2773740887641907
+        },
+        {
+          "chunk_id": "8c2f24d45d1285d4df496af098f4def66e44c9a94b2bf645b3e49575f974538a",
+          "source_path": "firmware_release_notes.md",
+          "char_start": 686,
+          "char_end": 1269,
+          "score": 0.27109020948410034
+        },
+        {
+          "chunk_id": "375fd6696e0673760e2a507dd6bc6b73e63925f5869f744df10482e3056c1ebc",
+          "source_path": "atlas_studio.md",
+          "char_start": 2051,
+          "char_end": 2506,
+          "score": 0.258760005235672
+        },
+        {
+          "chunk_id": "e9bc6d14e4ae83433cd07f390b6feaaef6604bbf9696f534b2e07fd94f74c97b",
+          "source_path": "known_issues.md",
+          "char_start": 1602,
+          "char_end": 2025,
+          "score": 0.24564260244369507
+        },
+        {
+          "chunk_id": "252cf5de8e768cc62852235706ee7c2b276004157b87c1c42164da845e6d1f9c",
+          "source_path": "atlas_air_14.md",
+          "char_start": 1273,
+          "char_end": 1805,
+          "score": 0.23631663620471954
+        },
+        {
+          "chunk_id": "306c5f709defe9449504907b2c9ff4da00d3cae84062f8bcdc437011225aeb70",
+          "source_path": "atlas_air_14.md",
+          "char_start": 202,
+          "char_end": 711,
+          "score": 0.23132869601249695
+        }
+      ]
+    },
+    {
+      "id": "D016",
+      "category": "distractor_heavy",
+      "answerable": true,
+      "question": "Which firmware fixes discrete graphics disappearing after an AP16 is undocked while asleep?",
+      "metrics": {
+        "1": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "3": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "5": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "10": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        }
+      },
+      "search_ms": 4.0056999860098585,
+      "dense_timings": {
+        "query_embedding_ms": 3.935699991416186,
+        "vector_search_ms": 0.0594000011915341,
+        "token_lengths": [
+          20
+        ],
+        "tokenization_ms": 0.1185999863082543,
+        "onnx_ms": 3.638399997726083,
+        "pooling_ms": 0.12589999823831022
+      },
+      "hits": [
+        {
+          "chunk_id": "5404d1a855374dff5665fe294e04349ff661a8982789d021fcb81c341f7a00df",
+          "source_path": "known_issues.md",
+          "char_start": 1195,
+          "char_end": 1602,
+          "score": 0.6302675008773804
+        },
+        {
+          "chunk_id": "f2ff977090c39e0c4cbe9d68e5d0072f77cceeff48a1be0febcf2e9b434cceda",
+          "source_path": "firmware_release_notes.md",
+          "char_start": 1783,
+          "char_end": 2464,
+          "score": 0.5793514251708984
+        },
+        {
+          "chunk_id": "35132435c91b1572127163cf2c911dddb9352c3d45e4ee6ec9e5df80f8168c5e",
+          "source_path": "firmware_release_notes.md",
+          "char_start": 1269,
+          "char_end": 1783,
+          "score": 0.5084000825881958
+        },
+        {
+          "chunk_id": "42e370c5dfb91395d5f6d2d893da2b203831ab06c8c601c9f5b4fa71e0741cd9",
+          "source_path": "error_codes.txt",
+          "char_start": 1674,
+          "char_end": 2326,
+          "score": 0.5066943168640137
+        },
+        {
+          "chunk_id": "673cfcf50136fb2caa7d5b69284b21aa3ab3bef4492e99a5c0e105e3f79882b0",
+          "source_path": "known_issues.md",
+          "char_start": 725,
+          "char_end": 1195,
+          "score": 0.48364898562431335
+        },
+        {
+          "chunk_id": "378f66f7277accc632796d757b9935c3479289ccc48c3c702d155decfc3d7f50",
+          "source_path": "error_codes.txt",
+          "char_start": 689,
+          "char_end": 1044,
+          "score": 0.43998536467552185
+        },
+        {
+          "chunk_id": "930f0d0a7d6c17d57bb144715802e357913abac36e21beab06766264c2081c12",
+          "source_path": "firmware_release_notes.md",
+          "char_start": 204,
+          "char_end": 686,
+          "score": 0.3875156044960022
+        },
+        {
+          "chunk_id": "5f9a44be7fce4bb5844bff51d5a979dd7545a40999d2103a1ecd5cafdcfd7ddd",
+          "source_path": "hardware_architecture.md",
+          "char_start": 1380,
+          "char_end": 1910,
+          "score": 0.3835352063179016
+        },
+        {
+          "chunk_id": "e1edc3f5da8266368297955e85a6fb9cd16f3febb591fa4e033f21806bb036df",
+          "source_path": "troubleshooting.md",
+          "char_start": 1818,
+          "char_end": 2297,
+          "score": 0.37433964014053345
+        },
+        {
+          "chunk_id": "f95ac3699d183cf038ef22ef60375167a57f91bf6740b0a9f15f0ac0700bc7eb",
+          "source_path": "atlas_pro_16.md",
+          "char_start": 3258,
+          "char_end": 3493,
+          "score": 0.36402425169944763
+        }
+      ]
+    },
+    {
+      "id": "D017",
+      "category": "distractor_heavy",
+      "answerable": true,
+      "question": "Is the seven-day diagnostic log retention also a seven-day deletion policy for chat history?",
+      "metrics": {
+        "1": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "3": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "5": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "10": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        }
+      },
+      "search_ms": 4.368299996713176,
+      "dense_timings": {
+        "query_embedding_ms": 4.2969999922206625,
+        "vector_search_ms": 0.060300008044578135,
+        "token_lengths": [
+          23
+        ],
+        "tokenization_ms": 0.12149999383836985,
+        "onnx_ms": 3.997499996330589,
+        "pooling_ms": 0.1309000072069466
+      },
+      "hits": [
+        {
+          "chunk_id": "0dcc08c0733b4db4755b775782441cbedcdc9f0bf13db6769380b885959cefea",
+          "source_path": "security_privacy.md",
+          "char_start": 1295,
+          "char_end": 1762,
+          "score": 0.6983330249786377
+        },
+        {
+          "chunk_id": "b360f2999762c323150e144454291227fa0351ad4dd7e06f0e38485ac33be0a2",
+          "source_path": "faq.txt",
+          "char_start": 2622,
+          "char_end": 3296,
+          "score": 0.34371665120124817
+        },
+        {
+          "chunk_id": "4c4e0763dff039e46f185cf99668f853fd630e99300a5bff417f770ef2cc7663",
+          "source_path": "security_privacy.md",
+          "char_start": 1762,
+          "char_end": 2192,
+          "score": 0.3088068962097168
+        },
+        {
+          "chunk_id": "130ba9169d8f8b8c6570b4a9d3d2431a34ffeb6076042fb041e88bde2fbaa2d1",
+          "source_path": "faq.txt",
+          "char_start": 2215,
+          "char_end": 2622,
+          "score": 0.18251371383666992
+        },
+        {
+          "chunk_id": "14fc5b725bacf6235a74ef27111be9563383de94c3074781c2a220344af5f025",
+          "source_path": "error_codes.txt",
+          "char_start": 2820,
+          "char_end": 3478,
+          "score": 0.17967554926872253
+        },
+        {
+          "chunk_id": "b64ad623dbc721754ea84808a0efbe4d70ace6d66ac4506a212b2595f49e75a8",
+          "source_path": "installation_guide.md",
+          "char_start": 3055,
+          "char_end": 3645,
+          "score": 0.16917529702186584
+        },
+        {
+          "chunk_id": "9b40a7da212193110c2ce42581067666d3d465a6935ec6daea62b15e5548d45d",
+          "source_path": "local_ai_configuration.md",
+          "char_start": 1852,
+          "char_end": 2306,
+          "score": 0.16500380635261536
+        },
+        {
+          "chunk_id": "abd59f940a3286d0c3e65f2867158429392d953180f28eae36ee8aee4e09157a",
+          "source_path": "troubleshooting.md",
+          "char_start": 2749,
+          "char_end": 3139,
+          "score": 0.15413790941238403
+        },
+        {
+          "chunk_id": "df22e8047bf07417ffb7c1fc089d5e943a5a584fd81b785a141a47334c793379",
+          "source_path": "error_codes.txt",
+          "char_start": 3478,
+          "char_end": 4041,
+          "score": 0.14726099371910095
+        },
+        {
+          "chunk_id": "c8ec4ed1282e315906ab41c8fdc11ced219ad9507ba952074333f8dc6ce83f2d",
+          "source_path": "known_issues.md",
+          "char_start": 2978,
+          "char_end": 3426,
+          "score": 0.12742726504802704
+        }
+      ]
+    },
+    {
+      "id": "D018",
+      "category": "numerical_configuration",
+      "answerable": true,
+      "question": "What is the maximum sustained processor limit on Air when unplugged in Performance mode?",
+      "metrics": {
+        "1": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "3": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "5": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "10": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        }
+      },
+      "search_ms": 3.819399993517436,
+      "dense_timings": {
+        "query_embedding_ms": 3.740800006198697,
+        "vector_search_ms": 0.06859999848529696,
+        "token_lengths": [
+          20
+        ],
+        "tokenization_ms": 0.12229999992996454,
+        "onnx_ms": 3.448000003118068,
+        "pooling_ms": 0.12490000517573208
+      },
+      "hits": [
+        {
+          "chunk_id": "252cf5de8e768cc62852235706ee7c2b276004157b87c1c42164da845e6d1f9c",
+          "source_path": "atlas_air_14.md",
+          "char_start": 1273,
+          "char_end": 1805,
+          "score": 0.5930269956588745
+        },
+        {
+          "chunk_id": "999b4ff02bbffd8f55d0e9e13e0e8358bea4ea2f4539146e958137d94c0ab765",
+          "source_path": "power_thermal_management.md",
+          "char_start": 211,
+          "char_end": 791,
+          "score": 0.5272085666656494
+        },
+        {
+          "chunk_id": "b5707ae53053ad8ce4cf3b635ada6fe1e63bf3c34f2ed5629baf7b1c90e331eb",
+          "source_path": "atlas_pro_16.md",
+          "char_start": 1207,
+          "char_end": 1903,
+          "score": 0.49729180335998535
+        },
+        {
+          "chunk_id": "4648de5f5d8023351d4311aacce159bb468edcc6d93c7500df0c85a74aaf3701",
+          "source_path": "power_thermal_management.md",
+          "char_start": 1128,
+          "char_end": 1647,
+          "score": 0.49160441756248474
+        },
+        {
+          "chunk_id": "2772144810d74c0e0679199a166c9dd700d019e94527bf5c1711c59cb6a1a15b",
+          "source_path": "atlas_pro_16.md",
+          "char_start": 1786,
+          "char_end": 2422,
+          "score": 0.48131170868873596
+        },
+        {
+          "chunk_id": "ae8bf959511278836f3cfc707bb7cab4d7db97ed4508e5fe0583a0415eca07fa",
+          "source_path": "atlas_studio.md",
+          "char_start": 1139,
+          "char_end": 1588,
+          "score": 0.47447994351387024
+        },
+        {
+          "chunk_id": "e4ed5544fb0dbc405d78b3e9614aadd78db7397cefe1d2e8dde32f41a590b5d4",
+          "source_path": "atlas_air_14.md",
+          "char_start": 1805,
+          "char_end": 2172,
+          "score": 0.46530887484550476
+        },
+        {
+          "chunk_id": "8935a60162dc3e186b6dae7b4efca98b95560bb6af0b62bb918ed5f5ebdde2ea",
+          "source_path": "power_thermal_management.md",
+          "char_start": 2070,
+          "char_end": 2493,
+          "score": 0.46237656474113464
+        },
+        {
+          "chunk_id": "f8676d2861f3f43feabeb3cc7b6d4dfa667d067865dcf9742d5339bef8355e4f",
+          "source_path": "power_thermal_management.md",
+          "char_start": 791,
+          "char_end": 1128,
+          "score": 0.43871062994003296
+        },
+        {
+          "chunk_id": "94024e2653b212ca18036947817ed4bfe083259c296e9b8900b20002153940ee",
+          "source_path": "power_thermal_management.md",
+          "char_start": 2944,
+          "char_end": 3396,
+          "score": 0.4371873736381531
+        }
+      ]
+    },
+    {
+      "id": "D019",
+      "category": "numerical_configuration",
+      "answerable": true,
+      "question": "How much free disk space is required by preflight, as distinct from the runtime installer size?",
+      "metrics": {
+        "1": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "3": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "5": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        },
+        "10": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 1.0
+        }
+      },
+      "search_ms": 4.149699991103262,
+      "dense_timings": {
+        "query_embedding_ms": 4.079899998032488,
+        "vector_search_ms": 0.0594000011915341,
+        "token_lengths": [
+          23
+        ],
+        "tokenization_ms": 0.1235999952768907,
+        "onnx_ms": 3.7684999988414347,
+        "pooling_ms": 0.1390999968862161
+      },
+      "hits": [
+        {
+          "chunk_id": "37022b15732fdef9e9d3a8b8be3d444663dcfef6e4296c651eaad91c37514ad7",
+          "source_path": "installation_guide.md",
+          "char_start": 211,
+          "char_end": 794,
+          "score": 0.4370605945587158
+        },
+        {
+          "chunk_id": "d796235d69048eba0b2d175f06f33c8deca270ff91ae5322501efec31e4daa17",
+          "source_path": "product_overview.md",
+          "char_start": 1458,
+          "char_end": 2153,
+          "score": 0.34915709495544434
+        },
+        {
+          "chunk_id": "5f92887a617bb6be98402e29d0743c420957bacd3b3fb405fcba91261834eeae",
+          "source_path": "hardware_architecture.md",
+          "char_start": 1910,
+          "char_end": 2463,
+          "score": 0.31289801001548767
+        },
+        {
+          "chunk_id": "62e9b29afed0e541364a1794fb05f0cf4bac7c3a93a109167bb15f4e6501d0d9",
+          "source_path": "local_ai_configuration.md",
+          "char_start": 777,
+          "char_end": 1373,
+          "score": 0.306490033864975
+        },
+        {
+          "chunk_id": "db8bef76309184f1f144d89ee53b79951b14cffc30faef2ed5052888d80d8d34",
+          "source_path": "atlas_studio.md",
+          "char_start": 2506,
+          "char_end": 2922,
+          "score": 0.28044429421424866
+        },
+        {
+          "chunk_id": "9048d55506a1cf08931240c997d48575e506e0efbeaded77b034af6ad8dd3f52",
+          "source_path": "installation_guide.md",
+          "char_start": 1229,
+          "char_end": 1750,
+          "score": 0.2767132520675659
+        },
+        {
+          "chunk_id": "71ec9a686811d16e57ae5d8cfac6a6b7f535f2d243b764568e04d0ab86666d04",
+          "source_path": "product_overview.md",
+          "char_start": 2733,
+          "char_end": 3215,
+          "score": 0.24415262043476105
+        },
+        {
+          "chunk_id": "239358070903245e657bb53c71ad122ef750809a510cd244140cb2c00f01b232",
+          "source_path": "hardware_architecture.md",
+          "char_start": 2463,
+          "char_end": 2930,
+          "score": 0.23443976044654846
+        },
+        {
+          "chunk_id": "5f9a44be7fce4bb5844bff51d5a979dd7545a40999d2103a1ecd5cafdcfd7ddd",
+          "source_path": "hardware_architecture.md",
+          "char_start": 1380,
+          "char_end": 1910,
+          "score": 0.23225191235542297
+        },
+        {
+          "chunk_id": "8bbc81bc85c2783cedc4b82a59f62efa6b94b287584aa6ddb9f1dc9684690aca",
+          "source_path": "atlas_pro_16.md",
+          "char_start": 202,
+          "char_end": 634,
+          "score": 0.23170238733291626
+        }
+      ]
+    },
+    {
+      "id": "D020",
+      "category": "numerical_configuration",
+      "answerable": true,
+      "question": "What minimum GPU driver version and family does AA14 require?",
+      "metrics": {
+        "1": {
+          "recall": 0.0,
+          "complete": false,
+          "rr": 0.0
+        },
+        "3": {
+          "recall": 0.0,
+          "complete": false,
+          "rr": 0.0
+        },
+        "5": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 0.2
+        },
+        "10": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 0.2
+        }
+      },
+      "search_ms": 3.486499990685843,
+      "dense_timings": {
+        "query_embedding_ms": 3.4185999975306913,
+        "vector_search_ms": 0.05750000127591193,
+        "token_lengths": [
+          15
+        ],
+        "tokenization_ms": 0.11100000119768083,
+        "onnx_ms": 3.1318999972427264,
+        "pooling_ms": 0.1289000065298751
+      },
+      "hits": [
+        {
+          "chunk_id": "87d3cfe559c633ccd36129e10bcc949ab4523f8a1b11364a8b2308e070e0957f",
+          "source_path": "atlas_air_14.md",
+          "char_start": 711,
+          "char_end": 1273,
+          "score": 0.5609480142593384
+        },
+        {
+          "chunk_id": "d4183a9bf9413f607ee87c500fa9304fe2c92f9b2acb39022783a0da6f457a46",
+          "source_path": "driver_compatibility.md",
+          "char_start": 1377,
+          "char_end": 1865,
+          "score": 0.5123662948608398
+        },
+        {
+          "chunk_id": "f1608e3256a4efe309f9f2763e1ca35c682148e6aa22a6d44a9981c1644fa94f",
+          "source_path": "atlas_pro_16.md",
+          "char_start": 634,
+          "char_end": 1207,
+          "score": 0.5041967034339905
+        },
+        {
+          "chunk_id": "5f9a44be7fce4bb5844bff51d5a979dd7545a40999d2103a1ecd5cafdcfd7ddd",
+          "source_path": "hardware_architecture.md",
+          "char_start": 1380,
+          "char_end": 1910,
+          "score": 0.49123913049697876
+        },
+        {
+          "chunk_id": "05960d8fb260bd7108e0d4e6c93af7d2ae090f2dd63e373785af8789e44d61a1",
+          "source_path": "driver_compatibility.md",
+          "char_start": 714,
+          "char_end": 1377,
+          "score": 0.4893585443496704
+        },
+        {
+          "chunk_id": "f2ff977090c39e0c4cbe9d68e5d0072f77cceeff48a1be0febcf2e9b434cceda",
+          "source_path": "firmware_release_notes.md",
+          "char_start": 1783,
+          "char_end": 2464,
+          "score": 0.48023301362991333
+        },
+        {
+          "chunk_id": "d1b1e88515832b56ad02f8b1f561303c746430f545db1235178a3040f44c7223",
+          "source_path": "driver_compatibility.md",
+          "char_start": 201,
+          "char_end": 714,
+          "score": 0.47462472319602966
+        },
+        {
+          "chunk_id": "306c5f709defe9449504907b2c9ff4da00d3cae84062f8bcdc437011225aeb70",
+          "source_path": "atlas_air_14.md",
+          "char_start": 202,
+          "char_end": 711,
+          "score": 0.46791258454322815
+        },
+        {
+          "chunk_id": "7fd5d470b9228096a0cbde5e63a750477c036aef9acb89a0bb668a0cdba0b71f",
+          "source_path": "product_overview.md",
+          "char_start": 813,
+          "char_end": 1458,
+          "score": 0.4636186957359314
+        },
+        {
+          "chunk_id": "71ec9a686811d16e57ae5d8cfac6a6b7f535f2d243b764568e04d0ab86666d04",
+          "source_path": "product_overview.md",
+          "char_start": 2733,
+          "char_end": 3215,
+          "score": 0.4489409327507019
+        }
+      ]
+    },
+    {
+      "id": "D021",
+      "category": "unanswerable",
+      "answerable": false,
+      "question": "Which Wi-Fi chipset model is fitted to the Atlas Air 14?",
+      "metrics": null,
+      "search_ms": 3.4556000027805567,
+      "dense_timings": {
+        "query_embedding_ms": 3.382199996849522,
+        "vector_search_ms": 0.06120000034570694,
+        "token_lengths": [
+          17
+        ],
+        "tokenization_ms": 0.10859999747481197,
+        "onnx_ms": 3.0959999858168885,
+        "pooling_ms": 0.12930000957567245
+      },
+      "hits": [
+        {
+          "chunk_id": "306c5f709defe9449504907b2c9ff4da00d3cae84062f8bcdc437011225aeb70",
+          "source_path": "atlas_air_14.md",
+          "char_start": 202,
+          "char_end": 711,
+          "score": 0.6281270980834961
+        },
+        {
+          "chunk_id": "dedeff688990da86e996538deabccb9d4b4130495d97138794c9a369bd0e32e2",
+          "source_path": "atlas_air_14.md",
+          "char_start": 2172,
+          "char_end": 2659,
+          "score": 0.5548848509788513
+        },
+        {
+          "chunk_id": "f95ac3699d183cf038ef22ef60375167a57f91bf6740b0a9f15f0ac0700bc7eb",
+          "source_path": "atlas_pro_16.md",
+          "char_start": 3258,
+          "char_end": 3493,
+          "score": 0.5484615564346313
+        },
+        {
+          "chunk_id": "9dc80881f6501ae2a573c65c004a3ff576e44fc5ee9e0f34ac687ad405f42367",
+          "source_path": "atlas_air_14.md",
+          "char_start": 0,
+          "char_end": 202,
+          "score": 0.5480321049690247
+        },
+        {
+          "chunk_id": "23d717efaa4393b20a8b60e674f93b7278496127d169e5de025b906c8766b4b6",
+          "source_path": "atlas_air_14.md",
+          "char_start": 2659,
+          "char_end": 3109,
+          "score": 0.5402321815490723
+        },
+        {
+          "chunk_id": "580a7ef730252a088af84eb4571d64efadc31539fd073e2da6e54e167f7776d8",
+          "source_path": "product_overview.md",
+          "char_start": 3215,
+          "char_end": 3583,
+          "score": 0.5317173004150391
+        },
+        {
+          "chunk_id": "d4183a9bf9413f607ee87c500fa9304fe2c92f9b2acb39022783a0da6f457a46",
+          "source_path": "driver_compatibility.md",
+          "char_start": 1377,
+          "char_end": 1865,
+          "score": 0.5163090229034424
+        },
+        {
+          "chunk_id": "252cf5de8e768cc62852235706ee7c2b276004157b87c1c42164da845e6d1f9c",
+          "source_path": "atlas_air_14.md",
+          "char_start": 1273,
+          "char_end": 1805,
+          "score": 0.5134663581848145
+        },
+        {
+          "chunk_id": "930f0d0a7d6c17d57bb144715802e357913abac36e21beab06766264c2081c12",
+          "source_path": "firmware_release_notes.md",
+          "char_start": 204,
+          "char_end": 686,
+          "score": 0.5129166841506958
+        },
+        {
+          "chunk_id": "7fd5d470b9228096a0cbde5e63a750477c036aef9acb89a0bb668a0cdba0b71f",
+          "source_path": "product_overview.md",
+          "char_start": 813,
+          "char_end": 1458,
+          "score": 0.4997824430465698
+        }
+      ]
+    },
+    {
+      "id": "D022",
+      "category": "unanswerable",
+      "answerable": false,
+      "question": "How many years of standard hardware warranty come with Atlas Studio?",
+      "metrics": null,
+      "search_ms": 3.234800009522587,
+      "dense_timings": {
+        "query_embedding_ms": 3.1676000071456656,
+        "vector_search_ms": 0.05660000897478312,
+        "token_lengths": [
+          15
+        ],
+        "tokenization_ms": 0.12060000153724104,
+        "onnx_ms": 2.879199993913062,
+        "pooling_ms": 0.12029999925289303
+      },
+      "hits": [
+        {
+          "chunk_id": "6c84f9531b9e80680768b4cbbd6f7c9a40646d6fdb6c7a81444f5c62594098bb",
+          "source_path": "atlas_studio.md",
+          "char_start": 2922,
+          "char_end": 3604,
+          "score": 0.5616450309753418
+        },
+        {
+          "chunk_id": "ae8bf959511278836f3cfc707bb7cab4d7db97ed4508e5fe0583a0415eca07fa",
+          "source_path": "atlas_studio.md",
+          "char_start": 1139,
+          "char_end": 1588,
+          "score": 0.541693925857544
+        },
+        {
+          "chunk_id": "753639f86a259a3bc615a128a473306d44f0af428867d8b41aca7ebedf47d7bb",
+          "source_path": "atlas_studio.md",
+          "char_start": 202,
+          "char_end": 712,
+          "score": 0.538434624671936
+        },
+        {
+          "chunk_id": "db8bef76309184f1f144d89ee53b79951b14cffc30faef2ed5052888d80d8d34",
+          "source_path": "atlas_studio.md",
+          "char_start": 2506,
+          "char_end": 2922,
+          "score": 0.5271952748298645
+        },
+        {
+          "chunk_id": "71ec9a686811d16e57ae5d8cfac6a6b7f535f2d243b764568e04d0ab86666d04",
+          "source_path": "product_overview.md",
+          "char_start": 2733,
+          "char_end": 3215,
+          "score": 0.5022937059402466
+        },
+        {
+          "chunk_id": "7b23f021a50d0b2629386f5f50e54309415570788bcc3529330060e137538acc",
+          "source_path": "atlas_studio.md",
+          "char_start": 0,
+          "char_end": 202,
+          "score": 0.49201083183288574
+        },
+        {
+          "chunk_id": "e43871d6d9d0fd3a4c6d452da27ae161422b06dcd47bd3f6271056dcd682feed",
+          "source_path": "driver_compatibility.md",
+          "char_start": 2766,
+          "char_end": 3238,
+          "score": 0.4872126281261444
+        },
+        {
+          "chunk_id": "7fd5d470b9228096a0cbde5e63a750477c036aef9acb89a0bb668a0cdba0b71f",
+          "source_path": "product_overview.md",
+          "char_start": 813,
+          "char_end": 1458,
+          "score": 0.4869685173034668
+        },
+        {
+          "chunk_id": "2a711076811b3b7a04a08e0181f1095e835caac82424598e9e40337ae9cf1d0a",
+          "source_path": "faq.txt",
+          "char_start": 0,
+          "char_end": 590,
+          "score": 0.48145830631256104
+        },
+        {
+          "chunk_id": "d1b1e88515832b56ad02f8b1f561303c746430f545db1235178a3040f44c7223",
+          "source_path": "driver_compatibility.md",
+          "char_start": 201,
+          "char_end": 714,
+          "score": 0.47576624155044556
+        }
+      ]
+    },
+    {
+      "id": "D023",
+      "category": "multi_turn",
+      "answerable": true,
+      "question": "Can I expand it, and to what capacity?",
+      "metrics": {
+        "1": {
+          "recall": 0.0,
+          "complete": false,
+          "rr": 0.0
+        },
+        "3": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 0.3333333333333333
+        },
+        "5": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 0.3333333333333333
+        },
+        "10": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 0.3333333333333333
+        }
+      },
+      "search_ms": 4.183199998806231,
+      "dense_timings": {
+        "query_embedding_ms": 4.107100001419894,
+        "vector_search_ms": 0.06320000102277845,
+        "token_lengths": [
+          23
+        ],
+        "tokenization_ms": 0.1238999975612387,
+        "onnx_ms": 3.7819999997736886,
+        "pooling_ms": 0.149200001033023
+      },
+      "hits": [
+        {
+          "chunk_id": "676d96f9beca7c1726702dc94af157d89e30afcb897615fd066f4304db4c8b59",
+          "source_path": "atlas_pro_16.md",
+          "char_start": 2880,
+          "char_end": 3258,
+          "score": 0.7523547410964966
+        },
+        {
+          "chunk_id": "db8bef76309184f1f144d89ee53b79951b14cffc30faef2ed5052888d80d8d34",
+          "source_path": "atlas_studio.md",
+          "char_start": 2506,
+          "char_end": 2922,
+          "score": 0.7127519845962524
+        },
+        {
+          "chunk_id": "8bbc81bc85c2783cedc4b82a59f62efa6b94b287584aa6ddb9f1dc9684690aca",
+          "source_path": "atlas_pro_16.md",
+          "char_start": 202,
+          "char_end": 634,
+          "score": 0.6962927579879761
+        },
+        {
+          "chunk_id": "f1608e3256a4efe309f9f2763e1ca35c682148e6aa22a6d44a9981c1644fa94f",
+          "source_path": "atlas_pro_16.md",
+          "char_start": 634,
+          "char_end": 1207,
+          "score": 0.6225244998931885
+        },
+        {
+          "chunk_id": "d796235d69048eba0b2d175f06f33c8deca270ff91ae5322501efec31e4daa17",
+          "source_path": "product_overview.md",
+          "char_start": 1458,
+          "char_end": 2153,
+          "score": 0.5985707640647888
+        },
+        {
+          "chunk_id": "7fd5d470b9228096a0cbde5e63a750477c036aef9acb89a0bb668a0cdba0b71f",
+          "source_path": "product_overview.md",
+          "char_start": 813,
+          "char_end": 1458,
+          "score": 0.5952154994010925
+        },
+        {
+          "chunk_id": "a32a978ed4380711be3603450a977da397ab9a1721949c179dbba925409dfa79",
+          "source_path": "atlas_pro_16.md",
+          "char_start": 2422,
+          "char_end": 2880,
+          "score": 0.5865745544433594
+        },
+        {
+          "chunk_id": "23d717efaa4393b20a8b60e674f93b7278496127d169e5de025b906c8766b4b6",
+          "source_path": "atlas_air_14.md",
+          "char_start": 2659,
+          "char_end": 3109,
+          "score": 0.5832609534263611
+        },
+        {
+          "chunk_id": "5f9a44be7fce4bb5844bff51d5a979dd7545a40999d2103a1ecd5cafdcfd7ddd",
+          "source_path": "hardware_architecture.md",
+          "char_start": 1380,
+          "char_end": 1910,
+          "score": 0.5750446319580078
+        },
+        {
+          "chunk_id": "306c5f709defe9449504907b2c9ff4da00d3cae84062f8bcdc437011225aeb70",
+          "source_path": "atlas_air_14.md",
+          "char_start": 202,
+          "char_end": 711,
+          "score": 0.5596321821212769
+        }
+      ]
+    },
+    {
+      "id": "D024",
+      "category": "multi_turn",
+      "answerable": true,
+      "question": "Which address should I connect to?",
+      "metrics": {
+        "1": {
+          "recall": 0.0,
+          "complete": false,
+          "rr": 0.0
+        },
+        "3": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 0.5
+        },
+        "5": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 0.5
+        },
+        "10": {
+          "recall": 1.0,
+          "complete": true,
+          "rr": 0.5
+        }
+      },
+      "search_ms": 4.223099997034296,
+      "dense_timings": {
+        "query_embedding_ms": 4.153899993980303,
+        "vector_search_ms": 0.057900004321709275,
+        "token_lengths": [
+          23
+        ],
+        "tokenization_ms": 0.13550001312978566,
+        "onnx_ms": 3.8395000010496005,
+        "pooling_ms": 0.12959999730810523
+      },
+      "hits": [
+        {
+          "chunk_id": "f760b9927115b010fef74aa476ae53df1a81af01acf0d91971dde6158b7b75a1",
+          "source_path": "security_privacy.md",
+          "char_start": 216,
+          "char_end": 765,
+          "score": 0.6233391761779785
+        },
+        {
+          "chunk_id": "5962f1a46e80619f065d7668c232c6052484b8706cd4ecc5588b6cc592e9a9c6",
+          "source_path": "local_ai_configuration.md",
+          "char_start": 2306,
+          "char_end": 2820,
+          "score": 0.6093132495880127
+        },
+        {
+          "chunk_id": "9048d55506a1cf08931240c997d48575e506e0efbeaded77b034af6ad8dd3f52",
+          "source_path": "installation_guide.md",
+          "char_start": 1229,
+          "char_end": 1750,
+          "score": 0.5679510831832886
+        },
+        {
+          "chunk_id": "16ebad879b4f21865b26f50afc6ed29fd5571459531eede1ee0f44d596dc71c9",
+          "source_path": "installation_guide.md",
+          "char_start": 1750,
+          "char_end": 2166,
+          "score": 0.5448606014251709
+        },
+        {
+          "chunk_id": "a580d26c4882e787a38884b903e10daeb23988bb104a84648302015885948bf8",
+          "source_path": "installation_guide.md",
+          "char_start": 794,
+          "char_end": 1229,
+          "score": 0.5113739371299744
+        },
+        {
+          "chunk_id": "95a00da137bb5b43743efabbbaef97a449e353f31c96879774e19d73b4a27056",
+          "source_path": "installation_guide.md",
+          "char_start": 0,
+          "char_end": 211,
+          "score": 0.5026108026504517
+        },
+        {
+          "chunk_id": "12e87171f50b6933031118c74ba76abae7301f34baeaadecf185792d40ebd368",
+          "source_path": "product_overview.md",
+          "char_start": 2228,
+          "char_end": 2733,
+          "score": 0.4938773512840271
+        },
+        {
+          "chunk_id": "f71a57d36fbb034bea1ae860f54c5a9c42fd57960b1e7c7496a96c28e079feb4",
+          "source_path": "installation_guide.md",
+          "char_start": 2166,
+          "char_end": 2642,
+          "score": 0.48739734292030334
+        },
+        {
+          "chunk_id": "37022b15732fdef9e9d3a8b8be3d444663dcfef6e4296c651eaad91c37514ad7",
+          "source_path": "installation_guide.md",
+          "char_start": 211,
+          "char_end": 794,
+          "score": 0.4786694049835205
+        },
+        {
+          "chunk_id": "a172c20b5514887823f417364498f7bd54c230bf4db7509f73d09d94955fe595",
+          "source_path": "troubleshooting.md",
+          "char_start": 0,
+          "char_end": 202,
+          "score": 0.4771127998828888
+        }
+      ]
+    }
+  ]
+}

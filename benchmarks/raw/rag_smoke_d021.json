@@ -1,0 +1,96 @@
+{
+  "generation": {
+    "answer": "Based on the provided source passages, there is no information regarding the specific Wi-Fi chipset model fitted to the Atlas Air 14. The text details the hardware specifications, including the 16 GB LPDDR memory, 512 GB NVMe SSD, display resolution, ports, and firmware considerations, but it does not mention the wireless connectivity components.\n\nTherefore, it is not established which Wi-Fi chipset model is fitted to the Atlas Air 14.",
+    "prompt_tokens": 702,
+    "generated_tokens": 95,
+    "reserved_output_tokens": 256,
+    "context_size": 5888,
+    "remaining_budget": 4929,
+    "context_headroom": 1,
+    "stop_type": "eos",
+    "truncated": false,
+    "preparation_ms": 33.39799999957904,
+    "inference_request_ms": 13781.141500003287,
+    "total_latency_ms": 13814.556600002106,
+    "runtime_timings": {
+      "cache_n": 0,
+      "prompt_n": 702,
+      "prompt_ms": 5730.016,
+      "prompt_per_token_ms": 8.162415954415954,
+      "prompt_per_second": 122.51274691030532,
+      "predicted_n": 95,
+      "predicted_ms": 8046.029,
+      "predicted_per_token_ms": 85.59605319148936,
+      "predicted_per_second": 11.68278165539796
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "chunk_id": "306c5f709defe9449504907b2c9ff4da00d3cae84062f8bcdc437011225aeb70",
+      "source_path": "atlas_air_14.md",
+      "char_start": 202,
+      "char_end": 711,
+      "line_start": 5,
+      "line_end": 8,
+      "score": 0.03252247488101534
+    },
+    {
+      "id": "S2",
+      "chunk_id": "9dc80881f6501ae2a573c65c004a3ff576e44fc5ee9e0f34ac687ad405f42367",
+      "source_path": "atlas_air_14.md",
+      "char_start": 0,
+      "char_end": 202,
+      "line_start": 1,
+      "line_end": 4,
+      "score": 0.032018442622950824
+    },
+    {
+      "id": "S3",
+      "chunk_id": "f95ac3699d183cf038ef22ef60375167a57f91bf6740b0a9f15f0ac0700bc7eb",
+      "source_path": "atlas_pro_16.md",
+      "char_start": 3258,
+      "char_end": 3493,
+      "line_start": 25,
+      "line_end": 27,
+      "score": 0.03057889822595705
+    },
+    {
+      "id": "S4",
+      "chunk_id": "23d717efaa4393b20a8b60e674f93b7278496127d169e5de025b906c8766b4b6",
+      "source_path": "atlas_air_14.md",
+      "char_start": 2659,
+      "char_end": 3109,
+      "line_start": 21,
+      "line_end": 22,
+      "score": 0.030309988518943745
+    },
+    {
+      "id": "S5",
+      "chunk_id": "dedeff688990da86e996538deabccb9d4b4130495d97138794c9a369bd0e32e2",
+      "source_path": "atlas_air_14.md",
+      "char_start": 2172,
+      "char_end": 2659,
+      "line_start": 17,
+      "line_end": 20,
+      "score": 0.016129032258064516
+    }
+  ],
+  "retrieved_count": 5,
+  "skipped": [],
+  "planned_prompt_tokens": 702,
+  "base_tokens": 144,
+  "evidence_delta_tokens": 558,
+  "history_turns": 0,
+  "retrieval_ms": 12.360000007902272,
+  "assembly_ms": 257.7845000050729,
+  "total_ms": 14084.991600000649,
+  "unknown_citations": [],
+  "cited_ids": [],
+  "question": "Which Wi-Fi chipset model is fitted to the Atlas Air 14?",
+  "method": "hybrid",
+  "top_k": 5,
+  "startup_ms": 3316.532199998619,
+  "max_tokens": 256,
+  "evidence_budget": 1600
+}

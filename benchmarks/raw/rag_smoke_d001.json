@@ -1,0 +1,100 @@
+{
+  "generation": {
+    "answer": "Based on the provided source passages, the native resolution of the Air 14 display is **1920 x 1200** and it operates at a refresh rate of **60 Hz**.\n\n*   **Resolution**: The text states, \"The display has a native resolution of 1920 x 1200\" [S1].\n*   **Refresh Rate**: The text states, \"The display has a native resolution of 1920 x 1200 and operates at 60 Hz\" [S1].\n\n(Note: The text also mentions that the thermal threshold for the processor is 90°C [S2], but this does not relate to the display's refresh rate.)",
+    "prompt_tokens": 712,
+    "generated_tokens": 155,
+    "reserved_output_tokens": 256,
+    "context_size": 5888,
+    "remaining_budget": 4919,
+    "context_headroom": 1,
+    "stop_type": "eos",
+    "truncated": false,
+    "preparation_ms": 33.13910000724718,
+    "inference_request_ms": 16710.41929999774,
+    "total_latency_ms": 16743.575400003465,
+    "runtime_timings": {
+      "cache_n": 0,
+      "prompt_n": 712,
+      "prompt_ms": 3185.266,
+      "prompt_per_token_ms": 4.4736882022471915,
+      "prompt_per_second": 223.52921231696192,
+      "predicted_n": 155,
+      "predicted_ms": 13508.062,
+      "predicted_per_token_ms": 87.7146883116883,
+      "predicted_per_second": 11.400599138499661
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "chunk_id": "306c5f709defe9449504907b2c9ff4da00d3cae84062f8bcdc437011225aeb70",
+      "source_path": "atlas_air_14.md",
+      "char_start": 202,
+      "char_end": 711,
+      "line_start": 5,
+      "line_end": 8,
+      "score": 0.03278688524590164
+    },
+    {
+      "id": "S2",
+      "chunk_id": "e4ed5544fb0dbc405d78b3e9614aadd78db7397cefe1d2e8dde32f41a590b5d4",
+      "source_path": "atlas_air_14.md",
+      "char_start": 1805,
+      "char_end": 2172,
+      "line_start": 15,
+      "line_end": 16,
+      "score": 0.03055037313432836
+    },
+    {
+      "id": "S3",
+      "chunk_id": "aa58369bcc4dd4c10c625251d0d685296914ec9cd96306e30eb9c8b09289f8ec",
+      "source_path": "atlas_air_14.md",
+      "char_start": 3109,
+      "char_end": 3441,
+      "line_start": 23,
+      "line_end": 25,
+      "score": 0.030536130536130537
+    },
+    {
+      "id": "S4",
+      "chunk_id": "87d3cfe559c633ccd36129e10bcc949ab4523f8a1b11364a8b2308e070e0957f",
+      "source_path": "atlas_air_14.md",
+      "char_start": 711,
+      "char_end": 1273,
+      "line_start": 9,
+      "line_end": 10,
+      "score": 0.0304147465437788
+    },
+    {
+      "id": "S5",
+      "chunk_id": "9dc80881f6501ae2a573c65c004a3ff576e44fc5ee9e0f34ac687ad405f42367",
+      "source_path": "atlas_air_14.md",
+      "char_start": 0,
+      "char_end": 202,
+      "line_start": 1,
+      "line_end": 4,
+      "score": 0.030117753623188408
+    }
+  ],
+  "retrieved_count": 5,
+  "skipped": [],
+  "planned_prompt_tokens": 712,
+  "base_tokens": 145,
+  "evidence_delta_tokens": 567,
+  "history_turns": 0,
+  "retrieval_ms": 5.899100011447445,
+  "assembly_ms": 206.56869999947958,
+  "total_ms": 16956.397900008596,
+  "unknown_citations": [],
+  "cited_ids": [
+    "[S1]",
+    "[S2]"
+  ],
+  "question": "What is the native resolution and refresh rate of the Air 14 display?",
+  "method": "hybrid",
+  "top_k": 5,
+  "startup_ms": 2814.447700002347,
+  "max_tokens": 256,
+  "evidence_budget": 1600,
+  "included_evidence_recall": 1.0
+}
