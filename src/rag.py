@@ -1,23 +1,54 @@
 """Minimal local RAG orchestration; no evaluation answer keys in this module."""
 import re
 from time import perf_counter
-from src.context import pack_context, checked_history, check_text
+from src.context import pack_context, checked_history, check_text, select_history, SYSTEM
 from src.retrieval import retrieval_query
 
 
+def bounded_retrieval_query(question, history, token_count, limit=256):
+    """Keep the current question intact; add a contiguous suffix of prior user messages."""
+    check_text(question)
+    if type(limit) is not int or limit <= 0:
+        raise ValueError('Query token limit must be positive')
+    if token_count(question) > limit:
+        raise ValueError(f'Current question exceeds embedding query limit ({limit} tokens); shorten it.')
+    kept = []
+    for i in range(len(history)-2, -1, -2):
+        trial = history[i:i+2] + kept
+        if token_count(retrieval_query(question, trial)) > limit:
+            break
+        kept = trial
+    return retrieval_query(question, kept), len(kept)//2
+
+
 def answer_question(client, index, question, history=(), *, top_k=5,
-                    max_tokens=256, evidence_budget=1600):
+                    max_tokens=256, evidence_budget=1600, system_prompt=SYSTEM,
+                    history_budget=None, query_token_count=None, query_token_limit=256):
     start = perf_counter()
     check_text(question)
-    # Bound retrieval history to the last two complete turns. Encoder rejects overflow.
-    history = checked_history(history)[-4:]
-    query = retrieval_query(question, history)
-    hits = index.search(query, top_k=top_k)
-    retrieval_ms = (perf_counter()-start)*1000
+    history = checked_history(history)
+    original_turns = len(history)//2
+    history_start = perf_counter()
+    if history_budget is None:
+        history = history[-4:]
+    else:
+        client.verify_server()
+        history = select_history(client, question, history, system_prompt=system_prompt,
+                                 history_budget=history_budget, evidence_budget=evidence_budget,
+                                 max_tokens=max_tokens)
+    history_ms = (perf_counter()-history_start)*1000
     t = perf_counter()
-    client.verify_server()
+    if query_token_count is None:
+        query, query_turns = retrieval_query(question, history), len(history)//2
+    else:
+        query, query_turns = bounded_retrieval_query(question, history, query_token_count, query_token_limit)
+    hits = index.search(query, top_k=top_k)
+    retrieval_ms = (perf_counter()-t)*1000
+    t = perf_counter()
+    if history_budget is None:
+        client.verify_server()
     packed = pack_context(client, question, history, hits, max_tokens=max_tokens,
-                          evidence_budget=evidence_budget, max_passages=top_k)
+                          evidence_budget=evidence_budget, max_passages=top_k, system_prompt=system_prompt)
     assembly_ms = (perf_counter()-t)*1000
     sources = [{'id':f'S{i}', 'chunk_id':h.chunk.chunk_id,
                 'source_path':h.chunk.source_path, 'char_start':h.chunk.char_start,
@@ -36,6 +67,8 @@ def answer_question(client, index, question, history=(), *, top_k=5,
     return {'generation':result, 'sources':sources, 'retrieved_count':len(hits),
             'skipped':packed.skipped, 'planned_prompt_tokens':packed.prompt_tokens,
             'base_tokens':packed.base_tokens, 'evidence_delta_tokens':packed.prompt_tokens-packed.base_tokens,
-            'history_turns':packed.history_turns, 'retrieval_ms':retrieval_ms,
+            'history_turns':packed.history_turns, 'original_history_turns':original_turns,
+            'retrieval_history_turns':query_turns, 'history_selection_ms':history_ms,
+            'retrieval_query_tokens':query_token_count(query) if query_token_count else None, 'retrieval_ms':retrieval_ms,
             'assembly_ms':assembly_ms, 'total_ms':(perf_counter()-start)*1000,
             'unknown_citations':sorted(cited-known), 'cited_ids':sorted(cited)}, packed

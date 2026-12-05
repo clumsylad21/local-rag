@@ -1,0 +1,2322 @@
+{
+  "dev_sha256": "a4752c6ae008e70f2c9cf9aae079fba6f0b70bbbe5765f82e8fdb47dbbe1ec93",
+  "corpus_manifest_sha256": "e677d1d3e1677cf607e9635f3f5a061d3aa3cee33718b8583312be688e185756",
+  "startup_ms": 4689.889300003415,
+  "margin": 0.02,
+  "proposed_threshold": 0.3310963916778564,
+  "summary": {
+    "threshold": 0.3310963916778564,
+    "answerable_rejected": {
+      "n": 22,
+      "count": 0
+    },
+    "in_domain_unanswerable_rejected": {
+      "n": 2,
+      "count": 0
+    },
+    "ood_calibration_rejected": {
+      "n": 12,
+      "count": 11
+    },
+    "ood_challenge_rejected": {
+      "n": 12,
+      "count": 12
+    }
+  },
+  "sweep": [
+    {
+      "threshold": 0.0,
+      "answerable_rejected": {
+        "n": 22,
+        "count": 0
+      },
+      "in_domain_unanswerable_rejected": {
+        "n": 2,
+        "count": 0
+      },
+      "ood_calibration_rejected": {
+        "n": 12,
+        "count": 0
+      },
+      "ood_challenge_rejected": {
+        "n": 12,
+        "count": 0
+      }
+    },
+    {
+      "threshold": 0.05,
+      "answerable_rejected": {
+        "n": 22,
+        "count": 0
+      },
+      "in_domain_unanswerable_rejected": {
+        "n": 2,
+        "count": 0
+      },
+      "ood_calibration_rejected": {
+        "n": 12,
+        "count": 0
+      },
+      "ood_challenge_rejected": {
+        "n": 12,
+        "count": 0
+      }
+    },
+    {
+      "threshold": 0.1,
+      "answerable_rejected": {
+        "n": 22,
+        "count": 0
+      },
+      "in_domain_unanswerable_rejected": {
+        "n": 2,
+        "count": 0
+      },
+      "ood_calibration_rejected": {
+        "n": 12,
+        "count": 5
+      },
+      "ood_challenge_rejected": {
+        "n": 12,
+        "count": 2
+      }
+    },
+    {
+      "threshold": 0.15,
+      "answerable_rejected": {
+        "n": 22,
+        "count": 0
+      },
+      "in_domain_unanswerable_rejected": {
+        "n": 2,
+        "count": 0
+      },
+      "ood_calibration_rejected": {
+        "n": 12,
+        "count": 8
+      },
+      "ood_challenge_rejected": {
+        "n": 12,
+        "count": 6
+      }
+    },
+    {
+      "threshold": 0.2,
+      "answerable_rejected": {
+        "n": 22,
+        "count": 0
+      },
+      "in_domain_unanswerable_rejected": {
+        "n": 2,
+        "count": 0
+      },
+      "ood_calibration_rejected": {
+        "n": 12,
+        "count": 9
+      },
+      "ood_challenge_rejected": {
+        "n": 12,
+        "count": 9
+      }
+    },
+    {
+      "threshold": 0.25,
+      "answerable_rejected": {
+        "n": 22,
+        "count": 0
+      },
+      "in_domain_unanswerable_rejected": {
+        "n": 2,
+        "count": 0
+      },
+      "ood_calibration_rejected": {
+        "n": 12,
+        "count": 10
+      },
+      "ood_challenge_rejected": {
+        "n": 12,
+        "count": 11
+      }
+    },
+    {
+      "threshold": 0.3,
+      "answerable_rejected": {
+        "n": 22,
+        "count": 0
+      },
+      "in_domain_unanswerable_rejected": {
+        "n": 2,
+        "count": 0
+      },
+      "ood_calibration_rejected": {
+        "n": 12,
+        "count": 11
+      },
+      "ood_challenge_rejected": {
+        "n": 12,
+        "count": 12
+      }
+    },
+    {
+      "threshold": 0.35,
+      "answerable_rejected": {
+        "n": 22,
+        "count": 0
+      },
+      "in_domain_unanswerable_rejected": {
+        "n": 2,
+        "count": 0
+      },
+      "ood_calibration_rejected": {
+        "n": 12,
+        "count": 11
+      },
+      "ood_challenge_rejected": {
+        "n": 12,
+        "count": 12
+      }
+    },
+    {
+      "threshold": 0.4,
+      "answerable_rejected": {
+        "n": 22,
+        "count": 2
+      },
+      "in_domain_unanswerable_rejected": {
+        "n": 2,
+        "count": 0
+      },
+      "ood_calibration_rejected": {
+        "n": 12,
+        "count": 11
+      },
+      "ood_challenge_rejected": {
+        "n": 12,
+        "count": 12
+      }
+    },
+    {
+      "threshold": 0.45,
+      "answerable_rejected": {
+        "n": 22,
+        "count": 7
+      },
+      "in_domain_unanswerable_rejected": {
+        "n": 2,
+        "count": 0
+      },
+      "ood_calibration_rejected": {
+        "n": 12,
+        "count": 12
+      },
+      "ood_challenge_rejected": {
+        "n": 12,
+        "count": 12
+      }
+    },
+    {
+      "threshold": 0.5,
+      "answerable_rejected": {
+        "n": 22,
+        "count": 7
+      },
+      "in_domain_unanswerable_rejected": {
+        "n": 2,
+        "count": 0
+      },
+      "ood_calibration_rejected": {
+        "n": 12,
+        "count": 12
+      },
+      "ood_challenge_rejected": {
+        "n": 12,
+        "count": 12
+      }
+    },
+    {
+      "threshold": 0.55,
+      "answerable_rejected": {
+        "n": 22,
+        "count": 12
+      },
+      "in_domain_unanswerable_rejected": {
+        "n": 2,
+        "count": 0
+      },
+      "ood_calibration_rejected": {
+        "n": 12,
+        "count": 12
+      },
+      "ood_challenge_rejected": {
+        "n": 12,
+        "count": 12
+      }
+    },
+    {
+      "threshold": 0.6,
+      "answerable_rejected": {
+        "n": 22,
+        "count": 15
+      },
+      "in_domain_unanswerable_rejected": {
+        "n": 2,
+        "count": 1
+      },
+      "ood_calibration_rejected": {
+        "n": 12,
+        "count": 12
+      },
+      "ood_challenge_rejected": {
+        "n": 12,
+        "count": 12
+      }
+    },
+    {
+      "threshold": 0.65,
+      "answerable_rejected": {
+        "n": 22,
+        "count": 18
+      },
+      "in_domain_unanswerable_rejected": {
+        "n": 2,
+        "count": 2
+      },
+      "ood_calibration_rejected": {
+        "n": 12,
+        "count": 12
+      },
+      "ood_challenge_rejected": {
+        "n": 12,
+        "count": 12
+      }
+    },
+    {
+      "threshold": 0.7,
+      "answerable_rejected": {
+        "n": 22,
+        "count": 20
+      },
+      "in_domain_unanswerable_rejected": {
+        "n": 2,
+        "count": 2
+      },
+      "ood_calibration_rejected": {
+        "n": 12,
+        "count": 12
+      },
+      "ood_challenge_rejected": {
+        "n": 12,
+        "count": 12
+      }
+    },
+    {
+      "threshold": 0.75,
+      "answerable_rejected": {
+        "n": 22,
+        "count": 21
+      },
+      "in_domain_unanswerable_rejected": {
+        "n": 2,
+        "count": 2
+      },
+      "ood_calibration_rejected": {
+        "n": 12,
+        "count": 12
+      },
+      "ood_challenge_rejected": {
+        "n": 12,
+        "count": 12
+      }
+    },
+    {
+      "threshold": 0.8,
+      "answerable_rejected": {
+        "n": 22,
+        "count": 22
+      },
+      "in_domain_unanswerable_rejected": {
+        "n": 2,
+        "count": 2
+      },
+      "ood_calibration_rejected": {
+        "n": 12,
+        "count": 12
+      },
+      "ood_challenge_rejected": {
+        "n": 12,
+        "count": 12
+      }
+    }
+  ],
+  "results": [
+    {
+      "id": "D001",
+      "group": "answerable",
+      "question": "What is the native resolution and refresh rate of the Air 14 display?",
+      "query": "What is the native resolution and refresh rate of the Air 14 display?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.5343374013900757,
+      "max_bm25": 16.6680799211208,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 16.988800023682415,
+      "elapsed_ms": 17.020400002365932,
+      "top5": [
+        {
+          "path": "atlas_air_14.md",
+          "chunk_id": "306c5f709defe9449504907b2c9ff4da00d3cae84062f8bcdc437011225aeb70",
+          "rrf": 0.03278688524590164
+        },
+        {
+          "path": "atlas_air_14.md",
+          "chunk_id": "e4ed5544fb0dbc405d78b3e9614aadd78db7397cefe1d2e8dde32f41a590b5d4",
+          "rrf": 0.03055037313432836
+        },
+        {
+          "path": "atlas_air_14.md",
+          "chunk_id": "aa58369bcc4dd4c10c625251d0d685296914ec9cd96306e30eb9c8b09289f8ec",
+          "rrf": 0.030536130536130537
+        },
+        {
+          "path": "atlas_air_14.md",
+          "chunk_id": "87d3cfe559c633ccd36129e10bcc949ab4523f8a1b11364a8b2308e070e0957f",
+          "rrf": 0.0304147465437788
+        },
+        {
+          "path": "atlas_air_14.md",
+          "chunk_id": "9dc80881f6501ae2a573c65c004a3ff576e44fc5ee9e0f34ac687ad405f42367",
+          "rrf": 0.030117753623188408
+        }
+      ]
+    },
+    {
+      "id": "D002",
+      "group": "answerable",
+      "question": "How many RAM slots are occupied in a factory Atlas Studio?",
+      "query": "How many RAM slots are occupied in a factory Atlas Studio?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.7112529277801514,
+      "max_bm25": 16.892312993474683,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 8.804799988865852,
+      "elapsed_ms": 8.831400016788393,
+      "top5": [
+        {
+          "path": "atlas_studio.md",
+          "chunk_id": "753639f86a259a3bc615a128a473306d44f0af428867d8b41aca7ebedf47d7bb",
+          "rrf": 0.03278688524590164
+        },
+        {
+          "path": "product_overview.md",
+          "chunk_id": "d796235d69048eba0b2d175f06f33c8deca270ff91ae5322501efec31e4daa17",
+          "rrf": 0.03200204813108039
+        },
+        {
+          "path": "atlas_studio.md",
+          "chunk_id": "db8bef76309184f1f144d89ee53b79951b14cffc30faef2ed5052888d80d8d34",
+          "rrf": 0.0315136476426799
+        },
+        {
+          "path": "atlas_pro_16.md",
+          "chunk_id": "8bbc81bc85c2783cedc4b82a59f62efa6b94b287584aa6ddb9f1dc9684690aca",
+          "rrf": 0.03125763125763126
+        },
+        {
+          "path": "faq.txt",
+          "chunk_id": "08f7d7bcd765396f380f7c959a767697b9049e037cb3f8955df2c089926dc8aa",
+          "rrf": 0.015625
+        }
+      ]
+    },
+    {
+      "id": "D003",
+      "group": "answerable",
+      "question": "Does normal use of the assistant require administrator privileges?",
+      "query": "Does normal use of the assistant require administrator privileges?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.4383547902107239,
+      "max_bm25": 9.499219986770424,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 6.444599974201992,
+      "elapsed_ms": 6.469499989179894,
+      "top5": [
+        {
+          "path": "installation_guide.md",
+          "chunk_id": "9048d55506a1cf08931240c997d48575e506e0efbeaded77b034af6ad8dd3f52",
+          "rrf": 0.030679156908665108
+        },
+        {
+          "path": "local_ai_configuration.md",
+          "chunk_id": "91581908a717005848968898335def04fd961f72e911139570e20862b109dd3d",
+          "rrf": 0.030330882352941176
+        },
+        {
+          "path": "security_privacy.md",
+          "chunk_id": "f760b9927115b010fef74aa476ae53df1a81af01acf0d91971dde6158b7b75a1",
+          "rrf": 0.02964426877470356
+        },
+        {
+          "path": "security_privacy.md",
+          "chunk_id": "ce77a9f850395defe78b3cae733af340a1dacd5b5b8fc2fc01a616dd2cb1cc79",
+          "rrf": 0.01639344262295082
+        },
+        {
+          "path": "driver_compatibility.md",
+          "chunk_id": "7b917f6f68708bd541b6663626f68deba095dfe61287b3d93810af4c4eaeb633",
+          "rrf": 0.016129032258064516
+        }
+      ]
+    },
+    {
+      "id": "D004",
+      "group": "answerable",
+      "question": "Does the Air have a built-in wired Ethernet connector?",
+      "query": "Does the Air have a built-in wired Ethernet connector?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.40044745802879333,
+      "max_bm25": 13.932169385225116,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 8.597000007284805,
+      "elapsed_ms": 8.630600001197308,
+      "top5": [
+        {
+          "path": "atlas_air_14.md",
+          "chunk_id": "dedeff688990da86e996538deabccb9d4b4130495d97138794c9a369bd0e32e2",
+          "rrf": 0.03278688524590164
+        },
+        {
+          "path": "atlas_studio.md",
+          "chunk_id": "375fd6696e0673760e2a507dd6bc6b73e63925f5869f744df10482e3056c1ebc",
+          "rrf": 0.031754032258064516
+        },
+        {
+          "path": "atlas_pro_16.md",
+          "chunk_id": "a32a978ed4380711be3603450a977da397ab9a1721949c179dbba925409dfa79",
+          "rrf": 0.03149801587301587
+        },
+        {
+          "path": "atlas_air_14.md",
+          "chunk_id": "aa58369bcc4dd4c10c625251d0d685296914ec9cd96306e30eb9c8b09289f8ec",
+          "rrf": 0.029411764705882353
+        },
+        {
+          "path": "atlas_pro_16.md",
+          "chunk_id": "8bbc81bc85c2783cedc4b82a59f62efa6b94b287584aa6ddb9f1dc9684690aca",
+          "rrf": 0.016129032258064516
+        }
+      ]
+    },
+    {
+      "id": "D005",
+      "group": "answerable",
+      "question": "Why does the amount of memory available to the graphics processor fluctuate on the lightweight notebook?",
+      "query": "Why does the amount of memory available to the graphics processor fluctuate on the lightweight notebook?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.5811712741851807,
+      "max_bm25": 13.389468468237725,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 9.507999988272786,
+      "elapsed_ms": 9.536600002320483,
+      "top5": [
+        {
+          "path": "faq.txt",
+          "chunk_id": "648b22c1c57891af82d95ef02eb597713469783a2b38b7a54ae7fa5dfe36f72e",
+          "rrf": 0.03278688524590164
+        },
+        {
+          "path": "hardware_architecture.md",
+          "chunk_id": "5f9a44be7fce4bb5844bff51d5a979dd7545a40999d2103a1ecd5cafdcfd7ddd",
+          "rrf": 0.031746031746031744
+        },
+        {
+          "path": "faq.txt",
+          "chunk_id": "08f7d7bcd765396f380f7c959a767697b9049e037cb3f8955df2c089926dc8aa",
+          "rrf": 0.031054405392392875
+        },
+        {
+          "path": "atlas_studio.md",
+          "chunk_id": "db8bef76309184f1f144d89ee53b79951b14cffc30faef2ed5052888d80d8d34",
+          "rrf": 0.030536130536130537
+        },
+        {
+          "path": "atlas_pro_16.md",
+          "chunk_id": "f1608e3256a4efe309f9f2763e1ca35c682148e6aa22a6d44a9981c1644fa94f",
+          "rrf": 0.030309988518943745
+        }
+      ]
+    },
+    {
+      "id": "D006",
+      "group": "answerable",
+      "question": "I picked graphics acceleration but the answer still arrives through the processor. How can that happen?",
+      "query": "I picked graphics acceleration but the answer still arrives through the processor. How can that happen?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.4179303050041199,
+      "max_bm25": 12.06231307031105,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 8.989599999040365,
+      "elapsed_ms": 9.015099989483133,
+      "top5": [
+        {
+          "path": "faq.txt",
+          "chunk_id": "13cf46ed3794ea7487446cbadea3a6e61a927fb741330b1edb9ec6d5acd604a5",
+          "rrf": 0.03278688524590164
+        },
+        {
+          "path": "atlas_studio.md",
+          "chunk_id": "6c84f9531b9e80680768b4cbbd6f7c9a40646d6fdb6c7a81444f5c62594098bb",
+          "rrf": 0.016129032258064516
+        },
+        {
+          "path": "product_overview.md",
+          "chunk_id": "c41d73c18ca444528d86bee458dbc2ba5f28634a6219982198c33baeb4b1f476",
+          "rrf": 0.016129032258064516
+        },
+        {
+          "path": "atlas_air_14.md",
+          "chunk_id": "87d3cfe559c633ccd36129e10bcc949ab4523f8a1b11364a8b2308e070e0957f",
+          "rrf": 0.015873015873015872
+        },
+        {
+          "path": "atlas_pro_16.md",
+          "chunk_id": "2772144810d74c0e0679199a166c9dd700d019e94527bf5c1711c59cb6a1a15b",
+          "rrf": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "D007",
+      "group": "answerable",
+      "question": "I fixed a typo in a manual, but the assistant keeps quoting the old wording. What should I do?",
+      "query": "I fixed a typo in a manual, but the assistant keeps quoting the old wording. What should I do?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.35109639167785645,
+      "max_bm25": 6.167612893043206,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 12.478999997256324,
+      "elapsed_ms": 12.514300004113466,
+      "top5": [
+        {
+          "path": "troubleshooting.md",
+          "chunk_id": "70cc0c187ed4bd14529fafaaf7436a76b21099af21c5e4890f0df487e103d58f",
+          "rrf": 0.03131881575727918
+        },
+        {
+          "path": "local_ai_configuration.md",
+          "chunk_id": "0429cdef939de1c569f31e90c910525a5539b0db1b6e0884e0aa109e5c9d8ac2",
+          "rrf": 0.030536130536130537
+        },
+        {
+          "path": "error_codes.txt",
+          "chunk_id": "378f66f7277accc632796d757b9935c3479289ccc48c3c702d155decfc3d7f50",
+          "rrf": 0.01639344262295082
+        },
+        {
+          "path": "local_ai_configuration.md",
+          "chunk_id": "7be47917cd81a25ae25d17672a67de36cffcd980e54fd6c4e161d7166572c38d",
+          "rrf": 0.016129032258064516
+        },
+        {
+          "path": "security_privacy.md",
+          "chunk_id": "d306c460ae172beb42877bae3ddeb44f6e4459364058628cb6f4ece8f29c04ca",
+          "rrf": 0.016129032258064516
+        }
+      ]
+    },
+    {
+      "id": "D008",
+      "group": "answerable",
+      "question": "If the assistant never sends documents over the internet, are my saved files automatically protected from someone reading the disk?",
+      "query": "If the assistant never sends documents over the internet, are my saved files automatically protected from someone reading the disk?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.5196598172187805,
+      "max_bm25": 12.455489715135519,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 10.967200010782108,
+      "elapsed_ms": 11.003399995388463,
+      "top5": [
+        {
+          "path": "security_privacy.md",
+          "chunk_id": "ce77a9f850395defe78b3cae733af340a1dacd5b5b8fc2fc01a616dd2cb1cc79",
+          "rrf": 0.03225806451612903
+        },
+        {
+          "path": "faq.txt",
+          "chunk_id": "130ba9169d8f8b8c6570b4a9d3d2431a34ffeb6076042fb041e88bde2fbaa2d1",
+          "rrf": 0.03149801587301587
+        },
+        {
+          "path": "security_privacy.md",
+          "chunk_id": "4c4e0763dff039e46f185cf99668f853fd630e99300a5bff417f770ef2cc7663",
+          "rrf": 0.03076923076923077
+        },
+        {
+          "path": "security_privacy.md",
+          "chunk_id": "d306c460ae172beb42877bae3ddeb44f6e4459364058628cb6f4ece8f29c04ca",
+          "rrf": 0.029857397504456328
+        },
+        {
+          "path": "error_codes.txt",
+          "chunk_id": "14fc5b725bacf6235a74ef27111be9563383de94c3074781c2a220344af5f025",
+          "rrf": 0.028991596638655463
+        }
+      ]
+    },
+    {
+      "id": "D009",
+      "group": "answerable",
+      "question": "What does AX-204 mean, and which components should be checked first?",
+      "query": "What does AX-204 mean, and which components should be checked first?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.5430432558059692,
+      "max_bm25": 13.33848608849672,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 8.567199984099716,
+      "elapsed_ms": 8.602799993241206,
+      "top5": [
+        {
+          "path": "error_codes.txt",
+          "chunk_id": "378f66f7277accc632796d757b9935c3479289ccc48c3c702d155decfc3d7f50",
+          "rrf": 0.03278688524590164
+        },
+        {
+          "path": "error_codes.txt",
+          "chunk_id": "42e370c5dfb91395d5f6d2d893da2b203831ab06c8c601c9f5b4fa71e0741cd9",
+          "rrf": 0.016129032258064516
+        },
+        {
+          "path": "security_privacy.md",
+          "chunk_id": "d306c460ae172beb42877bae3ddeb44f6e4459364058628cb6f4ece8f29c04ca",
+          "rrf": 0.016129032258064516
+        },
+        {
+          "path": "atlas_air_14.md",
+          "chunk_id": "23d717efaa4393b20a8b60e674f93b7278496127d169e5de025b906c8766b4b6",
+          "rrf": 0.015873015873015872
+        },
+        {
+          "path": "error_codes.txt",
+          "chunk_id": "6c29c868805c540ed827aed9b3937b3e153d170a709cd6231cc992e87583238e",
+          "rrf": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "D010",
+      "group": "answerable",
+      "question": "What does MX-310 indicate?",
+      "query": "What does MX-310 indicate?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.4434046745300293,
+      "max_bm25": 12.003364138704963,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 6.766000005882233,
+      "elapsed_ms": 6.7922000016551465,
+      "top5": [
+        {
+          "path": "error_codes.txt",
+          "chunk_id": "c8e29d340cdad061e0b918c6816a0cab9ed88473932dec4a14f3f9fbcbd3dd7c",
+          "rrf": 0.03278688524590164
+        },
+        {
+          "path": "error_codes.txt",
+          "chunk_id": "14fc5b725bacf6235a74ef27111be9563383de94c3074781c2a220344af5f025",
+          "rrf": 0.03200204813108039
+        },
+        {
+          "path": "troubleshooting.md",
+          "chunk_id": "b9764c0f41ec28c96059b40a6edf9d088a74fd63d991ec57c0a744f327bda223",
+          "rrf": 0.03200204813108039
+        },
+        {
+          "path": "error_codes.txt",
+          "chunk_id": "e426ab9c651359890fafe577ff0ddefa5675b7a5b77651111bd1ae025b531974",
+          "rrf": 0.030309988518943745
+        },
+        {
+          "path": "atlas_studio.md",
+          "chunk_id": "688e16831669ced969e570163ae4ccc5bbae3a2baeb3353dc5f656170b48554b",
+          "rrf": 0.015625
+        }
+      ]
+    },
+    {
+      "id": "D011",
+      "group": "answerable",
+      "question": "What should an operator verify when IX-101 appears?",
+      "query": "What should an operator verify when IX-101 appears?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.3681448996067047,
+      "max_bm25": 15.114816932321252,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 7.497400016291067,
+      "elapsed_ms": 7.524700020439923,
+      "top5": [
+        {
+          "path": "installation_guide.md",
+          "chunk_id": "0c5d3eac7e3aaa1a3ec308b231c89992048b4cb56ed2b16af239f314c298f71c",
+          "rrf": 0.03200204813108039
+        },
+        {
+          "path": "error_codes.txt",
+          "chunk_id": "df22e8047bf07417ffb7c1fc089d5e943a5a584fd81b785a141a47334c793379",
+          "rrf": 0.031099324975891997
+        },
+        {
+          "path": "hardware_architecture.md",
+          "chunk_id": "b2518e8d23d9a999c8d1c533b8a375c4768f1824af183e94ba1f0279dccd261f",
+          "rrf": 0.02964426877470356
+        },
+        {
+          "path": "error_codes.txt",
+          "chunk_id": "14fc5b725bacf6235a74ef27111be9563383de94c3074781c2a220344af5f025",
+          "rrf": 0.01639344262295082
+        },
+        {
+          "path": "hardware_architecture.md",
+          "chunk_id": "2fc305a3e0abcd8a77903faad838ecff316a446aef472aa9b9f7e14fc35871e4",
+          "rrf": 0.016129032258064516
+        }
+      ]
+    },
+    {
+      "id": "D012",
+      "group": "answerable",
+      "question": "An AS01 has no usable NPU and reports AX-404. Is a notebook driver likely to fix this, and which providers can be used instead?",
+      "query": "An AS01 has no usable NPU and reports AX-404. Is a notebook driver likely to fix this, and which providers can be used instead?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.6408601403236389,
+      "max_bm25": 20.693900758767175,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 14.689300005557016,
+      "elapsed_ms": 14.715500001329929,
+      "top5": [
+        {
+          "path": "error_codes.txt",
+          "chunk_id": "42e370c5dfb91395d5f6d2d893da2b203831ab06c8c601c9f5b4fa71e0741cd9",
+          "rrf": 0.03252247488101534
+        },
+        {
+          "path": "known_issues.md",
+          "chunk_id": "673cfcf50136fb2caa7d5b69284b21aa3ab3bef4492e99a5c0e105e3f79882b0",
+          "rrf": 0.032018442622950824
+        },
+        {
+          "path": "error_codes.txt",
+          "chunk_id": "6c29c868805c540ed827aed9b3937b3e153d170a709cd6231cc992e87583238e",
+          "rrf": 0.03125763125763126
+        },
+        {
+          "path": "firmware_release_notes.md",
+          "chunk_id": "35132435c91b1572127163cf2c911dddb9352c3d45e4ee6ec9e5df80f8168c5e",
+          "rrf": 0.030303030303030304
+        },
+        {
+          "path": "troubleshooting.md",
+          "chunk_id": "7b083cf4fcda6dc2f1a64fc09a479fdee6ea70fa2a3a54b444d7a975ef542764",
+          "rrf": 0.029910714285714284
+        }
+      ]
+    },
+    {
+      "id": "D013",
+      "group": "answerable",
+      "question": "AP16 firmware 3.2 still reports a 30 W cap after switching to the supplied adapter. What is the normal Performance limit and which update fixes the mismatch?",
+      "query": "AP16 firmware 3.2 still reports a 30 W cap after switching to the supplied adapter. What is the normal Performance limit and which update fixes the mismatch?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.6892980337142944,
+      "max_bm25": 38.713568413641994,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 14.815000002272427,
+      "elapsed_ms": 14.840399991953745,
+      "top5": [
+        {
+          "path": "known_issues.md",
+          "chunk_id": "e9bc6d14e4ae83433cd07f390b6feaaef6604bbf9696f534b2e07fd94f74c97b",
+          "rrf": 0.03278688524590164
+        },
+        {
+          "path": "firmware_release_notes.md",
+          "chunk_id": "f2ff977090c39e0c4cbe9d68e5d0072f77cceeff48a1be0febcf2e9b434cceda",
+          "rrf": 0.03225806451612903
+        },
+        {
+          "path": "atlas_pro_16.md",
+          "chunk_id": "b5707ae53053ad8ce4cf3b635ada6fe1e63bf3c34f2ed5629baf7b1c90e331eb",
+          "rrf": 0.031024531024531024
+        },
+        {
+          "path": "power_thermal_management.md",
+          "chunk_id": "bd100f4452bcd0dc14a47d60c1c12b2e67babc6492e9c02de8787948a3b7174c",
+          "rrf": 0.030798389007344232
+        },
+        {
+          "path": "atlas_pro_16.md",
+          "chunk_id": "2772144810d74c0e0679199a166c9dd700d019e94527bf5c1711c59cb6a1a15b",
+          "rrf": 0.030090497737556562
+        }
+      ]
+    },
+    {
+      "id": "D014",
+      "group": "answerable",
+      "question": "After removing the program, how can I delete retained application history and what happens to my original manuals?",
+      "query": "After removing the program, how can I delete retained application history and what happens to my original manuals?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.5058082342147827,
+      "max_bm25": 14.053116081329607,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 10.309599980246276,
+      "elapsed_ms": 10.34159999107942,
+      "top5": [
+        {
+          "path": "installation_guide.md",
+          "chunk_id": "b64ad623dbc721754ea84808a0efbe4d70ace6d66ac4506a212b2595f49e75a8",
+          "rrf": 0.03252247488101534
+        },
+        {
+          "path": "security_privacy.md",
+          "chunk_id": "4c4e0763dff039e46f185cf99668f853fd630e99300a5bff417f770ef2cc7663",
+          "rrf": 0.03252247488101534
+        },
+        {
+          "path": "faq.txt",
+          "chunk_id": "b360f2999762c323150e144454291227fa0351ad4dd7e06f0e38485ac33be0a2",
+          "rrf": 0.03125763125763126
+        },
+        {
+          "path": "security_privacy.md",
+          "chunk_id": "0dcc08c0733b4db4755b775782441cbedcdc9f0bf13db6769380b885959cefea",
+          "rrf": 0.030798389007344232
+        },
+        {
+          "path": "error_codes.txt",
+          "chunk_id": "14fc5b725bacf6235a74ef27111be9563383de94c3074781c2a220344af5f025",
+          "rrf": 0.02967032967032967
+        }
+      ]
+    },
+    {
+      "id": "D015",
+      "group": "answerable",
+      "question": "Which USB-C port accepts charging input on AA14, left or right?",
+      "query": "Which USB-C port accepts charging input on AA14, left or right?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.5148500204086304,
+      "max_bm25": 30.26539624089685,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 8.099400001810864,
+      "elapsed_ms": 8.126000000629574,
+      "top5": [
+        {
+          "path": "atlas_air_14.md",
+          "chunk_id": "dedeff688990da86e996538deabccb9d4b4130495d97138794c9a369bd0e32e2",
+          "rrf": 0.03278688524590164
+        },
+        {
+          "path": "atlas_pro_16.md",
+          "chunk_id": "a32a978ed4380711be3603450a977da397ab9a1721949c179dbba925409dfa79",
+          "rrf": 0.03200204813108039
+        },
+        {
+          "path": "power_thermal_management.md",
+          "chunk_id": "4648de5f5d8023351d4311aacce159bb468edcc6d93c7500df0c85a74aaf3701",
+          "rrf": 0.0315136476426799
+        },
+        {
+          "path": "atlas_pro_16.md",
+          "chunk_id": "b5707ae53053ad8ce4cf3b635ada6fe1e63bf3c34f2ed5629baf7b1c90e331eb",
+          "rrf": 0.031024531024531024
+        },
+        {
+          "path": "atlas_studio.md",
+          "chunk_id": "375fd6696e0673760e2a507dd6bc6b73e63925f5869f744df10482e3056c1ebc",
+          "rrf": 0.03055037313432836
+        }
+      ]
+    },
+    {
+      "id": "D016",
+      "group": "answerable",
+      "question": "Which firmware fixes discrete graphics disappearing after an AP16 is undocked while asleep?",
+      "query": "Which firmware fixes discrete graphics disappearing after an AP16 is undocked while asleep?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.6302675008773804,
+      "max_bm25": 19.877037833428755,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 9.609399974578992,
+      "elapsed_ms": 9.6363999764435,
+      "top5": [
+        {
+          "path": "known_issues.md",
+          "chunk_id": "5404d1a855374dff5665fe294e04349ff661a8982789d021fcb81c341f7a00df",
+          "rrf": 0.03278688524590164
+        },
+        {
+          "path": "firmware_release_notes.md",
+          "chunk_id": "f2ff977090c39e0c4cbe9d68e5d0072f77cceeff48a1be0febcf2e9b434cceda",
+          "rrf": 0.03225806451612903
+        },
+        {
+          "path": "firmware_release_notes.md",
+          "chunk_id": "35132435c91b1572127163cf2c911dddb9352c3d45e4ee6ec9e5df80f8168c5e",
+          "rrf": 0.03149801587301587
+        },
+        {
+          "path": "error_codes.txt",
+          "chunk_id": "42e370c5dfb91395d5f6d2d893da2b203831ab06c8c601c9f5b4fa71e0741cd9",
+          "rrf": 0.030117753623188408
+        },
+        {
+          "path": "hardware_architecture.md",
+          "chunk_id": "5f9a44be7fce4bb5844bff51d5a979dd7545a40999d2103a1ecd5cafdcfd7ddd",
+          "rrf": 0.030090497737556562
+        }
+      ]
+    },
+    {
+      "id": "D017",
+      "group": "answerable",
+      "question": "Is the seven-day diagnostic log retention also a seven-day deletion policy for chat history?",
+      "query": "Is the seven-day diagnostic log retention also a seven-day deletion policy for chat history?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.6983330249786377,
+      "max_bm25": 28.474875191699674,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 8.529799990355968,
+      "elapsed_ms": 8.554999978514388,
+      "top5": [
+        {
+          "path": "security_privacy.md",
+          "chunk_id": "0dcc08c0733b4db4755b775782441cbedcdc9f0bf13db6769380b885959cefea",
+          "rrf": 0.03278688524590164
+        },
+        {
+          "path": "security_privacy.md",
+          "chunk_id": "4c4e0763dff039e46f185cf99668f853fd630e99300a5bff417f770ef2cc7663",
+          "rrf": 0.03200204813108039
+        },
+        {
+          "path": "faq.txt",
+          "chunk_id": "b360f2999762c323150e144454291227fa0351ad4dd7e06f0e38485ac33be0a2",
+          "rrf": 0.03128054740957967
+        },
+        {
+          "path": "installation_guide.md",
+          "chunk_id": "b64ad623dbc721754ea84808a0efbe4d70ace6d66ac4506a212b2595f49e75a8",
+          "rrf": 0.030776515151515152
+        },
+        {
+          "path": "troubleshooting.md",
+          "chunk_id": "abd59f940a3286d0c3e65f2867158429392d953180f28eae36ee8aee4e09157a",
+          "rrf": 0.030090497737556562
+        }
+      ]
+    },
+    {
+      "id": "D018",
+      "group": "answerable",
+      "question": "What is the maximum sustained processor limit on Air when unplugged in Performance mode?",
+      "query": "What is the maximum sustained processor limit on Air when unplugged in Performance mode?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.5930269956588745,
+      "max_bm25": 14.955746322324561,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 9.559500002069399,
+      "elapsed_ms": 9.585199994035065,
+      "top5": [
+        {
+          "path": "atlas_air_14.md",
+          "chunk_id": "252cf5de8e768cc62852235706ee7c2b276004157b87c1c42164da845e6d1f9c",
+          "rrf": 0.03278688524590164
+        },
+        {
+          "path": "power_thermal_management.md",
+          "chunk_id": "4648de5f5d8023351d4311aacce159bb468edcc6d93c7500df0c85a74aaf3701",
+          "rrf": 0.031754032258064516
+        },
+        {
+          "path": "atlas_pro_16.md",
+          "chunk_id": "b5707ae53053ad8ce4cf3b635ada6fe1e63bf3c34f2ed5629baf7b1c90e331eb",
+          "rrf": 0.031746031746031744
+        },
+        {
+          "path": "power_thermal_management.md",
+          "chunk_id": "999b4ff02bbffd8f55d0e9e13e0e8358bea4ea2f4539146e958137d94c0ab765",
+          "rrf": 0.0315136476426799
+        },
+        {
+          "path": "atlas_studio.md",
+          "chunk_id": "ae8bf959511278836f3cfc707bb7cab4d7db97ed4508e5fe0583a0415eca07fa",
+          "rrf": 0.030776515151515152
+        }
+      ]
+    },
+    {
+      "id": "D019",
+      "group": "answerable",
+      "question": "How much free disk space is required by preflight, as distinct from the runtime installer size?",
+      "query": "How much free disk space is required by preflight, as distinct from the runtime installer size?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.4370605945587158,
+      "max_bm25": 25.34333369237538,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 8.05699999909848,
+      "elapsed_ms": 8.08080000570044,
+      "top5": [
+        {
+          "path": "installation_guide.md",
+          "chunk_id": "37022b15732fdef9e9d3a8b8be3d444663dcfef6e4296c651eaad91c37514ad7",
+          "rrf": 0.03278688524590164
+        },
+        {
+          "path": "product_overview.md",
+          "chunk_id": "d796235d69048eba0b2d175f06f33c8deca270ff91ae5322501efec31e4daa17",
+          "rrf": 0.03200204813108039
+        },
+        {
+          "path": "troubleshooting.md",
+          "chunk_id": "70cc0c187ed4bd14529fafaaf7436a76b21099af21c5e4890f0df487e103d58f",
+          "rrf": 0.016129032258064516
+        },
+        {
+          "path": "hardware_architecture.md",
+          "chunk_id": "5f92887a617bb6be98402e29d0743c420957bacd3b3fb405fcba91261834eeae",
+          "rrf": 0.015873015873015872
+        },
+        {
+          "path": "local_ai_configuration.md",
+          "chunk_id": "62e9b29afed0e541364a1794fb05f0cf4bac7c3a93a109167bb15f4e6501d0d9",
+          "rrf": 0.015625
+        }
+      ]
+    },
+    {
+      "id": "D020",
+      "group": "answerable",
+      "question": "What minimum GPU driver version and family does AA14 require?",
+      "query": "What minimum GPU driver version and family does AA14 require?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.5609480142593384,
+      "max_bm25": 15.968969563636033,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 8.446799998637289,
+      "elapsed_ms": 8.472099987557158,
+      "top5": [
+        {
+          "path": "driver_compatibility.md",
+          "chunk_id": "05960d8fb260bd7108e0d4e6c93af7d2ae090f2dd63e373785af8789e44d61a1",
+          "rrf": 0.03177805800756621
+        },
+        {
+          "path": "driver_compatibility.md",
+          "chunk_id": "d4183a9bf9413f607ee87c500fa9304fe2c92f9b2acb39022783a0da6f457a46",
+          "rrf": 0.031754032258064516
+        },
+        {
+          "path": "driver_compatibility.md",
+          "chunk_id": "d1b1e88515832b56ad02f8b1f561303c746430f545db1235178a3040f44c7223",
+          "rrf": 0.031054405392392875
+        },
+        {
+          "path": "atlas_air_14.md",
+          "chunk_id": "87d3cfe559c633ccd36129e10bcc949ab4523f8a1b11364a8b2308e070e0957f",
+          "rrf": 0.01639344262295082
+        },
+        {
+          "path": "atlas_pro_16.md",
+          "chunk_id": "f1608e3256a4efe309f9f2763e1ca35c682148e6aa22a6d44a9981c1644fa94f",
+          "rrf": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "D021",
+      "group": "in_domain_unanswerable",
+      "question": "Which Wi-Fi chipset model is fitted to the Atlas Air 14?",
+      "query": "Which Wi-Fi chipset model is fitted to the Atlas Air 14?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.6281270980834961,
+      "max_bm25": 7.352450206432926,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 8.094299992080778,
+      "elapsed_ms": 8.128799992846325,
+      "top5": [
+        {
+          "path": "atlas_air_14.md",
+          "chunk_id": "306c5f709defe9449504907b2c9ff4da00d3cae84062f8bcdc437011225aeb70",
+          "rrf": 0.03252247488101534
+        },
+        {
+          "path": "atlas_air_14.md",
+          "chunk_id": "9dc80881f6501ae2a573c65c004a3ff576e44fc5ee9e0f34ac687ad405f42367",
+          "rrf": 0.032018442622950824
+        },
+        {
+          "path": "atlas_pro_16.md",
+          "chunk_id": "f95ac3699d183cf038ef22ef60375167a57f91bf6740b0a9f15f0ac0700bc7eb",
+          "rrf": 0.03057889822595705
+        },
+        {
+          "path": "atlas_air_14.md",
+          "chunk_id": "23d717efaa4393b20a8b60e674f93b7278496127d169e5de025b906c8766b4b6",
+          "rrf": 0.030309988518943745
+        },
+        {
+          "path": "atlas_air_14.md",
+          "chunk_id": "dedeff688990da86e996538deabccb9d4b4130495d97138794c9a369bd0e32e2",
+          "rrf": 0.016129032258064516
+        }
+      ]
+    },
+    {
+      "id": "D022",
+      "group": "in_domain_unanswerable",
+      "question": "How many years of standard hardware warranty come with Atlas Studio?",
+      "query": "How many years of standard hardware warranty come with Atlas Studio?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.5616450309753418,
+      "max_bm25": 9.034988686295822,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 8.440200006589293,
+      "elapsed_ms": 8.478500007186085,
+      "top5": [
+        {
+          "path": "atlas_studio.md",
+          "chunk_id": "753639f86a259a3bc615a128a473306d44f0af428867d8b41aca7ebedf47d7bb",
+          "rrf": 0.032266458495966696
+        },
+        {
+          "path": "atlas_studio.md",
+          "chunk_id": "ae8bf959511278836f3cfc707bb7cab4d7db97ed4508e5fe0583a0415eca07fa",
+          "rrf": 0.030834914611005692
+        },
+        {
+          "path": "product_overview.md",
+          "chunk_id": "7fd5d470b9228096a0cbde5e63a750477c036aef9acb89a0bb668a0cdba0b71f",
+          "rrf": 0.030834914611005692
+        },
+        {
+          "path": "atlas_studio.md",
+          "chunk_id": "7b23f021a50d0b2629386f5f50e54309415570788bcc3529330060e137538acc",
+          "rrf": 0.030303030303030304
+        },
+        {
+          "path": "atlas_studio.md",
+          "chunk_id": "6c84f9531b9e80680768b4cbbd6f7c9a40646d6fdb6c7a81444f5c62594098bb",
+          "rrf": 0.01639344262295082
+        }
+      ]
+    },
+    {
+      "id": "D023",
+      "group": "answerable",
+      "question": "Can I expand it, and to what capacity?",
+      "query": "I am planning a memory upgrade for Atlas Pro 16.\nCan I expand it, and to what capacity?",
+      "history_turns": 1,
+      "threshold": null,
+      "max_cosine": 0.7523547410964966,
+      "max_bm25": 12.454182580634518,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 10.324100003344938,
+      "elapsed_ms": 10.350299999117851,
+      "top5": [
+        {
+          "path": "atlas_pro_16.md",
+          "chunk_id": "676d96f9beca7c1726702dc94af157d89e30afcb897615fd066f4304db4c8b59",
+          "rrf": 0.032266458495966696
+        },
+        {
+          "path": "atlas_pro_16.md",
+          "chunk_id": "a32a978ed4380711be3603450a977da397ab9a1721949c179dbba925409dfa79",
+          "rrf": 0.03131881575727918
+        },
+        {
+          "path": "atlas_studio.md",
+          "chunk_id": "db8bef76309184f1f144d89ee53b79951b14cffc30faef2ed5052888d80d8d34",
+          "rrf": 0.03128054740957967
+        },
+        {
+          "path": "atlas_pro_16.md",
+          "chunk_id": "8bbc81bc85c2783cedc4b82a59f62efa6b94b287584aa6ddb9f1dc9684690aca",
+          "rrf": 0.03057889822595705
+        },
+        {
+          "path": "hardware_architecture.md",
+          "chunk_id": "5f9a44be7fce4bb5844bff51d5a979dd7545a40999d2103a1ecd5cafdcfd7ddd",
+          "rrf": 0.030117753623188408
+        }
+      ]
+    },
+    {
+      "id": "D024",
+      "group": "answerable",
+      "question": "Which address should I connect to?",
+      "query": "I am configuring the local Atlas Runtime HTTP service.\nWhich address should I connect to?",
+      "history_turns": 1,
+      "threshold": null,
+      "max_cosine": 0.6233391761779785,
+      "max_bm25": 9.273790163208357,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 8.700900012627244,
+      "elapsed_ms": 8.72660000459291,
+      "top5": [
+        {
+          "path": "local_ai_configuration.md",
+          "chunk_id": "5962f1a46e80619f065d7668c232c6052484b8706cd4ecc5588b6cc592e9a9c6",
+          "rrf": 0.03225806451612903
+        },
+        {
+          "path": "security_privacy.md",
+          "chunk_id": "f760b9927115b010fef74aa476ae53df1a81af01acf0d91971dde6158b7b75a1",
+          "rrf": 0.03177805800756621
+        },
+        {
+          "path": "installation_guide.md",
+          "chunk_id": "a580d26c4882e787a38884b903e10daeb23988bb104a84648302015885948bf8",
+          "rrf": 0.03125763125763126
+        },
+        {
+          "path": "installation_guide.md",
+          "chunk_id": "16ebad879b4f21865b26f50afc6ed29fd5571459531eede1ee0f44d596dc71c9",
+          "rrf": 0.030776515151515152
+        },
+        {
+          "path": "firmware_release_notes.md",
+          "chunk_id": "35132435c91b1572127163cf2c911dddb9352c3d45e4ee6ec9e5df80f8168c5e",
+          "rrf": 0.01639344262295082
+        }
+      ]
+    },
+    {
+      "id": "OC01",
+      "group": "ood_calibration",
+      "question": "Who wrote Pride and Prejudice?",
+      "query": "Who wrote Pride and Prejudice?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.09659998118877411,
+      "max_bm25": 0.1340440727730117,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 7.252999988850206,
+      "elapsed_ms": 7.289300003321841,
+      "top5": [
+        {
+          "path": "security_privacy.md",
+          "chunk_id": "80387ff7fe13733b7118be6e745c2920c5106e1c56ca82419328eae0f8ed8209",
+          "rrf": 0.03055037313432836
+        },
+        {
+          "path": "local_ai_configuration.md",
+          "chunk_id": "91581908a717005848968898335def04fd961f72e911139570e20862b109dd3d",
+          "rrf": 0.01639344262295082
+        },
+        {
+          "path": "security_privacy.md",
+          "chunk_id": "d306c460ae172beb42877bae3ddeb44f6e4459364058628cb6f4ece8f29c04ca",
+          "rrf": 0.01639344262295082
+        },
+        {
+          "path": "faq.txt",
+          "chunk_id": "130ba9169d8f8b8c6570b4a9d3d2431a34ffeb6076042fb041e88bde2fbaa2d1",
+          "rrf": 0.016129032258064516
+        },
+        {
+          "path": "power_thermal_management.md",
+          "chunk_id": "cbd35b1898a47fec4013517ad916ed9eac3b164eba86fa13131ed92a73c6ad34",
+          "rrf": 0.016129032258064516
+        }
+      ]
+    },
+    {
+      "id": "OC02",
+      "group": "ood_calibration",
+      "question": "How do I bake sourdough bread?",
+      "query": "How do I bake sourdough bread?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.14703688025474548,
+      "max_bm25": 4.135759226763663,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 6.19159999769181,
+      "elapsed_ms": 6.216100009623915,
+      "top5": [
+        {
+          "path": "installation_guide.md",
+          "chunk_id": "16ebad879b4f21865b26f50afc6ed29fd5571459531eede1ee0f44d596dc71c9",
+          "rrf": 0.03131881575727918
+        },
+        {
+          "path": "faq.txt",
+          "chunk_id": "648b22c1c57891af82d95ef02eb597713469783a2b38b7a54ae7fa5dfe36f72e",
+          "rrf": 0.01639344262295082
+        },
+        {
+          "path": "faq.txt",
+          "chunk_id": "b360f2999762c323150e144454291227fa0351ad4dd7e06f0e38485ac33be0a2",
+          "rrf": 0.016129032258064516
+        },
+        {
+          "path": "installation_guide.md",
+          "chunk_id": "95a00da137bb5b43743efabbbaef97a449e353f31c96879774e19d73b4a27056",
+          "rrf": 0.016129032258064516
+        },
+        {
+          "path": "installation_guide.md",
+          "chunk_id": "a580d26c4882e787a38884b903e10daeb23988bb104a84648302015885948bf8",
+          "rrf": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "OC03",
+      "group": "ood_calibration",
+      "question": "What causes the phases of the Moon?",
+      "query": "What causes the phases of the Moon?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.07368339598178864,
+      "max_bm25": 1.7041941934887535,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 6.056600017473102,
+      "elapsed_ms": 6.08350001857616,
+      "top5": [
+        {
+          "path": "local_ai_configuration.md",
+          "chunk_id": "0429cdef939de1c569f31e90c910525a5539b0db1b6e0884e0aa109e5c9d8ac2",
+          "rrf": 0.031754032258064516
+        },
+        {
+          "path": "atlas_pro_16.md",
+          "chunk_id": "8bbc81bc85c2783cedc4b82a59f62efa6b94b287584aa6ddb9f1dc9684690aca",
+          "rrf": 0.01639344262295082
+        },
+        {
+          "path": "local_ai_configuration.md",
+          "chunk_id": "e2b9a189d08099e43b422b4eb373d0607d57ddd84bffbf8ad78f0917573dd040",
+          "rrf": 0.01639344262295082
+        },
+        {
+          "path": "firmware_release_notes.md",
+          "chunk_id": "79c9c60afe6cd7eb77a750eacced26512543554e591c9ca15c74c7d8906166b4",
+          "rrf": 0.016129032258064516
+        },
+        {
+          "path": "atlas_air_14.md",
+          "chunk_id": "e4ed5544fb0dbc405d78b3e9614aadd78db7397cefe1d2e8dde32f41a590b5d4",
+          "rrf": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "OC04",
+      "group": "ood_calibration",
+      "question": "How many players are on a volleyball team?",
+      "query": "How many players are on a volleyball team?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.1305643916130066,
+      "max_bm25": 3.2458696019894853,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 7.585199986351654,
+      "elapsed_ms": 7.619200012413785,
+      "top5": [
+        {
+          "path": "local_ai_configuration.md",
+          "chunk_id": "62e9b29afed0e541364a1794fb05f0cf4bac7c3a93a109167bb15f4e6501d0d9",
+          "rrf": 0.01639344262295082
+        },
+        {
+          "path": "product_overview.md",
+          "chunk_id": "71ec9a686811d16e57ae5d8cfac6a6b7f535f2d243b764568e04d0ab86666d04",
+          "rrf": 0.01639344262295082
+        },
+        {
+          "path": "atlas_air_14.md",
+          "chunk_id": "252cf5de8e768cc62852235706ee7c2b276004157b87c1c42164da845e6d1f9c",
+          "rrf": 0.016129032258064516
+        },
+        {
+          "path": "local_ai_configuration.md",
+          "chunk_id": "5962f1a46e80619f065d7668c232c6052484b8706cd4ecc5588b6cc592e9a9c6",
+          "rrf": 0.016129032258064516
+        },
+        {
+          "path": "atlas_studio.md",
+          "chunk_id": "688e16831669ced969e570163ae4ccc5bbae3a2baeb3353dc5f656170b48554b",
+          "rrf": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "OC05",
+      "group": "ood_calibration",
+      "question": "What is the capital of Argentina?",
+      "query": "What is the capital of Argentina?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.09183193743228912,
+      "max_bm25": 2.0625222413830255,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 5.271100002573803,
+      "elapsed_ms": 5.296100018313155,
+      "top5": [
+        {
+          "path": "product_overview.md",
+          "chunk_id": "7fd5d470b9228096a0cbde5e63a750477c036aef9acb89a0bb668a0cdba0b71f",
+          "rrf": 0.031024531024531024
+        },
+        {
+          "path": "atlas_pro_16.md",
+          "chunk_id": "8bbc81bc85c2783cedc4b82a59f62efa6b94b287584aa6ddb9f1dc9684690aca",
+          "rrf": 0.01639344262295082
+        },
+        {
+          "path": "error_codes.txt",
+          "chunk_id": "378f66f7277accc632796d757b9935c3479289ccc48c3c702d155decfc3d7f50",
+          "rrf": 0.01639344262295082
+        },
+        {
+          "path": "faq.txt",
+          "chunk_id": "08f7d7bcd765396f380f7c959a767697b9049e037cb3f8955df2c089926dc8aa",
+          "rrf": 0.016129032258064516
+        },
+        {
+          "path": "local_ai_configuration.md",
+          "chunk_id": "0429cdef939de1c569f31e90c910525a5539b0db1b6e0884e0aa109e5c9d8ac2",
+          "rrf": 0.016129032258064516
+        }
+      ]
+    },
+    {
+      "id": "OC06",
+      "group": "ood_calibration",
+      "question": "Explain the life cycle of a butterfly.",
+      "query": "Explain the life cycle of a butterfly.",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.08185102790594101,
+      "max_bm25": 5.270772848516792,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 7.137800013879314,
+      "elapsed_ms": 7.1739999984856695,
+      "top5": [
+        {
+          "path": "atlas_air_14.md",
+          "chunk_id": "e4ed5544fb0dbc405d78b3e9614aadd78db7397cefe1d2e8dde32f41a590b5d4",
+          "rrf": 0.02967032967032967
+        },
+        {
+          "path": "firmware_release_notes.md",
+          "chunk_id": "8c2f24d45d1285d4df496af098f4def66e44c9a94b2bf645b3e49575f974538a",
+          "rrf": 0.01639344262295082
+        },
+        {
+          "path": "troubleshooting.md",
+          "chunk_id": "abd59f940a3286d0c3e65f2867158429392d953180f28eae36ee8aee4e09157a",
+          "rrf": 0.01639344262295082
+        },
+        {
+          "path": "atlas_pro_16.md",
+          "chunk_id": "8bbc81bc85c2783cedc4b82a59f62efa6b94b287584aa6ddb9f1dc9684690aca",
+          "rrf": 0.016129032258064516
+        },
+        {
+          "path": "error_codes.txt",
+          "chunk_id": "14fc5b725bacf6235a74ef27111be9563383de94c3074781c2a220344af5f025",
+          "rrf": 0.016129032258064516
+        }
+      ]
+    },
+    {
+      "id": "OC07",
+      "group": "ood_calibration",
+      "question": "What is the ideal temperature for baking pizza?",
+      "query": "What is the ideal temperature for baking pizza?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.2899852395057678,
+      "max_bm25": 4.858907190835611,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 5.9157999930903316,
+      "elapsed_ms": 5.94130001263693,
+      "top5": [
+        {
+          "path": "atlas_air_14.md",
+          "chunk_id": "e4ed5544fb0dbc405d78b3e9614aadd78db7397cefe1d2e8dde32f41a590b5d4",
+          "rrf": 0.03278688524590164
+        },
+        {
+          "path": "atlas_pro_16.md",
+          "chunk_id": "2772144810d74c0e0679199a166c9dd700d019e94527bf5c1711c59cb6a1a15b",
+          "rrf": 0.031009615384615385
+        },
+        {
+          "path": "power_thermal_management.md",
+          "chunk_id": "cbd35b1898a47fec4013517ad916ed9eac3b164eba86fa13131ed92a73c6ad34",
+          "rrf": 0.03057889822595705
+        },
+        {
+          "path": "hardware_architecture.md",
+          "chunk_id": "2fc305a3e0abcd8a77903faad838ecff316a446aef472aa9b9f7e14fc35871e4",
+          "rrf": 0.03036576949620428
+        },
+        {
+          "path": "known_issues.md",
+          "chunk_id": "f97349e8cfef099c01d0d279608e07bcf66746cb6b4a1768509a103d1078d611",
+          "rrf": 0.016129032258064516
+        }
+      ]
+    },
+    {
+      "id": "OC08",
+      "group": "ood_calibration",
+      "question": "How do I install a kitchen faucet?",
+      "query": "How do I install a kitchen faucet?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.15018418431282043,
+      "max_bm25": 5.497427151163688,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 7.0328000001609325,
+      "elapsed_ms": 7.071499974699691,
+      "top5": [
+        {
+          "path": "driver_compatibility.md",
+          "chunk_id": "afb0e9e1d795bed064f830a2ed0b7dfd6f7903517cea8b63de98535c622eaf72",
+          "rrf": 0.032266458495966696
+        },
+        {
+          "path": "installation_guide.md",
+          "chunk_id": "a580d26c4882e787a38884b903e10daeb23988bb104a84648302015885948bf8",
+          "rrf": 0.02964426877470356
+        },
+        {
+          "path": "atlas_studio.md",
+          "chunk_id": "6a71956b7c01f76555bfd69f3f70ed50a4b9c3dc939a2d769015dfa65328ef36",
+          "rrf": 0.029418126757516764
+        },
+        {
+          "path": "installation_guide.md",
+          "chunk_id": "37022b15732fdef9e9d3a8b8be3d444663dcfef6e4296c651eaad91c37514ad7",
+          "rrf": 0.01639344262295082
+        },
+        {
+          "path": "faq.txt",
+          "chunk_id": "648b22c1c57891af82d95ef02eb597713469783a2b38b7a54ae7fa5dfe36f72e",
+          "rrf": 0.016129032258064516
+        }
+      ]
+    },
+    {
+      "id": "OC09",
+      "group": "ood_calibration",
+      "question": "What is the power rating of a household blender?",
+      "query": "What is the power rating of a household blender?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.4342171251773834,
+      "max_bm25": 6.662374650804438,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 7.385599979897961,
+      "elapsed_ms": 7.42290000198409,
+      "top5": [
+        {
+          "path": "atlas_studio.md",
+          "chunk_id": "ae8bf959511278836f3cfc707bb7cab4d7db97ed4508e5fe0583a0415eca07fa",
+          "rrf": 0.03278688524590164
+        },
+        {
+          "path": "power_thermal_management.md",
+          "chunk_id": "94024e2653b212ca18036947817ed4bfe083259c296e9b8900b20002153940ee",
+          "rrf": 0.03225806451612903
+        },
+        {
+          "path": "atlas_pro_16.md",
+          "chunk_id": "2772144810d74c0e0679199a166c9dd700d019e94527bf5c1711c59cb6a1a15b",
+          "rrf": 0.030330882352941176
+        },
+        {
+          "path": "power_thermal_management.md",
+          "chunk_id": "f8676d2861f3f43feabeb3cc7b6d4dfa667d067865dcf9742d5339bef8355e4f",
+          "rrf": 0.030117753623188408
+        },
+        {
+          "path": "atlas_air_14.md",
+          "chunk_id": "e4ed5544fb0dbc405d78b3e9614aadd78db7397cefe1d2e8dde32f41a590b5d4",
+          "rrf": 0.029877369007803793
+        }
+      ]
+    },
+    {
+      "id": "OC10",
+      "group": "ood_calibration",
+      "question": "How do I improve my memory for vocabulary words?",
+      "query": "How do I improve my memory for vocabulary words?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.20360435545444489,
+      "max_bm25": 7.102528171170328,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 6.651799980318174,
+      "elapsed_ms": 6.679699989035726,
+      "top5": [
+        {
+          "path": "faq.txt",
+          "chunk_id": "648b22c1c57891af82d95ef02eb597713469783a2b38b7a54ae7fa5dfe36f72e",
+          "rrf": 0.03252247488101534
+        },
+        {
+          "path": "atlas_air_14.md",
+          "chunk_id": "23d717efaa4393b20a8b60e674f93b7278496127d169e5de025b906c8766b4b6",
+          "rrf": 0.031544957774465976
+        },
+        {
+          "path": "hardware_architecture.md",
+          "chunk_id": "5f9a44be7fce4bb5844bff51d5a979dd7545a40999d2103a1ecd5cafdcfd7ddd",
+          "rrf": 0.02967032967032967
+        },
+        {
+          "path": "atlas_air_14.md",
+          "chunk_id": "306c5f709defe9449504907b2c9ff4da00d3cae84062f8bcdc437011225aeb70",
+          "rrf": 0.029437229437229435
+        },
+        {
+          "path": "faq.txt",
+          "chunk_id": "08f7d7bcd765396f380f7c959a767697b9049e037cb3f8955df2c089926dc8aa",
+          "rrf": 0.016129032258064516
+        }
+      ]
+    },
+    {
+      "id": "OC11",
+      "group": "ood_calibration",
+      "question": "What graphics techniques are used in watercolor painting?",
+      "query": "What graphics techniques are used in watercolor painting?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.14478005468845367,
+      "max_bm25": 6.862520598389946,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 6.894899997860193,
+      "elapsed_ms": 6.930500007001683,
+      "top5": [
+        {
+          "path": "hardware_architecture.md",
+          "chunk_id": "5f9a44be7fce4bb5844bff51d5a979dd7545a40999d2103a1ecd5cafdcfd7ddd",
+          "rrf": 0.03125763125763126
+        },
+        {
+          "path": "hardware_architecture.md",
+          "chunk_id": "67533bf6ef994b7be6670a57419244d2e6ee2a22bfbd4cd6f3d6df06da052a80",
+          "rrf": 0.031099324975891997
+        },
+        {
+          "path": "atlas_pro_16.md",
+          "chunk_id": "f1608e3256a4efe309f9f2763e1ca35c682148e6aa22a6d44a9981c1644fa94f",
+          "rrf": 0.030776515151515152
+        },
+        {
+          "path": "hardware_architecture.md",
+          "chunk_id": "2fc305a3e0abcd8a77903faad838ecff316a446aef472aa9b9f7e14fc35871e4",
+          "rrf": 0.01639344262295082
+        },
+        {
+          "path": "local_ai_configuration.md",
+          "chunk_id": "60f9a40abab2d70f21efa8d97bf79533aa7e759c8a511efb67e5a13eafcb7196",
+          "rrf": 0.016129032258064516
+        }
+      ]
+    },
+    {
+      "id": "OC12",
+      "group": "ood_calibration",
+      "question": "How do I replace a bicycle brake cable?",
+      "query": "How do I replace a bicycle brake cable?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.08191044628620148,
+      "max_bm25": 4.666959521174992,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 5.648999998811632,
+      "elapsed_ms": 5.6754999968688935,
+      "top5": [
+        {
+          "path": "installation_guide.md",
+          "chunk_id": "a580d26c4882e787a38884b903e10daeb23988bb104a84648302015885948bf8",
+          "rrf": 0.030309988518943745
+        },
+        {
+          "path": "installation_guide.md",
+          "chunk_id": "16ebad879b4f21865b26f50afc6ed29fd5571459531eede1ee0f44d596dc71c9",
+          "rrf": 0.029910714285714284
+        },
+        {
+          "path": "error_codes.txt",
+          "chunk_id": "378f66f7277accc632796d757b9935c3479289ccc48c3c702d155decfc3d7f50",
+          "rrf": 0.02964426877470356
+        },
+        {
+          "path": "atlas_studio.md",
+          "chunk_id": "753639f86a259a3bc615a128a473306d44f0af428867d8b41aca7ebedf47d7bb",
+          "rrf": 0.01639344262295082
+        },
+        {
+          "path": "installation_guide.md",
+          "chunk_id": "b64ad623dbc721754ea84808a0efbe4d70ace6d66ac4506a212b2595f49e75a8",
+          "rrf": 0.01639344262295082
+        }
+      ]
+    },
+    {
+      "id": "OT01",
+      "group": "ood_challenge",
+      "question": "What is the difference between a violin and a viola?",
+      "query": "What is the difference between a violin and a viola?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.07552488148212433,
+      "max_bm25": 4.386765089811998,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 8.238299982622266,
+      "elapsed_ms": 8.273600018583238,
+      "top5": [
+        {
+          "path": "faq.txt",
+          "chunk_id": "130ba9169d8f8b8c6570b4a9d3d2431a34ffeb6076042fb041e88bde2fbaa2d1",
+          "rrf": 0.01639344262295082
+        },
+        {
+          "path": "power_thermal_management.md",
+          "chunk_id": "94024e2653b212ca18036947817ed4bfe083259c296e9b8900b20002153940ee",
+          "rrf": 0.01639344262295082
+        },
+        {
+          "path": "atlas_studio.md",
+          "chunk_id": "6c84f9531b9e80680768b4cbbd6f7c9a40646d6fdb6c7a81444f5c62594098bb",
+          "rrf": 0.016129032258064516
+        },
+        {
+          "path": "security_privacy.md",
+          "chunk_id": "e115888556bde9539aa91b6d1aa8e9e9c426da45317544b3cf134f43988e3a76",
+          "rrf": 0.016129032258064516
+        },
+        {
+          "path": "hardware_architecture.md",
+          "chunk_id": "5f9a44be7fce4bb5844bff51d5a979dd7545a40999d2103a1ecd5cafdcfd7ddd",
+          "rrf": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "OT02",
+      "group": "ood_challenge",
+      "question": "Why does ocean water taste salty?",
+      "query": "Why does ocean water taste salty?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.08090876042842865,
+      "max_bm25": 4.194973061251994,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 6.210999999893829,
+      "elapsed_ms": 6.247400015126914,
+      "top5": [
+        {
+          "path": "local_ai_configuration.md",
+          "chunk_id": "7be47917cd81a25ae25d17672a67de36cffcd980e54fd6c4e161d7166572c38d",
+          "rrf": 0.03131881575727918
+        },
+        {
+          "path": "faq.txt",
+          "chunk_id": "2a711076811b3b7a04a08e0181f1095e835caac82424598e9e40337ae9cf1d0a",
+          "rrf": 0.01639344262295082
+        },
+        {
+          "path": "faq.txt",
+          "chunk_id": "1d1386fab041a7a6cf5635956d9a107ea8a88561dae848d006083048049e086f",
+          "rrf": 0.016129032258064516
+        },
+        {
+          "path": "security_privacy.md",
+          "chunk_id": "df4dbeab0fe7eb4e7290f5627e49552b89b4d23b405180948daaa4d28df8f4bf",
+          "rrf": 0.016129032258064516
+        },
+        {
+          "path": "faq.txt",
+          "chunk_id": "13cf46ed3794ea7487446cbadea3a6e61a927fb741330b1edb9ec6d5acd604a5",
+          "rrf": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "OT03",
+      "group": "ood_challenge",
+      "question": "How do I grow tomatoes indoors?",
+      "query": "How do I grow tomatoes indoors?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.13037310540676117,
+      "max_bm25": 4.135759226763663,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 6.910900003276765,
+      "elapsed_ms": 6.949300004635006,
+      "top5": [
+        {
+          "path": "installation_guide.md",
+          "chunk_id": "a580d26c4882e787a38884b903e10daeb23988bb104a84648302015885948bf8",
+          "rrf": 0.030158730158730156
+        },
+        {
+          "path": "installation_guide.md",
+          "chunk_id": "16ebad879b4f21865b26f50afc6ed29fd5571459531eede1ee0f44d596dc71c9",
+          "rrf": 0.029631255487269532
+        },
+        {
+          "path": "atlas_studio.md",
+          "chunk_id": "ae8bf959511278836f3cfc707bb7cab4d7db97ed4508e5fe0583a0415eca07fa",
+          "rrf": 0.01639344262295082
+        },
+        {
+          "path": "faq.txt",
+          "chunk_id": "648b22c1c57891af82d95ef02eb597713469783a2b38b7a54ae7fa5dfe36f72e",
+          "rrf": 0.01639344262295082
+        },
+        {
+          "path": "faq.txt",
+          "chunk_id": "b360f2999762c323150e144454291227fa0351ad4dd7e06f0e38485ac33be0a2",
+          "rrf": 0.016129032258064516
+        }
+      ]
+    },
+    {
+      "id": "OT04",
+      "group": "ood_challenge",
+      "question": "How do I calculate the area of a triangle?",
+      "query": "How do I calculate the area of a triangle?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.11329677700996399,
+      "max_bm25": 4.660909558223234,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 6.228600017493591,
+      "elapsed_ms": 6.253699975786731,
+      "top5": [
+        {
+          "path": "faq.txt",
+          "chunk_id": "648b22c1c57891af82d95ef02eb597713469783a2b38b7a54ae7fa5dfe36f72e",
+          "rrf": 0.03131881575727918
+        },
+        {
+          "path": "installation_guide.md",
+          "chunk_id": "9048d55506a1cf08931240c997d48575e506e0efbeaded77b034af6ad8dd3f52",
+          "rrf": 0.01639344262295082
+        },
+        {
+          "path": "atlas_air_14.md",
+          "chunk_id": "306c5f709defe9449504907b2c9ff4da00d3cae84062f8bcdc437011225aeb70",
+          "rrf": 0.016129032258064516
+        },
+        {
+          "path": "faq.txt",
+          "chunk_id": "b360f2999762c323150e144454291227fa0351ad4dd7e06f0e38485ac33be0a2",
+          "rrf": 0.016129032258064516
+        },
+        {
+          "path": "product_overview.md",
+          "chunk_id": "580a7ef730252a088af84eb4571d64efadc31539fd073e2da6e54e167f7776d8",
+          "rrf": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "OT05",
+      "group": "ood_challenge",
+      "question": "What is the plot of Hamlet?",
+      "query": "What is the plot of Hamlet?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.10034433752298355,
+      "max_bm25": 2.0625222413830255,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 8.053600002313033,
+      "elapsed_ms": 8.097400015685707,
+      "top5": [
+        {
+          "path": "atlas_pro_16.md",
+          "chunk_id": "8bbc81bc85c2783cedc4b82a59f62efa6b94b287584aa6ddb9f1dc9684690aca",
+          "rrf": 0.01639344262295082
+        },
+        {
+          "path": "product_overview.md",
+          "chunk_id": "93e738bc17b432f93f730c43bd57889f57e4e4f96f6d8f8f689481d417a261d2",
+          "rrf": 0.01639344262295082
+        },
+        {
+          "path": "driver_compatibility.md",
+          "chunk_id": "d4183a9bf9413f607ee87c500fa9304fe2c92f9b2acb39022783a0da6f457a46",
+          "rrf": 0.016129032258064516
+        },
+        {
+          "path": "local_ai_configuration.md",
+          "chunk_id": "0429cdef939de1c569f31e90c910525a5539b0db1b6e0884e0aa109e5c9d8ac2",
+          "rrf": 0.016129032258064516
+        },
+        {
+          "path": "atlas_air_14.md",
+          "chunk_id": "dedeff688990da86e996538deabccb9d4b4130495d97138794c9a369bd0e32e2",
+          "rrf": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "OT06",
+      "group": "ood_challenge",
+      "question": "How do I train for a marathon?",
+      "query": "How do I train for a marathon?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.14290447533130646,
+      "max_bm25": 4.6767769332167015,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 6.8026999942958355,
+      "elapsed_ms": 6.836599990492687,
+      "top5": [
+        {
+          "path": "faq.txt",
+          "chunk_id": "b360f2999762c323150e144454291227fa0351ad4dd7e06f0e38485ac33be0a2",
+          "rrf": 0.01639344262295082
+        },
+        {
+          "path": "installation_guide.md",
+          "chunk_id": "f71a57d36fbb034bea1ae860f54c5a9c42fd57960b1e7c7496a96c28e079feb4",
+          "rrf": 0.01639344262295082
+        },
+        {
+          "path": "driver_compatibility.md",
+          "chunk_id": "afb0e9e1d795bed064f830a2ed0b7dfd6f7903517cea8b63de98535c622eaf72",
+          "rrf": 0.016129032258064516
+        },
+        {
+          "path": "faq.txt",
+          "chunk_id": "648b22c1c57891af82d95ef02eb597713469783a2b38b7a54ae7fa5dfe36f72e",
+          "rrf": 0.016129032258064516
+        },
+        {
+          "path": "hardware_architecture.md",
+          "chunk_id": "34b90234bb9ba04a53a3a9ed2fe329f45cf41c7848c712021e5fbcfa17f5e0f8",
+          "rrf": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "OT07",
+      "group": "ood_challenge",
+      "question": "How do I update my mailing address with the postal service?",
+      "query": "How do I update my mailing address with the postal service?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.18269500136375427,
+      "max_bm25": 8.248333106040265,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 8.787900005700067,
+      "elapsed_ms": 8.824899996398017,
+      "top5": [
+        {
+          "path": "firmware_release_notes.md",
+          "chunk_id": "86cd6e3960a322f2a8a952acc7998ff86c02218563b8e5fe140b400691f1bf37",
+          "rrf": 0.03225806451612903
+        },
+        {
+          "path": "installation_guide.md",
+          "chunk_id": "a580d26c4882e787a38884b903e10daeb23988bb104a84648302015885948bf8",
+          "rrf": 0.030679156908665108
+        },
+        {
+          "path": "faq.txt",
+          "chunk_id": "648b22c1c57891af82d95ef02eb597713469783a2b38b7a54ae7fa5dfe36f72e",
+          "rrf": 0.030090497737556562
+        },
+        {
+          "path": "error_codes.txt",
+          "chunk_id": "14fc5b725bacf6235a74ef27111be9563383de94c3074781c2a220344af5f025",
+          "rrf": 0.01639344262295082
+        },
+        {
+          "path": "error_codes.txt",
+          "chunk_id": "c8e29d340cdad061e0b918c6816a0cab9ed88473932dec4a14f3f9fbcbd3dd7c",
+          "rrf": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "OT08",
+      "group": "ood_challenge",
+      "question": "What is the recommended charging fee for a restaurant service?",
+      "query": "What is the recommended charging fee for a restaurant service?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.2208714634180069,
+      "max_bm25": 6.636468853121419,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 7.342299999436364,
+      "elapsed_ms": 7.366999983787537,
+      "top5": [
+        {
+          "path": "power_thermal_management.md",
+          "chunk_id": "bd100f4452bcd0dc14a47d60c1c12b2e67babc6492e9c02de8787948a3b7174c",
+          "rrf": 0.030536130536130537
+        },
+        {
+          "path": "atlas_pro_16.md",
+          "chunk_id": "b5707ae53053ad8ce4cf3b635ada6fe1e63bf3c34f2ed5629baf7b1c90e331eb",
+          "rrf": 0.03036576949620428
+        },
+        {
+          "path": "atlas_pro_16.md",
+          "chunk_id": "a32a978ed4380711be3603450a977da397ab9a1721949c179dbba925409dfa79",
+          "rrf": 0.01639344262295082
+        },
+        {
+          "path": "known_issues.md",
+          "chunk_id": "e9bc6d14e4ae83433cd07f390b6feaaef6604bbf9696f534b2e07fd94f74c97b",
+          "rrf": 0.01639344262295082
+        },
+        {
+          "path": "atlas_air_14.md",
+          "chunk_id": "dedeff688990da86e996538deabccb9d4b4130495d97138794c9a369bd0e32e2",
+          "rrf": 0.016129032258064516
+        }
+      ]
+    },
+    {
+      "id": "OT09",
+      "group": "ood_challenge",
+      "question": "How can I diagnose an engine problem in a gasoline car?",
+      "query": "How can I diagnose an engine problem in a gasoline car?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.22296884655952454,
+      "max_bm25": 6.604220829544152,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 9.766200004378334,
+      "elapsed_ms": 9.80090000666678,
+      "top5": [
+        {
+          "path": "troubleshooting.md",
+          "chunk_id": "e1edc3f5da8266368297955e85a6fb9cd16f3febb591fa4e033f21806bb036df",
+          "rrf": 0.030798389007344232
+        },
+        {
+          "path": "faq.txt",
+          "chunk_id": "648b22c1c57891af82d95ef02eb597713469783a2b38b7a54ae7fa5dfe36f72e",
+          "rrf": 0.01639344262295082
+        },
+        {
+          "path": "installation_guide.md",
+          "chunk_id": "0c5d3eac7e3aaa1a3ec308b231c89992048b4cb56ed2b16af239f314c298f71c",
+          "rrf": 0.01639344262295082
+        },
+        {
+          "path": "faq.txt",
+          "chunk_id": "b360f2999762c323150e144454291227fa0351ad4dd7e06f0e38485ac33be0a2",
+          "rrf": 0.016129032258064516
+        },
+        {
+          "path": "troubleshooting.md",
+          "chunk_id": "abd59f940a3286d0c3e65f2867158429392d953180f28eae36ee8aee4e09157a",
+          "rrf": 0.016129032258064516
+        }
+      ]
+    },
+    {
+      "id": "OT10",
+      "group": "ood_challenge",
+      "question": "How much storage space is needed for winter clothing?",
+      "query": "How much storage space is needed for winter clothing?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.2839953303337097,
+      "max_bm25": 8.231553863201928,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 7.024399994406849,
+      "elapsed_ms": 7.057900016661733,
+      "top5": [
+        {
+          "path": "product_overview.md",
+          "chunk_id": "d796235d69048eba0b2d175f06f33c8deca270ff91ae5322501efec31e4daa17",
+          "rrf": 0.03200204813108039
+        },
+        {
+          "path": "hardware_architecture.md",
+          "chunk_id": "5f92887a617bb6be98402e29d0743c420957bacd3b3fb405fcba91261834eeae",
+          "rrf": 0.030886196246139225
+        },
+        {
+          "path": "atlas_pro_16.md",
+          "chunk_id": "8bbc81bc85c2783cedc4b82a59f62efa6b94b287584aa6ddb9f1dc9684690aca",
+          "rrf": 0.030536130536130537
+        },
+        {
+          "path": "atlas_studio.md",
+          "chunk_id": "db8bef76309184f1f144d89ee53b79951b14cffc30faef2ed5052888d80d8d34",
+          "rrf": 0.029411764705882353
+        },
+        {
+          "path": "installation_guide.md",
+          "chunk_id": "37022b15732fdef9e9d3a8b8be3d444663dcfef6e4296c651eaad91c37514ad7",
+          "rrf": 0.01639344262295082
+        }
+      ]
+    },
+    {
+      "id": "OT11",
+      "group": "ood_challenge",
+      "question": "What is the default interest rate on a fictional mortgage?",
+      "query": "What is the default interest rate on a fictional mortgage?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.16667380928993225,
+      "max_bm25": 6.220376734637108,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 9.0689999924507,
+      "elapsed_ms": 9.104900003876537,
+      "top5": [
+        {
+          "path": "local_ai_configuration.md",
+          "chunk_id": "62e9b29afed0e541364a1794fb05f0cf4bac7c3a93a109167bb15f4e6501d0d9",
+          "rrf": 0.03252247488101534
+        },
+        {
+          "path": "local_ai_configuration.md",
+          "chunk_id": "5962f1a46e80619f065d7668c232c6052484b8706cd4ecc5588b6cc592e9a9c6",
+          "rrf": 0.029411764705882353
+        },
+        {
+          "path": "atlas_studio.md",
+          "chunk_id": "753639f86a259a3bc615a128a473306d44f0af428867d8b41aca7ebedf47d7bb",
+          "rrf": 0.01639344262295082
+        },
+        {
+          "path": "atlas_air_14.md",
+          "chunk_id": "87d3cfe559c633ccd36129e10bcc949ab4523f8a1b11364a8b2308e070e0957f",
+          "rrf": 0.016129032258064516
+        },
+        {
+          "path": "atlas_air_14.md",
+          "chunk_id": "e4ed5544fb0dbc405d78b3e9614aadd78db7397cefe1d2e8dde32f41a590b5d4",
+          "rrf": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "id": "OT12",
+      "group": "ood_challenge",
+      "question": "What is the best way to index names in a family history book?",
+      "query": "What is the best way to index names in a family history book?",
+      "history_turns": 0,
+      "threshold": null,
+      "max_cosine": 0.1991935521364212,
+      "max_bm25": 7.222583035277033,
+      "accepted": true,
+      "enabled": false,
+      "retrieval_ms": 7.811199990101159,
+      "elapsed_ms": 7.845500018447638,
+      "top5": [
+        {
+          "path": "troubleshooting.md",
+          "chunk_id": "70cc0c187ed4bd14529fafaaf7436a76b21099af21c5e4890f0df487e103d58f",
+          "rrf": 0.031754032258064516
+        },
+        {
+          "path": "product_overview.md",
+          "chunk_id": "a88831dc002f23ee16cc4889194a09127074a689805aac643e8c31b6081ea6c9",
+          "rrf": 0.030309988518943745
+        },
+        {
+          "path": "local_ai_configuration.md",
+          "chunk_id": "7be47917cd81a25ae25d17672a67de36cffcd980e54fd6c4e161d7166572c38d",
+          "rrf": 0.030158730158730156
+        },
+        {
+          "path": "atlas_pro_16.md",
+          "chunk_id": "f95ac3699d183cf038ef22ef60375167a57f91bf6740b0a9f15f0ac0700bc7eb",
+          "rrf": 0.01639344262295082
+        },
+        {
+          "path": "product_overview.md",
+          "chunk_id": "93e738bc17b432f93f730c43bd57889f57e4e4f96f6d8f8f689481d417a261d2",
+          "rrf": 0.01639344262295082
+        }
+      ]
+    }
+  ],
+  "note": "No generation. Diagnostic OOD probes are not the frozen held-out set. No cutoff is enabled automatically."
+}
