@@ -25,9 +25,14 @@ committed to Git because of their size):
 - Windows x64 Vulkan-capable llama.cpp build `b12957-c1d374661` from the
   [llama.cpp releases](https://github.com/ggml-org/llama.cpp/releases), including its
   companion DLLs in `runtime/`; executable `runtime/llama-server.exe`.
-- Qwen3.5-2B Q4_K_M GGUF at `models/Qwen3.5-2B-Q4_K_M.gguf`.
-  Obtain the matching quantization from a trusted model distributor; a model filename
-  alone does not verify the exact GGUF bytes.
+  Recorded archive: `llama-b12957-bin-win-vulkan-x64.zip`, SHA-256:
+  `40ab77c71e1e4cbe17d4ee3b307b3e6853121aa8de560d448dff7bd5162ab00d`
+  (original setup record; archive not rehashed during final verification).
+- Qwen3.5-2B Q4_K_M GGUF at `models/Qwen3.5-2B-Q4_K_M.gguf`, from
+  [unsloth/Qwen3.5-2B-GGUF](https://huggingface.co/unsloth/Qwen3.5-2B-GGUF/tree/718c63702535e6f3cc1318de25f020b258d6cdf5),
+  recorded revision `718c63702535e6f3cc1318de25f020b258d6cdf5`.
+  SHA-256: `cbb39d5102a6e6ef9675912b1c21d02335f4374c6bc267faa6cb96d7987d4a7b`.
+  The local model hash was recomputed on December 6, 2026 and matched the original setup record.
 - The pinned MiniLM ONNX model and tokenizer, installed by the existing setup helper:
 
 ```powershell
