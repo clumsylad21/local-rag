@@ -48,6 +48,7 @@ def load_documents(root: str | Path, *, max_file_bytes: int = MAX_FILE_BYTES) ->
     """
     if type(max_file_bytes) is not int or max_file_bytes <= 0:
         raise ValueError('max_file_bytes must be a positive integer')
+    # Check the root entry before resolving it, rather than silently following a link.
     root = Path(root).absolute()
     info = root.lstat()
     if _is_link(info) or not stat.S_ISDIR(info.st_mode):
@@ -56,6 +57,7 @@ def load_documents(root: str | Path, *, max_file_bytes: int = MAX_FILE_BYTES) ->
     issues: list[IngestionIssue] = []
     candidates: list[Path] = []
     ignored = 0
+    # Explicit depth-first discovery; collect paths before reading document contents.
     pending = [root]
     while pending:
         directory = pending.pop()
@@ -73,6 +75,7 @@ def load_documents(root: str | Path, *, max_file_bytes: int = MAX_FILE_BYTES) ->
             except OSError:
                 issues.append(IngestionIssue(rel, 'unreadable_entry'))
                 continue
+            # Check links before directories to avoid traversing linked subtrees.
             if _is_link(info):
                 issues.append(IngestionIssue(rel, 'linked_entry'))
             elif stat.S_ISDIR(info.st_mode):
@@ -85,9 +88,11 @@ def load_documents(root: str | Path, *, max_file_bytes: int = MAX_FILE_BYTES) ->
                 candidates.append(path)
     documents: list[Document] = []
     canonical_by_hash: dict[str, str] = {}
+    # Global path order makes document ordering and canonical duplicate selection stable.
     for path in sorted(candidates, key=lambda p: p.relative_to(root).as_posix()):
         rel = path.relative_to(root).as_posix()
         try:
+            # Recheck candidates just before reading; this is not a TOCTOU-proof sandbox.
             info = path.lstat()
             if _is_link(info) or not stat.S_ISREG(info.st_mode) or not path.resolve().is_relative_to(root):
                 issues.append(IngestionIssue(rel, 'unsafe_entry'))
@@ -95,6 +100,8 @@ def load_documents(root: str | Path, *, max_file_bytes: int = MAX_FILE_BYTES) ->
             if info.st_size > max_file_bytes:
                 issues.append(IngestionIssue(rel, 'file_too_large'))
                 continue
+            # Binary mode preserves original bytes. Read one extra byte to detect
+            # files that grew beyond the limit after the metadata check.
             with path.open('rb') as stream:
                 raw = stream.read(max_file_bytes + 1)
         except OSError:
@@ -104,6 +111,7 @@ def load_documents(root: str | Path, *, max_file_bytes: int = MAX_FILE_BYTES) ->
             issues.append(IngestionIssue(rel, 'file_too_large'))
             continue
         try:
+            # Reject invalid encoding instead of changing text and source offsets.
             text = raw.decode('utf-8', errors='strict')
         except UnicodeDecodeError:
             issues.append(IngestionIssue(rel, 'invalid_utf8'))
@@ -111,11 +119,14 @@ def load_documents(root: str | Path, *, max_file_bytes: int = MAX_FILE_BYTES) ->
         if '\x00' in text:
             issues.append(IngestionIssue(rel, 'nul_character'))
             continue
+        # Strip only for the emptiness check; preserve BOM, whitespace and line endings.
         if not text.lstrip('\ufeff').strip():
             issues.append(IngestionIssue(rel, 'empty_document'))
             continue
+        # Separate content version (raw bytes) from logical identity (relative path).
         digest = hashlib.sha256(raw).hexdigest()
         document_id = hashlib.sha256(rel.encode('utf-8')).hexdigest()
+        # Keep the first sorted path as canonical, but retain every source's provenance.
         duplicate_of = canonical_by_hash.get(digest)
         canonical_by_hash.setdefault(digest, document_id)
         documents.append(Document(document_id, rel, text, digest, len(raw), duplicate_of))
