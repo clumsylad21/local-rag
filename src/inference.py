@@ -23,6 +23,7 @@ def validate_budget(
 ) -> int:
     """Validate token counts and return remaining context capacity."""
 
+    # Exact integer checks also reject bool, which is a subclass of int.
     if type(prompt_tokens) is not int or prompt_tokens <= 0:
         raise ValueError("Prompt token count must be a positive integer.")
 
@@ -35,6 +36,7 @@ def validate_budget(
     ):
         raise ValueError("Invalid context capacity.")
 
+    # Reserve the worst-case output length before submitting any generation request.
     remaining = context_size - CONTEXT_HEADROOM - prompt_tokens - max_tokens
 
     if remaining < 0:
@@ -58,9 +60,11 @@ class LlamaClient:
         self.base_url = base_url.rstrip("/")
         self.timeout = timeout
         self.context_size = CONTEXT_SIZE
+        # Client construction does not start the server or open a connection.
         self._verified = False
 
     def _request(self, endpoint: str, payload=None):
+        # Serialize request bodies for the local HTTP boundary; GET has no payload.
         data = None if payload is None else json.dumps(payload).encode("utf-8")
 
         request = Request(
@@ -96,6 +100,7 @@ class LlamaClient:
         if props["total_slots"] != 1:
             raise RuntimeError("Expected exactly one inference slot.")
 
+        # Check actual per-slot capacity as well as the server-wide properties.
         slots = self._request("/slots")
 
         if not isinstance(slots, list) or len(slots) != 1:
@@ -114,6 +119,7 @@ class LlamaClient:
         }
 
     def format_messages(self, messages: list[dict]) -> str:
+        # Let the loaded model's chat template define role markers and formatting.
         result = self._request(
             "/apply-template",
             {
@@ -127,6 +133,7 @@ class LlamaClient:
         return result["prompt"]
 
     def tokenize(self, text: str) -> list[int]:
+        # Count actual model tokens, including recognized template control markers.
         result = self._request(
             "/tokenize",
             {
@@ -149,6 +156,7 @@ class LlamaClient:
         if not self._verified:
             self.verify_server()
 
+        # Validate the exact token sequence that will be submitted to /completion.
         prompt = self.format_messages(messages)
         token_ids = self.tokenize(prompt)
 
@@ -162,6 +170,8 @@ class LlamaClient:
 
         inference_start = time.perf_counter()
 
+        # Greedy generation and no cross-request prompt reuse keep benchmarks
+        # comparable; within-request KV/recurrent state is still used by the runtime.
         result = self._request(
             "/completion",
             {
@@ -177,6 +187,7 @@ class LlamaClient:
 
         inference_ms = (time.perf_counter() - inference_start) * 1000
 
+        # Enforce runtime-reported invariants even after preflight budget validation.
         if result["truncated"]:
             raise RuntimeError("Runtime reported context truncation.")
 
@@ -200,6 +211,7 @@ class LlamaClient:
             "generated_tokens": generated,
             "reserved_output_tokens": max_tokens,
             "context_size": self.context_size,
+            # Remaining capacity after reserving max_tokens, not actual output length.
             "remaining_budget": remaining,
             "context_headroom": CONTEXT_HEADROOM,
             "stop_type": result["stop_type"],
@@ -207,5 +219,6 @@ class LlamaClient:
             "preparation_ms": preparation_ms,
             "inference_request_ms": inference_ms,
             "total_latency_ms": (time.perf_counter() - start) * 1000,
+            # Native prefill/decode timings complement Python wall-clock measurements.
             "runtime_timings": result["timings"],
         }
