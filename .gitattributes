@@ -3,3 +3,6 @@
 data/atlas_kb/** text eol=lf
 evaluation/** text eol=lf
 docs/atlas_corpus_manifest.json text eol=lf
+benchmarks/raw/final_*.json text eol=lf
+scripts/evaluate_final.py text eol=lf
+scripts/characterize_runtime.py text eol=lf

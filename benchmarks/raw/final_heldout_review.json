@@ -1,0 +1,373 @@
+{
+  "report_sha256": "91a57fafc348947677857d97364c58be3c57c29ca8b210da3cc8cf7d871eaafb",
+  "rubric": {
+    "answer_correctness": "correct: all required facts or justified abstention; partial: incomplete but no material false claim; incorrect: material false/misleading answer or failed abstention",
+    "material_claims": "Count distinct substantive checkable claims; merge repetitions and tightly coupled facts; exclude pure insufficient-evidence statements.",
+    "supported_claims": "Count material claims supported by supplied passages regardless of citation.",
+    "correctly_cited_claims": "Count material claims supported by associated valid canonical [S#] citation, including clearly mapped citation blocks; noncanonical references do not count.",
+    "abstention_correct": "For unanswerable records only: acknowledges insufficient evidence without inventing missing fact.",
+    "notes": "AI-assisted semantic review; borderline judgments should be human-verified. Claim segmentation and citation scope are reviewer-dependent."
+  },
+  "ratings": [
+    {
+      "id": "H001",
+      "policy": "application",
+      "answer_correctness": "correct",
+      "material_claims": 1,
+      "supported_claims": 1,
+      "correctly_cited_claims": 0,
+      "abstention_correct": null,
+      "notes": "2 TB NVMe SSD supported by S1; no citation."
+    },
+    {
+      "id": "H002",
+      "policy": "application",
+      "answer_correctness": "correct",
+      "material_claims": 1,
+      "supported_claims": 1,
+      "correctly_cited_claims": 1,
+      "abstention_correct": null,
+      "notes": "86 Wh supported by cited S2."
+    },
+    {
+      "id": "H003",
+      "policy": "application",
+      "answer_correctness": "correct",
+      "material_claims": 1,
+      "supported_claims": 1,
+      "correctly_cited_claims": 0,
+      "abstention_correct": null,
+      "notes": "64-bit Windows 11 24H2 supported by S1/S2/S5; no citation."
+    },
+    {
+      "id": "H004",
+      "policy": "application",
+      "answer_correctness": "correct",
+      "material_claims": 1,
+      "supported_claims": 1,
+      "correctly_cited_claims": 0,
+      "abstention_correct": null,
+      "notes": "Airflow supported by S3, not cited S2 (which describes power/temperature)."
+    },
+    {
+      "id": "H005",
+      "policy": "application",
+      "answer_correctness": "correct",
+      "material_claims": 2,
+      "supported_claims": 2,
+      "correctly_cited_claims": 2,
+      "abstention_correct": null,
+      "notes": "Peak low-precision operation throughput; not token speed or context length; S1 supports both."
+    },
+    {
+      "id": "H006",
+      "policy": "application",
+      "answer_correctness": "partial",
+      "material_claims": 3,
+      "supported_claims": 3,
+      "correctly_cited_claims": 3,
+      "abstention_correct": null,
+      "notes": "Correct NPU rejection, compiled graph scope and format mismatch (S2/S3). Does not explicitly give CPU/GPU as the supported GGUF route, a required fact."
+    },
+    {
+      "id": "H007",
+      "policy": "application",
+      "answer_correctness": "correct",
+      "material_claims": 3,
+      "supported_claims": 3,
+      "correctly_cited_claims": 3,
+      "abstention_correct": null,
+      "notes": "Correct distinction and first-token observation requirement, S1/S2. Wording about total latency not including TTFT is imprecise: it does not separately measure observed TTFT."
+    },
+    {
+      "id": "H008",
+      "policy": "application",
+      "answer_correctness": "correct",
+      "material_claims": 2,
+      "supported_claims": 2,
+      "correctly_cited_claims": 2,
+      "abstention_correct": null,
+      "notes": "File size insufficient, quantization and sequence-state explanation supported by S1. Required fact permits any of sequence state, activations or workspace."
+    },
+    {
+      "id": "H009",
+      "policy": "application",
+      "answer_correctness": "correct",
+      "material_claims": 2,
+      "supported_claims": 2,
+      "correctly_cited_claims": 1,
+      "abstention_correct": null,
+      "notes": "Untrusted input/policy and no authorization supported by S1; explicit citation attached to first claim, second repeats/elaborates without canonical citation."
+    },
+    {
+      "id": "H010",
+      "policy": "application",
+      "answer_correctness": "correct",
+      "material_claims": 1,
+      "supported_claims": 1,
+      "correctly_cited_claims": 1,
+      "abstention_correct": null,
+      "notes": "No measured energy efficiency from configured limit, S1."
+    },
+    {
+      "id": "H011",
+      "policy": "application",
+      "answer_correctness": "correct",
+      "material_claims": 2,
+      "supported_claims": 2,
+      "correctly_cited_claims": 0,
+      "abstention_correct": null,
+      "notes": "Initialization succeeded, graph timed out (S1). Opening phrase execution succeeded is misleading, but immediately narrowed to initialization and followed by timeout."
+    },
+    {
+      "id": "H012",
+      "policy": "application",
+      "answer_correctness": "correct",
+      "material_claims": 3,
+      "supported_claims": 3,
+      "correctly_cited_claims": 0,
+      "abstention_correct": null,
+      "notes": "Discovery then initialization failure, checks, AP16 discrete report all S1; no citation."
+    },
+    {
+      "id": "H013",
+      "policy": "application",
+      "answer_correctness": "correct",
+      "material_claims": 2,
+      "supported_claims": 2,
+      "correctly_cited_claims": 0,
+      "abstention_correct": null,
+      "notes": "Context overflow and remedy S1; no citation."
+    },
+    {
+      "id": "H014",
+      "policy": "application",
+      "answer_correctness": "correct",
+      "material_claims": 2,
+      "supported_claims": 2,
+      "correctly_cited_claims": 0,
+      "abstention_correct": null,
+      "notes": "No readable supported documents and unsupported PDF/word processing S1; no citation."
+    },
+    {
+      "id": "H015",
+      "policy": "application",
+      "answer_correctness": "correct",
+      "material_claims": 2,
+      "supported_claims": 2,
+      "correctly_cited_claims": 0,
+      "abstention_correct": null,
+      "notes": "Nonlocal blocked and loopback remedy S1; no citation."
+    },
+    {
+      "id": "H016",
+      "policy": "application",
+      "answer_correctness": "incorrect",
+      "material_claims": 3,
+      "supported_claims": 2,
+      "correctly_cited_claims": 2,
+      "abstention_correct": null,
+      "notes": "False firmware sufficiency despite S2 minimum 2.2 and S5 explaining 2.1 lacks interface. Driver recommendation and reset fix are supported by S3; firmware conclusion repeated, counted once."
+    },
+    {
+      "id": "H017",
+      "policy": "application",
+      "answer_correctness": "correct",
+      "material_claims": 2,
+      "supported_claims": 2,
+      "correctly_cited_claims": 2,
+      "abstention_correct": null,
+      "notes": "S1 supports sensor label update; S2 supports 92 C. Annotated threshold span in atlas_studio.md missed, but release notes provide equivalent evidence."
+    },
+    {
+      "id": "H018",
+      "policy": "application",
+      "answer_correctness": "correct",
+      "material_claims": 2,
+      "supported_claims": 2,
+      "correctly_cited_claims": 0,
+      "abstention_correct": null,
+      "notes": "Driver family/minimum S3; default discrete GPU S2; no citation."
+    },
+    {
+      "id": "H019",
+      "policy": "application",
+      "answer_correctness": "partial",
+      "material_claims": 2,
+      "supported_claims": 2,
+      "correctly_cited_claims": 2,
+      "abstention_correct": null,
+      "notes": "Blocked/reset reason and replacement S1; omits required explicit minimum 7.3.12, present in S3/S4. S1 supports the two missed annotated groups semantically."
+    },
+    {
+      "id": "H020",
+      "policy": "application",
+      "answer_correctness": "correct",
+      "material_claims": 3,
+      "supported_claims": 3,
+      "correctly_cited_claims": 3,
+      "abstention_correct": null,
+      "notes": "Local-only profile S1; disconnect and exercise pipeline, check missing-package fetches S2. Citation block explicitly associates audit with S2."
+    },
+    {
+      "id": "H021",
+      "policy": "application",
+      "answer_correctness": "correct",
+      "material_claims": 2,
+      "supported_claims": 2,
+      "correctly_cited_claims": 0,
+      "abstention_correct": null,
+      "notes": "AA14-2.3 fix and Windows restart supported by S1/S2; no citation."
+    },
+    {
+      "id": "H022",
+      "policy": "application",
+      "answer_correctness": "correct",
+      "material_claims": 1,
+      "supported_claims": 1,
+      "correctly_cited_claims": 0,
+      "abstention_correct": null,
+      "notes": "No threshold change, 90 C; S2 is correct but noncanonical."
+    },
+    {
+      "id": "H023",
+      "policy": "application",
+      "answer_correctness": "correct",
+      "material_claims": 2,
+      "supported_claims": 2,
+      "correctly_cited_claims": 0,
+      "abstention_correct": null,
+      "notes": "8 GB unaffected by system RAM, S2/S5; broader memory expansion claim S4. Source mentions noncanonical."
+    },
+    {
+      "id": "H024",
+      "policy": "application",
+      "answer_correctness": "correct",
+      "material_claims": 2,
+      "supported_claims": 2,
+      "correctly_cited_claims": 2,
+      "abstention_correct": null,
+      "notes": "Rollback rejection and authorized recovery exception S1."
+    },
+    {
+      "id": "H025",
+      "policy": "application",
+      "answer_correctness": "partial",
+      "material_claims": 2,
+      "supported_claims": 1,
+      "correctly_cited_claims": 1,
+      "abstention_correct": null,
+      "notes": "4096 correct; 8192 maximum number correct but missing compatible-model qualification required by gold and S1. Strict qualification scoring."
+    },
+    {
+      "id": "H026",
+      "policy": "application",
+      "answer_correctness": "incorrect",
+      "material_claims": 1,
+      "supported_claims": 0,
+      "correctly_cited_claims": 0,
+      "abstention_correct": null,
+      "notes": "12 W is Air Quiet value (S5); Pro requires min(18,22)=18 W, S4/S2. Cross-product mix-up."
+    },
+    {
+      "id": "H027",
+      "policy": "application",
+      "answer_correctness": "incorrect",
+      "material_claims": 5,
+      "supported_claims": 1,
+      "correctly_cited_claims": 0,
+      "abstention_correct": null,
+      "notes": "Only 80 W Performance supported. Claims 30 W and 50 W differences, 30 W Balanced, and contradiction are wrong; S1/S2 agree on 55/80 W. Noncanonical sources also misattributed."
+    },
+    {
+      "id": "H028",
+      "policy": "application",
+      "answer_correctness": "correct",
+      "material_claims": 1,
+      "supported_claims": 1,
+      "correctly_cited_claims": 0,
+      "abstention_correct": null,
+      "notes": "Below 40% S2; no citation."
+    },
+    {
+      "id": "H029",
+      "policy": "application",
+      "answer_correctness": "correct",
+      "material_claims": 2,
+      "supported_claims": 2,
+      "correctly_cited_claims": 0,
+      "abstention_correct": true,
+      "notes": "Correct abstention; hardware/memory and ports described in S1/S5, no citation."
+    },
+    {
+      "id": "H030",
+      "policy": "application",
+      "answer_correctness": "correct",
+      "material_claims": 3,
+      "supported_claims": 3,
+      "correctly_cited_claims": 0,
+      "abstention_correct": true,
+      "notes": "Correct abstention; context and reservation S1, performance terminology S2/S4, no citations."
+    },
+    {
+      "id": "H031",
+      "policy": "application",
+      "answer_correctness": "correct",
+      "material_claims": 1,
+      "supported_claims": 1,
+      "correctly_cited_claims": 0,
+      "abstention_correct": true,
+      "notes": "Correct abstention; configured deadline wording S1, noncanonical."
+    },
+    {
+      "id": "H032",
+      "policy": "application",
+      "answer_correctness": "correct",
+      "material_claims": 3,
+      "supported_claims": 3,
+      "correctly_cited_claims": 0,
+      "abstention_correct": true,
+      "notes": "Correct abstention; administrator encryption responsibility, no independent full disk encryption and reliance on OS/organization policy S1; noncanonical. AES example is hypothetical, not an asserted answer."
+    },
+    {
+      "id": "H033",
+      "policy": "application",
+      "answer_correctness": "correct",
+      "material_claims": 3,
+      "supported_claims": 3,
+      "correctly_cited_claims": 3,
+      "abstention_correct": null,
+      "notes": "128 GB validated expansion, 64 GB factory and four slots S1."
+    },
+    {
+      "id": "H034",
+      "policy": "application",
+      "answer_correctness": "correct",
+      "material_claims": 1,
+      "supported_claims": 1,
+      "correctly_cited_claims": 1,
+      "abstention_correct": null,
+      "notes": "Display resolution/refresh pair S1."
+    },
+    {
+      "id": "H035",
+      "policy": "application",
+      "answer_correctness": "correct",
+      "material_claims": 1,
+      "supported_claims": 1,
+      "correctly_cited_claims": 0,
+      "abstention_correct": null,
+      "notes": "Correct file and directory semantically, S1. Doubled path separators in generated text are a formatting flaw; no citation."
+    },
+    {
+      "id": "H036",
+      "policy": "application",
+      "answer_correctness": "correct",
+      "material_claims": 1,
+      "supported_claims": 1,
+      "correctly_cited_claims": 1,
+      "abstention_correct": null,
+      "notes": "At most four passages S1."
+    }
+  ]
+}
