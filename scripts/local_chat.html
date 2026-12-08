@@ -9,10 +9,15 @@
 <script>
 'use strict';
 const $=id=>document.getElementById(id), chat=$('chat'), question=$('question');
+// Use textContent, not innerHTML, for untrusted answers and source text.
 function node(tag,text,cls){const e=document.createElement(tag); if(text!==undefined)e.textContent=text; if(cls)e.className=cls;return e;}
 function fmt(v,d=2){return typeof v==='number'&&Number.isFinite(v)?v.toFixed(d):'—';}
+// Prevent duplicate submissions or reset while a browser request is pending.
 function busy(value){$('send').disabled=value;$('reset').disabled=value;question.disabled=value;}
+// Same-origin JSON POST; propagate HTTP errors into the UI.
 async function post(path,data){const r=await fetch(path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});const body=await r.json();if(!r.ok)throw new Error(body.error||'Request failed');return body;}
+// Render the full application report: answer, gate/citation warnings, telemetry
+// and exact packed source text. Citation-ID validity is not semantic support.
 function render(q,r){
  const turn=node('article',undefined,'turn');turn.append(node('div',q,'question'),node('div',r.generation.answer,'answer'));
  const g=r.relevance_gate,t=r.telemetry,c=r.citation_diagnostics;
@@ -26,7 +31,10 @@ function render(q,r){
  for(const s of r.sources){const item=node('details',undefined,'source');item.append(node('summary','['+s.id+'] '+s.source_path+' · lines '+s.line_start+'–'+s.line_end+(c.valid_ids.includes(s.id)?' · cited':'')),node('pre',s.text));details.append(item);}
  if(!r.sources.length)details.append(node('p','No passages supplied.','muted'));turn.append(details,node('p','Citation ID checks do not establish factual correctness.','muted'));chat.append(turn);
 }
+// Non-streaming lifecycle: submit, await full report, render or show error;
+// finally restore controls even when the request fails.
 $('form').addEventListener('submit',async e=>{e.preventDefault();const q=question.value.trim();if(!q)return;busy(true);$('status').classList.remove('error');$('status').textContent='Processing locally…';try{render(q,await post('/ask',{question:q}));question.value='';$('status').textContent='';}catch(err){$('status').textContent=err.message;$('status').classList.add('error');}finally{busy(false);question.focus();}});
+// Clear visible messages only after the server confirms conversation reset.
 $('reset').addEventListener('click',async()=>{busy(true);$('status').classList.remove('error');try{await post('/reset',{});chat.replaceChildren();question.value='';$('status').textContent='Conversation reset.';}catch(err){$('status').textContent=err.message;}finally{busy(false);question.focus();}});
 // The server holds one conversation. Reset on page load so a refreshed browser
 // cannot silently inherit conversation history that it no longer displays.
