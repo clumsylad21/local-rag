@@ -10,11 +10,15 @@ from src.reranker import CrossEncoder, MODEL_DIR
 from src.retrieval_metrics import score_ranking
 from src.relevance import passes_gate
 
+# Use the same development-calibrated query-level relevance gate in all policies.
+# Compare RRF and cross-encoder at candidate depths 10 and 20; final top-k is 5.
 THRESHOLD=0.3310963916778564
 KS=(1,3,5)
 MODES=('rrf10','ce10','rrf20','ce20')
 
 
+# Capture process working set/private bytes where supported; snapshots are not
+# isolated model allocations or total-system peak RAM.
 def memory_snapshot():
     """Process snapshots, not total system RAM or peak incremental allocation."""
     if os.name=='nt':
@@ -40,22 +44,33 @@ def serialize(hits):
     return [{'chunk_id':h.chunk.chunk_id,'path':h.chunk.source_path,'char_start':h.chunk.char_start,'char_end':h.chunk.char_end,'score':h.score} for h in hits]
 
 
+# Paired comparison: retrieve one fused pool at each depth and share it between
+# baseline and cross-encoder. This isolates ranking from candidate availability.
 def evaluate_pool(index,reranker,query,depth,record):
     # Retrieve once at each depth; both methods receive precisely the same pool.
     lexical,dense,pool,timing=index.search_components(query,top_k=depth)
+    # Reject low-relevance queries before cross-encoder inference; both modes abstain.
+    # An answerable rejected query counts as zero recall, not an excluded example.
     cosine=max((h.score for h in dense),default=None)
     accepted=passes_gate(cosine,THRESHOLD)
     start=perf_counter()
     ranked=reranker.rerank(query,pool) if accepted else ()
     ce_ms=(perf_counter()-start)*1000 if accepted else 0.0
+    # Use annotated evidence only for scoring after retrieval/reranking, never as
+    # model input. Unanswerable questions have no evidence-recall metric.
     gold=record['evidence_groups'] if record['answerable'] else None
     result=[]
     for mode,hits,extra in [(f'rrf{depth}',pool if accepted else (),0.0),(f'ce{depth}',ranked,ce_ms)]:
+        # Compare the same final context size. Pool metrics reveal the retrieval ceiling;
+        # reranking cannot recover evidence absent from the candidate pool.
         final=hits[:5]
         result.append({'policy':mode,'answerable':record['answerable'],'accepted':accepted,'max_cosine':cosine,'candidate_count':len(pool),'candidate_pool':serialize(pool),'ranked':serialize(hits),'top5':serialize(final),'metrics':score_ranking([h.chunk for h in final],gold,ks=KS) if gold else None,'pool_metrics':score_ranking([h.chunk for h in pool],gold,ks=(depth,))[str(depth)] if gold else None,'retrieval_ms':timing['total_ms'],'rerank_ms':extra,'total_ms':timing['total_ms']+extra,'rerank_stats':dict(reranker.last_stats) if mode.startswith('ce') and accepted else None})
     return result
 
 
+# Frozen dev only (24 questions, 22 answerable); fixed two-turn query history.
+# Alternate depth order to reduce systematic ordering effects, not a repeated
+# controlled timing experiment. No Qwen calls or held-out access.
 def run(engine,reranker,records):
     from src.context import checked_history
     from src.rag import bounded_retrieval_query
@@ -72,6 +87,12 @@ def run(engine,reranker,records):
     return rows
 
 
+# Aggregate group recall, complete evidence coverage and reciprocal rank over
+# answerable queries; latency summaries include all development requests.
+# Saved RRF10 -> CE10: recall@3 83.33% -> 90.15%, recall@5 unchanged at 96.97%,
+# complete coverage unchanged at 21/22; MRR@5 0.8977 -> 0.9106.
+# Median extra reranking: CE10 ~379.85 ms; CE20 ~759.41 ms.
+# CE20 also reaches 96.97% recall@5, not better than selected RRF10.
 def summarize(rows):
     out={}
     for mode in MODES:
@@ -93,6 +114,9 @@ def main():
     records,expected,dev_sha,corpus_sha=load_dev()
     engine=RAGEngine(None)
     if {'data/atlas_kb/'+d.source_path:d.content_hash for d in engine.documents}!=expected: raise ValueError('Frozen corpus mismatch')
+    # Measure additional model startup and process memory snapshots while the
+    # existing retrieval engine is resident. Loading added ~140 MiB working set
+    # and ~214.6 MiB private bytes in the saved observation.
     before=memory_snapshot(); t=perf_counter()
     reranker=CrossEncoder(a.model_dir,threads=4,batch_size=8)
     load_ms=(perf_counter()-t)*1000; loaded=memory_snapshot()
@@ -101,6 +125,10 @@ def main():
     if smoke[0]<=smoke[1]: raise RuntimeError('Cross-encoder smoke ranking failed')
     warm=memory_snapshot()
     print(f'Index startup {engine.startup_ms:.2f}ms; reranker load {load_ms:.2f}ms; warmup {warm_ms:.2f}ms; {len(engine.chunks)} chunks',flush=True)
+    # Retrieval-only diagnostic: no generated-answer accuracy comparison.
+    # Earlier ranking improved, but final top-five evidence coverage did not improve
+    # over selected RRF10. Added latency/memory motivated leaving reranker optional.
+    # Do not infer that reranking can never improve generation quality.
     rows=run(engine,reranker,records); summary=summarize(rows)
     after=memory_snapshot()
     report={'dev_sha256':dev_sha,'corpus_manifest_sha256':corpus_sha,'index_startup_ms':engine.startup_ms,'reranker_load_ms':load_ms,'reranker_warmup_ms':warm_ms,'smoke_logits':smoke,'reranker_manifest':reranker.manifest,'packages':{p:metadata.version(p) for p in ('numpy','onnxruntime','tokenizers')},'threads':4,'batch_size':8,'gate_threshold':THRESHOLD,'memory':{'before_reranker':before,'after_load':loaded,'after_warmup':warm,'after_benchmark':after},'summary':summary,'results':rows,'note':'No Qwen calls, no held-out access. RRF10/CE10 and RRF20/CE20 share candidate pools. RRF baseline timing is measured with the extra model resident; snapshots are process memory, not isolated model memory. Retrieval metrics do not measure factual answer quality.'}
