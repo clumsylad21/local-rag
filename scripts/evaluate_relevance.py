@@ -8,6 +8,8 @@ from src.relevance import RelevanceGateIndex, passes_gate
 
 # Clearly unrelated questions, including lexical collisions with the corpus.
 # These are authored diagnostic probes, NOT the frozen held-out evaluation.
+# Authored unrelated probes include lexical collisions such as power or memory.
+# These probes help establish usefulness, not a representative test distribution.
 CALIBRATION = (
     'Who wrote Pride and Prejudice?',
     'How do I bake sourdough bread?',
@@ -22,6 +24,8 @@ CALIBRATION = (
     'What graphics techniques are used in watercolor painting?',
     'How do I replace a bicycle brake cable?',
 )
+# Separate authored OOD challenge set: report its rejection count only after
+# choosing the threshold. Do not use these scores to propose the threshold.
 CHALLENGE = (
     'What is the difference between a violin and a viola?',
     'Why does ocean water taste salty?',
@@ -38,6 +42,9 @@ CHALLENGE = (
 )
 
 
+# Count rejected queries independently by group. Answerable rejection is a
+# false rejection; OOD rejection is desired. In-domain unanswerable questions
+# are separate because topic relevance does not establish fact availability.
 def metrics(rows, threshold):
     def count(group, accepted):
         subset = [r for r in rows if r['group'] == group]
@@ -49,26 +56,40 @@ def metrics(rows, threshold):
             'ood_challenge_rejected':count('ood_challenge',False)}
 
 
+# Protect every observed answerable development query using a prespecified buffer.
+# Take minimum answerable maximum cosine minus 0.02, clipped to -1.
+# The margin is a conservative heuristic, not a statistical confidence bound.
 def propose(rows, margin=0.02):
     # Prespecified rule: highest safe cutoff minus a fixed buffer. Challenge
     # scores are NOT used to choose it. Require >= 1 rejected calibration probe.
+    # Threshold depends on answerable scores; OOD calibration negatives only check
+    # whether the proposed cutoff is useful. Challenge and held-out scores are excluded.
     positives = [r['max_cosine'] for r in rows if r['group']=='answerable']
     negatives = [r['max_cosine'] for r in rows if r['group']=='ood_calibration']
     if not positives or not negatives or any(v is None for v in positives+negatives):
         raise ValueError('Need dense scores for both calibration groups')
+    # Saved dev minimum = 0.3510963916778564; subtract 0.02 -> 0.3310963916778564.
+    # If not even one calibration negative is rejected, leave the gate disabled.
     threshold = max(-1.0, min(positives)-margin)
     if not any(s < threshold for s in negatives):
         return None
     return threshold
 
 
+# Score frozen dev questions plus the two authored OOD probe sets, retrieval only.
+# Reuse the existing index and fixed Prompt5 history policy for calibration.
 def run(engine, records):
     from src.context import checked_history
     from src.rag import bounded_retrieval_query
     from src.embeddings import MAX_TOKENS
     rows=[]
     def score(qid, question, history, group):
+        # Use the most recent two complete turns, user-only retrieval query and actual
+        # MiniLM token accounting. Final app uses adaptive history, so longer contexts
+        # can shift similarity distributions and should be checked separately.
         query, turns = bounded_retrieval_query(question, checked_history(history)[-4:], engine.count_query, MAX_TOKENS)
+        # Gate disabled while collecting raw scores and original fused top-five hits.
+        # One search gives cosine/BM25 maxima plus ranking diagnostics and timing.
         index = RelevanceGateIndex(engine.indexes[10])
         t=perf_counter()
         hits=index.search(query,top_k=5)
@@ -91,15 +112,24 @@ def main():
     if a.output.exists(): p.error('Output already exists')
     from scripts.evaluate_context_policies import load_dev
     from src.engine import RAGEngine
+    # Load development records and frozen corpus identity; no held-out file or LLM.
+    # Passing None as client is safe because this runner never generates or packs.
     records, expected, dev_sha, corpus_sha=load_dev()
     engine=RAGEngine(None) # embeddings only; no llama.cpp calls
     if {'data/atlas_kb/'+d.source_path:d.content_hash for d in engine.documents} != expected:
         raise ValueError('Loaded corpus differs from frozen manifest')
     print(f'One index build: {engine.startup_ms:.3f} ms; {len(engine.chunks)} chunks',flush=True)
     rows=run(engine,records)
+    # Proposal uses only the predeclared rule; the grid is exploratory reporting.
+    # Saved results: 0/22 answerable rejected, 0/2 in-domain unanswerable rejected,
+    # 11/12 OOD calibration rejected and 12/12 separate challenge rejected.
+    # This is a small model/corpus/query-policy-specific diagnostic, not proof of
+    # general answerability detection or a universally valid cosine threshold.
     threshold=propose(rows)
     sweep=[metrics(rows,x/100) for x in range(0,81,5)]
     # Challenge results report generalization on a small authored set only.
+    # The script reports a proposed cutoff without modifying application configuration.
+    # Final application explicitly selects it after reviewing development results.
     summary=metrics(rows,threshold)
     print('Proposed cutoff (NOT enabled):',threshold)
     print(json.dumps(summary,indent=2))
