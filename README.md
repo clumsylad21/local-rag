@@ -126,27 +126,111 @@ not an independently blind or production-scale benchmark.
 
 ## Reproduce and inspect
 
+### Run tests and inspect archived results (current main)
+
+From the repository root, with the virtual environment active:
+
 ```powershell
 python -m unittest discover -s tests -v
 Get-NetTCPConnection -State Listen -LocalPort 8080,8765 |
     Select-Object LocalAddress, LocalPort, State
+python -m scripts.review_g3 --report benchmarks/raw/final_heldout.json --review benchmarks/raw/final_heldout_review.json
 ```
 
-For benchmarking stop the browser server, keep the selected llama.cpp runtime
-running, and choose fresh output paths (do not overwrite the archived results).
+The last command aggregates the existing AI-assisted accuracy review and checks
+its report fingerprint. It does not run inference or independently judge answers.
+
+### Reproduce the final benchmarks (frozen application)
+
+The final runners deliberately reject any Git HEAD other than the evaluated
+application commit, or any tracked-file modifications. They were committed
+after the application freeze and later received walkthrough comments. To rerun
+the original protocol, use the frozen application together with the original
+runner versions, not the commented versions on current main.
+
+On Windows PowerShell, start in the current repository root after completing
+the Quick start artifact setup. Stop both the browser server and llama.cpp
+server before starting the separate reproduction environment. The following
+creates a new sibling worktree (choose an unused directory name); it leaves the
+main checkout and archived measurements untouched.
 
 ```powershell
+$frozen = '94307f32086581cc530b2c138c0419f27593c8f4'
+$runners = '6f31f7d37ad769700d8ad5bb64971af6000ff91c'
+$repro = Join-Path (Split-Path (Get-Location).Path -Parent) 'local-rag-repro'
+
+git -c core.autocrlf=false -c core.eol=lf worktree add --detach "$repro" "$frozen"
+Copy-Item -Path .\runtime, .\models -Destination "$repro" -Recurse
+Set-Location "$repro"
+
+git -c core.autocrlf=false -c core.eol=lf restore --source="$runners" --worktree -- scripts/evaluate_final.py scripts/characterize_runtime.py
+git rev-parse HEAD
+git status --porcelain --untracked-files=no
+```
+
+The HEAD must equal `$frozen`, and the tracked-file status command must produce
+no output. The two restored runners are intentionally untracked in this
+worktree; do not stage or commit them. The checkout commands preserve LF line
+endings for the runner fingerprints. Verify them with:
+
+```powershell
+Get-FileHash -Algorithm SHA256 .\scripts\evaluate_final.py
+Get-FileHash -Algorithm SHA256 .\scripts\characterize_runtime.py
+```
+
+Expected SHA-256 values (case-insensitive):
+
+- `evaluate_final.py`: `605e1e0b0e86bc96c7fe92fea5abe927e3ef4b7053c1bbae4545e0ad0fb61604`
+- `characterize_runtime.py`: `27471cf9faf24ff7bdc0209ea08a1cefaf2f2b7faef32d2b76d660e1a0ca0436`
+
+The copied runtime and models require additional disk space; alternatively,
+place the same pinned artifacts in the new worktree using Quick start.
+Create a separate Python environment there (do not copy the original virtual
+environment):
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install numpy==2.2.6 onnxruntime==1.22.1 tokenizers==0.21.2
+python -m scripts.setup_embeddings --check
+```
+
+If an embedding artifact is missing, run the Quick start embedding setup
+helper before benchmarking. Start the pinned runtime in this worktree:
+
+```powershell
+python -m scripts.launch_server --backend vulkan
+```
+
+In a second terminal, change to the new `local-rag-repro` worktree root and
+activate its virtual environment. With llama.cpp ready and the browser server
+stopped, run:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
 python -m scripts.evaluate_final --split dev --backend-label Vulkan --output benchmarks/raw/recheck_dev.json
 python -m scripts.evaluate_final --split heldout --backend-label Vulkan --output benchmarks/raw/recheck_heldout.json
 $llamaPid = (Get-NetTCPConnection -State Listen -LocalAddress 127.0.0.1 -LocalPort 8080).OwningProcess
 python -m scripts.characterize_runtime --llama-pid $llamaPid --backend-label Vulkan --output benchmarks/raw/recheck_runtime.json
-python -m scripts.review_g3 --report benchmarks/raw/final_heldout.json --review benchmarks/raw/final_heldout_review.json
 ```
 
-The two final runners were added after application freeze. See their `--help`
-and checkpoint checks before reproducing on a later commit. A fresh result has
-a different hash and requires a separate semantic review; never reuse the old
-ratings with a changed raw report. Backend labels are operator supplied.
+The dev runner is a three-case integration smoke test; the held-out runner
+evaluates all 36 records. The runtime characterization repeats the fixed D001
+workload. For repeated runs, choose unused output paths (including partial
+journals). Backend labels are operator supplied; use the actual backend label
+if selecting CPU instead of Vulkan. Timings and generated responses can vary
+with hardware and execution conditions.
+
+A fresh held-out result requires its own semantic review. To create a new
+scoring worksheet, while still in the reproduction worktree:
+
+```powershell
+python -m scripts.review_g3 --report benchmarks/raw/recheck_heldout.json --template benchmarks/raw/recheck_heldout_review.json
+```
+
+Complete the worksheet against the rubric before aggregating with `--review`
+instead of `--template`. Never reuse the archived ratings with a changed raw
+report. The original results remain available in the main checkout.
 
 ## Documentation
 
